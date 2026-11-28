@@ -16,7 +16,7 @@ const firebaseConfig = {
   appId: "1:1058376237664:web:b3d63e5d6de5c759b57905"
 };
 
-export const APP_VERSION = "v3.3 (27/11)";
+export const APP_VERSION = "v3.4 (28/11)";
 // Misma cuenta compartida del personal que Inventario. No se crean claves nuevas.
 const CUENTA_PERSONAL = "personal.inventario@tg-apps-bbde7.firebaseapp.com";
 const TZ = "America/Asuncion";
@@ -42,6 +42,7 @@ const CANALES = [
   { id: "sin_reserva", nombre: "Sin reserva" },
 ];
 const ESTADOS = [
+  { id: "pendiente", nombre: "Pendiente" },
   { id: "confirmada", nombre: "Confirmada" },
   { id: "llego", nombre: "Llegó" },
   { id: "no_se_presento", nombre: "No se presentó" },
@@ -414,12 +415,12 @@ function estadoMesa(mesa) {
   if (mesa.habilitada === false) return "deshabilitada";
   const rs = reservasActivasEnMesa(mesa.id);
   if (rs.some((r) => r.estado === "llego")) return "ocupada";
-  if (rs.some((r) => r.estado === "confirmada")) return "reservada";
+  if (rs.some((r) => r.estado === "confirmada" || r.estado === "pendiente")) return "reservada";
   return "libre";
 }
 function reservaDeMesa(mesaId) {
   const rs = reservasActivasEnMesa(mesaId);
-  return rs.find((r) => r.estado === "llego") || rs.find((r) => r.estado === "confirmada") || rs[0] || null;
+  return rs.find((r) => r.estado === "llego") || rs.find((r) => r.estado === "confirmada") || rs.find((r) => r.estado === "pendiente") || rs[0] || null;
 }
 
 // ---------- Router / pintado ----------
@@ -485,7 +486,7 @@ function pintar() {
 
 function pintarResumen() {
   const rs = reservasDelTurno();
-  const activas = rs.filter((r) => r.estado === "confirmada" || r.estado === "llego");
+  const activas = rs.filter((r) => r.estado === "confirmada" || r.estado === "llego" || r.estado === "pendiente");
   const llegaron = rs.filter((r) => r.estado === "llego");
   const noShow = rs.filter((r) => r.estado === "no_se_presento");
   const pers = (arr) => arr.reduce((a, r) => a + (Number(r.personas) || 0), 0);
@@ -759,15 +760,23 @@ function engancharMesa(el, editando) {
   el.addEventListener("pointercancel", end);
 }
 
-function pintarLista() {
-  const box = $("#listaReservas");
-  const rs = reservasDelTurno().slice().sort((a, b) => {
+function reservaFueraDeTotal(r) {
+  return r.estado === "cancelada" || r.estado === "no_se_presento";
+}
+function reservasOrdenadas() {
+  return reservasDelTurno().slice().sort((a, b) => {
+    const pa = reservaFueraDeTotal(a) ? 1 : 0, pb = reservaFueraDeTotal(b) ? 1 : 0;
+    if (pa !== pb) return pa - pb;
     const ha = horaValida(a.hora), hb = horaValida(b.hora);
     if (ha && hb && ha !== hb) return ha < hb ? -1 : 1;
     if (ha && !hb) return -1;
     if (!ha && hb) return 1;
     return String(a.nombre || "").localeCompare(String(b.nombre || ""), "es");
   });
+}
+function pintarLista() {
+  const box = $("#listaReservas");
+  const rs = reservasOrdenadas();
   if (!rs.length) {
     box.innerHTML = `<p class="muted">No hay reservas cargadas para este sábado. Tocá «+ Reserva» o «Ocasional».</p>`;
     return;
@@ -783,6 +792,77 @@ function pintarLista() {
     </button>`;
   }).join("");
   box.querySelectorAll("[data-rid]").forEach((b) => b.addEventListener("click", () => abrirReserva(b.dataset.rid)));
+}
+
+function fmtFechaImpresion(iso) {
+  const d = isoADateLocal(iso);
+  const wd = d.toLocaleDateString("es-PY", { weekday: "long" });
+  const nombre = wd.charAt(0).toUpperCase() + wd.slice(1);
+  const dd = String(d.getDate()).padStart(2, "0");
+  const mm = String(d.getMonth() + 1).padStart(2, "0");
+  return `${nombre} ${dd}/${mm}/${d.getFullYear()}`;
+}
+function fmtAhoraImpresion() {
+  const p = new Intl.DateTimeFormat("es-PY", {
+    timeZone: TZ, day: "2-digit", month: "2-digit", year: "numeric",
+    hour: "2-digit", minute: "2-digit", hour12: false,
+  }).formatToParts(new Date());
+  const g = (t) => p.find((x) => x.type === t)?.value || "";
+  return `${g("day")}/${g("month")}/${g("year")} ${g("hour")}:${g("minute")}`;
+}
+function notaCorta(s, max = 80) {
+  const t = String(s || "").replace(/\s+/g, " ").trim();
+  if (!t) return "";
+  return t.length > max ? t.slice(0, max - 1).trimEnd() + "…" : t;
+}
+function htmlHojaImpresion(rs) {
+  const activas = rs.filter((r) => !reservaFueraDeTotal(r));
+  const nRes = activas.length;
+  const nPers = activas.reduce((a, r) => a + (Number(r.personas) || 0), 0);
+  const turno = turnoActual();
+  const filas = rs.map((r) => {
+    const hora = horaValida(r.hora) || "—";
+    const zona = r.zona || "—";
+    const mesa = textoMesaReserva(r);
+    const notas = notaCorta(r.notas);
+    const baja = reservaFueraDeTotal(r) ? " class=\"imp-baja\"" : "";
+    return `<tr${baja}><td>${esc(hora)}</td><td>${esc(r.nombre || "Sin nombre")}</td><td>${esc(String(r.personas || "—"))}</td><td>${esc(zona)}</td><td>${esc(mesa)}</td><td>${esc(nomEstado(r.estado))}</td><td>${esc(notas)}</td></tr>`;
+  }).join("");
+  return `<div class="imp-cab">
+    <h1>Almacén de Carnes — Reservas</h1>
+    <p class="imp-sub">${esc(fmtFechaImpresion(st.fecha))} · ${esc(turno.nombre || "Turno")}</p>
+  </div>
+  <table class="imp-tabla">
+    <thead><tr><th>Hora</th><th>Nombre</th><th>Personas</th><th>Zona</th><th>Mesa</th><th>Estado</th><th>Notas</th></tr></thead>
+    <tbody>${filas || `<tr><td colspan="7">No hay reservas.</td></tr>`}</tbody>
+  </table>
+  <p class="imp-totales">${nRes} reserva${nRes === 1 ? "" : "s"} · ${nPers} persona${nPers === 1 ? "" : "s"}</p>
+  <p class="imp-pie">Impreso el ${esc(fmtAhoraImpresion())} (hora Paraguay)</p>`;
+}
+function imprimirLista() {
+  const rs = reservasOrdenadas();
+  if (!rs.length) { toast("No hay reservas para imprimir en este turno."); return; }
+  const hoja = $("#hojaImpresion");
+  if (!hoja) { toast("No se pudo preparar la hoja."); return; }
+  hoja.innerHTML = htmlHojaImpresion(rs);
+  hoja.classList.remove("hidden");
+  hoja.removeAttribute("hidden");
+  const volver = () => {
+    hoja.classList.add("hidden");
+    hoja.setAttribute("hidden", "");
+    window.removeEventListener("afterprint", volver);
+  };
+  window.addEventListener("afterprint", volver);
+  requestAnimationFrame(() => {
+    setTimeout(() => {
+      try { window.print(); }
+      catch (e) {
+        console.warn("print", e);
+        volver();
+        toast("No se pudo abrir la impresión.");
+      }
+    }, 80);
+  });
 }
 
 function pintarTurnosEditar() {
@@ -981,8 +1061,9 @@ function abrirReserva(id) {
     <p class="muted small">${esc(nomCanal(r.canal))}${r.telefono ? " · " + esc(r.telefono) : ""}${r.notas ? " · " + esc(r.notas) : ""}</p>
     <p><span class="badge ${esc(r.estado)}">${esc(nomEstado(r.estado))}</span>${r.ocasional ? ' <span class="badge ocasional">Ocasional</span>' : ""}</p>
     <div class="stack">
-      ${r.estado === "confirmada" ? `<button class="btn big primary estado" type="button" data-est="llego">Marcar que llegó</button>` : ""}
-      ${r.estado === "confirmada" ? `<button class="btn big warn estado" type="button" data-est="no_se_presento">No se presentó</button>` : ""}
+      ${r.estado === "confirmada" || r.estado === "pendiente" ? `<button class="btn big primary estado" type="button" data-est="llego">Marcar que llegó</button>` : ""}
+      ${r.estado === "confirmada" || r.estado === "pendiente" ? `<button class="btn big warn estado" type="button" data-est="no_se_presento">No se presentó</button>` : ""}
+      ${r.estado === "pendiente" ? `<button class="btn big estado" type="button" data-est="confirmada">Confirmar reserva</button>` : ""}
       ${r.estado === "llego" && r.mesaId ? `<button class="btn big" type="button" id="btnLiberar">Liberar mesa</button>` : ""}
       ${r.estado !== "cancelada" && r.estado !== "no_se_presento" ? `<button class="btn big warn estado" type="button" data-est="cancelada">Cancelar reserva</button>` : ""}
       ${r.estado === "cancelada" || r.estado === "no_se_presento" ? `<button class="btn big estado" type="button" data-est="confirmada">Volver a confirmada</button>` : ""}
@@ -1071,6 +1152,7 @@ $("#fechaInput").addEventListener("change", () => {
 $("#selTurno").addEventListener("change", () => { st.turnoId = $("#selTurno").value; pintar(); });
 $("#btnOcasional").onclick = () => abrirNueva({ ocasional: true });
 $("#btnNuevaReserva").onclick = () => abrirNueva({});
+$("#btnImprimir").onclick = () => imprimirLista();
 $$(".tab").forEach((t) => t.onclick = () => {
   $$(".tab").forEach((x) => x.classList.remove("active"));
   t.classList.add("active");

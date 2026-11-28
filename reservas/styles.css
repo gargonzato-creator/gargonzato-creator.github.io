@@ -85,6 +85,7 @@ label input,label select,label textarea{margin-top:6px;font-weight:400}
 .item .meta{font-size:14px;color:#6b6158;margin-top:2px}
 .item.cancelada,.item.no_se_presento{opacity:.62}
 .badge{display:inline-block;font-size:12px;font-weight:700;border-radius:8px;padding:2px 7px;margin-left:4px;vertical-align:middle}
+.badge.pendiente{background:#d9e4f0;color:#1e3a5f}
 .badge.confirmada{background:#fff1c2;color:#7a5600}
 .badge.llego{background:#d6f5dc;color:#11652a}
 .badge.no_se_presento{background:#ececec;color:#555}
@@ -137,4 +138,27 @@ footer{background:#fff6e8;color:#5b4500;text-align:center;font-size:14px;padding
   body.mapa-foco .fecha-nav{order:2}
   body.mapa-foco #avisoProvisorio{order:4}
   body.mapa-foco footer{ /* footer is outside */ }
+}
+
+#btnImprimir{margin:0 0 12px}
+#hojaImpresion{display:none}
+
+@media print{
+  @page{size:A4;margin:12mm}
+  html,body{background:#fff!important;color:#000!important;margin:0;padding:0}
+  body *{visibility:hidden}
+  #hojaImpresion,#hojaImpresion *{visibility:visible}
+  #hojaImpresion{display:block!important;position:absolute;left:0;top:0;width:100%;background:#fff;color:#000;font:12pt/1.35 "Times New Roman",Times,Georgia,serif;padding:0;margin:0}
+  header,footer,main,#sheet,#toast,.overlay,#top{display:none!important}
+  .imp-cab{margin:0 0 12pt;border-bottom:1.5pt solid #000;padding-bottom:8pt}
+  .imp-cab h1{font-size:16pt;margin:0 0 4pt;font-weight:700}
+  .imp-sub{margin:0;font-size:12pt}
+  .imp-tabla{width:100%;border-collapse:collapse;font-size:10.5pt;margin:0 0 12pt}
+  .imp-tabla th,.imp-tabla td{border:0.6pt solid #000;padding:4pt 5pt;text-align:left;vertical-align:top}
+  .imp-tabla th{font-weight:700;background:#fff;border-bottom:1.2pt solid #000}
+  .imp-tabla td:nth-child(1),.imp-tabla th:nth-child(1){white-space:nowrap;width:12%}
+  .imp-tabla td:nth-child(3),.imp-tabla th:nth-child(3){text-align:center;width:10%}
+  .imp-baja{color:#444}
+  .imp-totales{font-size:12pt;font-weight:700;margin:0 0 16pt}
+  .imp-pie{font-size:9pt;margin:0;color:#222}
 }
