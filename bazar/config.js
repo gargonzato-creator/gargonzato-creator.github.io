@@ -3,8 +3,8 @@
 // documento accesos/{uid} (rol "admin", o apps incluye "bazar"). Ver README.
 
 export const APP_ID = "bazar";
-export const APP_VERSION = "v1.0 (5/12)";
-export const ASSET_V = "1";
+export const APP_VERSION = "v1.1 (5/12)";
+export const ASSET_V = "2";
 
 export const firebaseConfig = {
   apiKey: "AIzaSyAOFcpSMEp2hsP9FWcc7f_zhyiH4Sm6G2Y",

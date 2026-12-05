@@ -12,6 +12,7 @@ import {
   collection, doc, setDoc, onSnapshot, getDoc,
 } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
 import { APP_ID, firebaseConfig, configInicial } from "./config.js";
+import { enIconoIOS, esIOS, mensajeAuth } from "./plataforma.js";
 
 const COLECCIONES = ["productos", "pedidos", "ventas", "movimientos", "gastos", "capital", "cobros", "conteos"];
 const DB_NAME = "bazar-ita-kua";
@@ -37,6 +38,7 @@ export const state = {
   online: navigator.onLine,
   errorNube: "",
   aviso: "",
+  errorIngreso: "",
 };
 
 const oyen = new Set();
@@ -162,16 +164,21 @@ function esLocalHost() {
   return location.hostname === "localhost" || location.hostname === "127.0.0.1";
 }
 
-function iosSolo() {
-  const ua = navigator.userAgent || "";
-  const ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-  let solo = false;
-  try { solo = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches; } catch (e) {}
-  return ios && solo;
+function marcarRedirect() {
+  try { sessionStorage.setItem("bazar-redirect", "1"); } catch (e) {}
+}
+function veniaDeRedirect() {
+  try { return sessionStorage.getItem("bazar-redirect") === "1"; } catch (e) { return false; }
+}
+function olvidarRedirect() {
+  try { sessionStorage.removeItem("bazar-redirect"); } catch (e) {}
 }
 
 const app = initializeApp(firebaseConfig, "bazar");
-const auth = initializeAuth(app, { persistence: [indexedDBLocalPersistence, browserLocalPersistence] });
+const auth = initializeAuth(app, {
+  persistence: [indexedDBLocalPersistence, browserLocalPersistence],
+  popupRedirectResolver: browserPopupRedirectResolver,
+});
 let fs;
 try {
   fs = initializeFirestore(app, { localCache: persistentLocalCache({ tabManager: persistentMultipleTabManager() }) });
@@ -319,9 +326,16 @@ function entrarSesion(user, acceso) {
 }
 
 export async function entrarGoogle() {
+  if (enIconoIOS()) {
+    state.errorIngreso = "Abrí en Safari para ingresar. Google no entra desde el ícono.";
+    emitir();
+    throw new Error(state.errorIngreso);
+  }
   const provider = new GoogleAuthProvider();
   provider.setCustomParameters({ prompt: "select_account" });
-  if (iosSolo()) {
+  state.errorIngreso = "";
+  if (esIOS()) {
+    marcarRedirect();
     await signInWithRedirect(auth, provider, browserPopupRedirectResolver);
     return;
   }
@@ -330,9 +344,19 @@ export async function entrarGoogle() {
   } catch (e) {
     const c = e && e.code || "";
     if (c === "auth/popup-blocked" || c === "auth/popup-closed-by-user" || c === "auth/cancelled-popup-request") {
-      await signInWithRedirect(auth, provider, browserPopupRedirectResolver);
-      return;
+      try {
+        marcarRedirect();
+        await signInWithRedirect(auth, provider, browserPopupRedirectResolver);
+        return;
+      } catch (e2) {
+        olvidarRedirect();
+        state.errorIngreso = mensajeAuth(e2);
+        emitir();
+        throw e2;
+      }
     }
+    state.errorIngreso = mensajeAuth(e);
+    emitir();
     throw e;
   }
 }
@@ -375,51 +399,84 @@ export function syncUI() {
   return { clase: "ok", texto: "Sincronizado" };
 }
 
-export async function iniciar() {
-  await cargarLocal();
+async function leerRedirect() {
+  const volvia = veniaDeRedirect();
   try {
-    const redir = await Promise.race([
-      getRedirectResult(auth),
-      new Promise((resolve) => setTimeout(() => resolve(null), 4000)),
-    ]);
-    if (redir && redir.user) {
-      const acceso = await revisarAcceso(redir.user);
-      if (!acceso.ok) {
-        state.fase = "sin-permiso";
-        state.email = redir.user.email || "";
-        state.usuario = redir.user.displayName || "";
-        state.aviso = acceso.error || "Todavía no tenés permiso. Tomás te habilita en Accesos.";
-        emitir();
-        return;
-      }
-      entrarSesion(redir.user, acceso);
-      return;
-    }
-  } catch (e) {
-    console.warn("redirect", e);
+    if (navigator.onLine === false && !volvia) return null;
+    return await getRedirectResult(auth, browserPopupRedirectResolver);
+  } finally {
+    olvidarRedirect();
   }
-  onAuthStateChanged(auth, async (user) => {
-    if (state.modo === "local") return;
-    if (!user) {
-      if (esLocalHost()) {
-        const nombre = localStorage.getItem("bazar-local");
-        if (nombre) { await entrarLocal(nombre); return; }
-      }
-      state.fase = "login";
-      emitir();
-      return;
-    }
-    const acceso = await revisarAcceso(user);
-    if (!acceso.ok) {
-      state.fase = "sin-permiso";
-      state.email = user.email || "";
-      state.usuario = user.displayName || "";
-      state.aviso = acceso.error || "Todavía no tenés permiso. Tomás te habilita en Accesos.";
-      emitir();
-      return;
-    }
-    entrarSesion(user, acceso);
+}
+
+function esperarAuthInicial() {
+  if (auth.currentUser) return Promise.resolve(auth.currentUser);
+  return new Promise((resolve) => {
+    const unsub = onAuthStateChanged(auth, (user) => {
+      unsub();
+      resolve(user || null);
+    });
   });
 }
 
-export { esLocalHost };
+async function aplicarUsuario(user) {
+  if (!user || user.isAnonymous) return false;
+  if (state.modo === "nube" && state.uid === user.uid && state.fase === "listo") return true;
+  const acceso = await revisarAcceso(user);
+  if (!acceso.ok) {
+    state.fase = "sin-permiso";
+    state.email = user.email || "";
+    state.usuario = user.displayName || "";
+    state.aviso = acceso.error || "Todavía no tenés permiso. Tomás te habilita en Accesos.";
+    if (acceso.error) state.errorIngreso = acceso.error;
+    emitir();
+    return true;
+  }
+  state.errorIngreso = "";
+  entrarSesion(user, acceso);
+  return true;
+}
+
+export async function iniciar() {
+  await cargarLocal();
+  try {
+    const redir = await leerRedirect();
+    if (redir && redir.user) await aplicarUsuario(redir.user);
+  } catch (e) {
+    state.errorIngreso = mensajeAuth(e);
+  }
+  if (state.fase === "cargando") {
+    let user = null;
+    try { user = await esperarAuthInicial(); } catch (e) { state.errorIngreso = state.errorIngreso || mensajeAuth(e); }
+    if (!(await aplicarUsuario(user))) {
+      if (esLocalHost()) {
+        let nombre = "";
+        try { nombre = localStorage.getItem("bazar-local") || ""; } catch (e) {}
+        if (nombre) { await entrarLocal(nombre); }
+        else state.fase = "login";
+      } else {
+        state.fase = "login";
+      }
+      emitir();
+    }
+  }
+  onAuthStateChanged(auth, (user) => {
+    if (state.modo === "local") return;
+    if (!user || user.isAnonymous) {
+      if (state.fase === "listo" || state.fase === "sin-permiso") {
+        state.fase = "login";
+        state.uid = "";
+        state.modo = "";
+        emitir();
+      }
+      return;
+    }
+    aplicarUsuario(user).catch((e) => {
+      state.errorIngreso = mensajeAuth(e);
+      state.fase = "login";
+      emitir();
+    });
+  });
+}
+
+export { esLocalHost, mensajeAuth };

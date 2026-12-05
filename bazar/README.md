@@ -28,7 +28,7 @@ No hay contraseñas en el código.
 1. Tomás entra con Google. Si su documento `accesos/{uid}` tiene `rol: "admin"`, ya puede usar esta app y ve el botón **Accesos**.
 2. Nicole y Tania abren la app y entran con Google. La primera vez no tienen permiso: la app deja un pedido en `solicitudesAcceso/{uid}`.
 3. Tomás toca **Accesos → Habilitar**. Eso agrega `"bazar"` a `accesos/{uid}.apps` y no toca el rol ni las otras apps (finanzas, inventario, etc.).
-4. Si Google falla en el ícono de inicio, cada una puede guardar una clave de respaldo desde Accesos (la elige ella, mínimo 8 caracteres) y entrar con correo y clave. La app no crea esa clave.
+4. En el ícono del iPhone o iPad, Google no entra. La pantalla dice «Abrí en Safari para ingresar», con el enlace para copiar o abrir Safari. La primera vez se entra en Safari (ahí Google redirige, no abre una ventanita). Si ya guardó una clave de respaldo en Accesos, puede usarla en el ícono. La app no crea esa clave.
 
 `config.js` tiene la lista Nicole, Tania, Tomás con el correo vacío. Completar el correo **no da acceso**. Solo sirve de nota.
 
