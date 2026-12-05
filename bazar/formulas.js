@@ -183,7 +183,7 @@ export function adivinarCategoria(desc) {
 
 /** Mínimo 0 = todavía no definieron punto de pedido: no alerta. */
 export function nivelStock(p) {
-  const stock = Number(p?.stock) || 0;
+  const stock = stockDe(p);
   const min = Number(p?.minimo) || 0;
   if (stock < 0) return "sin";
   if (min > 0 && stock <= 0) return "sin";
@@ -193,7 +193,7 @@ export function nivelStock(p) {
 
 /** Cantidad para llegar al doble del mínimo (un poco de aire). */
 export function sugeridoReposicion(p) {
-  const stock = Number(p?.stock) || 0;
+  const stock = stockDe(p);
   const min = Number(p?.minimo) || 0;
   if (nivelStock(p) === "ok") return 0;
   const objetivo = Math.max(min * 2, min + 1, 1);
@@ -201,9 +201,153 @@ export function sugeridoReposicion(p) {
 }
 
 export function margenDe(precio, costo) {
+  return margenSobreCosto(precio, costo);
+}
+
+export const LUGAR_DEP = "Depósito";
+export const LUGAR_CHINA = "China Market";
+
+/** Precio a Gs. 500. El costo del pedido sigue al guaraní; el precio de venta nuevo, a 500. */
+export function redondear500(n) {
+  const x = redondearGs(n);
+  if (!x) return 0;
+  const sign = x < 0 ? -1 : 1;
+  return sign * Math.round(Math.abs(x) / 500) * 500;
+}
+
+/**
+ * sobre costo: precio = costo × (1 + p/100)
+ * sobre venta: precio = costo / (1 − p/100). p ≥ 100 no se puede.
+ */
+export function precioDesdeMargen(costo, pct, modo) {
+  const c = Number(costo) || 0;
+  const p = Number(pct);
+  if (!Number.isFinite(p) || c <= 0) return 0;
+  if (modo === "venta") {
+    if (p >= 100) return null;
+    return redondear500(c / (1 - p / 100));
+  }
+  return redondear500(c * (1 + p / 100));
+}
+
+export function margenSobreCosto(precio, costo) {
   const c = Number(costo) || 0;
   if (c <= 0) return null;
   return ((Number(precio) || 0) - c) / c;
+}
+
+export function margenSobreVenta(precio, costo) {
+  const pr = Number(precio) || 0;
+  if (pr <= 0) return null;
+  return (pr - (Number(costo) || 0)) / pr;
+}
+
+export function configMargen(cfg) {
+  let pct = null;
+  if (cfg && cfg.margenPct != null && cfg.margenPct !== "" && Number.isFinite(Number(cfg.margenPct))) pct = Number(cfg.margenPct);
+  if (pct == null) {
+    const m = Number(cfg?.margen);
+    pct = Number.isFinite(m) ? Math.round(m * 1000) / 10 : 80;
+  }
+  const modo = cfg?.margenModo === "venta" ? "venta" : "costo";
+  return { pct, modo };
+}
+
+export function listaLugares(cfg) {
+  const crudo = Array.isArray(cfg?.lugares) ? cfg.lugares : [LUGAR_DEP, LUGAR_CHINA];
+  const out = [];
+  for (const n of crudo) {
+    const s = String(n || "").trim();
+    if (s && !out.includes(s)) out.push(s);
+  }
+  if (!out.length) out.push(LUGAR_DEP, LUGAR_CHINA);
+  return out;
+}
+
+/** Sin mapa de lugares, todo el stock está en Depósito. */
+export function lugaresProducto(p) {
+  const raw = p && p.lugares;
+  if (raw && typeof raw === "object" && !Array.isArray(raw)) {
+    const o = {};
+    let alguno = false;
+    for (const [k, v] of Object.entries(raw)) {
+      const nombre = String(k || "").trim();
+      if (!nombre) continue;
+      o[nombre] = Math.round(Number(v) || 0);
+      alguno = true;
+    }
+    if (alguno) return o;
+  }
+  return { [LUGAR_DEP]: Math.round(Number(p?.stock) || 0) };
+}
+
+export function totalLugares(map) {
+  return Object.values(map || {}).reduce((s, n) => s + (Number(n) || 0), 0);
+}
+
+export function stockDe(p, lugar) {
+  const m = lugaresProducto(p);
+  if (!lugar || lugar === "todos") return totalLugares(m);
+  return m[lugar] || 0;
+}
+
+export function moverEnLugar(p, lugar, delta) {
+  const nombre = lugar || LUGAR_DEP;
+  const m = { ...lugaresProducto(p) };
+  m[nombre] = Math.round((m[nombre] || 0) + (Number(delta) || 0));
+  return { lugares: m, stock: totalLugares(m) };
+}
+
+/** Saca unidades del lugar elegido y, si no alcanza, del resto. */
+export function sacarStock(p, lugarPreferido, qty) {
+  const m = { ...lugaresProducto(p) };
+  const preferido = lugarPreferido || LUGAR_DEP;
+  let falta = Math.max(0, Math.round(Number(qty) || 0));
+  const orden = [preferido, ...Object.keys(m).filter((k) => k !== preferido)];
+  if (!orden.includes(LUGAR_DEP)) orden.push(LUGAR_DEP);
+  const tomado = {};
+  const avisos = [];
+  for (const lugar of orden) {
+    if (falta <= 0) break;
+    const hay = Math.max(0, m[lugar] || 0);
+    const usa = Math.min(hay, falta);
+    if (!usa) continue;
+    m[lugar] = hay - usa;
+    falta -= usa;
+    tomado[lugar] = (tomado[lugar] || 0) + usa;
+    if (lugar !== preferido) avisos.push(`${usa} salieron de ${lugar}`);
+  }
+  if (falta > 0) {
+    m[preferido] = (m[preferido] || 0) - falta;
+    tomado[preferido] = (tomado[preferido] || 0) + falta;
+    avisos.push(`Faltan ${falta} en ${preferido}`);
+  }
+  return { lugares: m, stock: totalLugares(m), tomado, avisos };
+}
+
+export function cortoLugar(nombre) {
+  const n = norm(nombre);
+  if (n.startsWith("depos")) return "Dep";
+  if (n.includes("china")) return "China";
+  return String(nombre || "");
+}
+
+export function textoLugares(p, nombres) {
+  const m = lugaresProducto(p);
+  const keys = [];
+  for (const n of nombres || []) if (n && !keys.includes(n)) keys.push(n);
+  for (const k of Object.keys(m)) if (!keys.includes(k)) keys.push(k);
+  const partes = keys.filter((k) => (m[k] || 0) !== 0).map((k) => `${cortoLugar(k)} ${m[k]}`);
+  return partes.length ? partes.join(" · ") : "Agotado";
+}
+
+/** Verde ok, ámbar bajo (≤ mínimo, o ≤ 3 si no hay mínimo), rojo en 0. */
+export function nivelVisible(p, qty) {
+  const q = qty == null ? stockDe(p) : qty;
+  const min = Number(p?.minimo) || 0;
+  if (q <= 0) return "sin";
+  if (min > 0 ? q <= min : q <= 3) return "bajo";
+  return "ok";
 }
 
 function dia(iso) {
@@ -238,6 +382,7 @@ export function stockAlCostoDe(movimientos, hasta) {
   for (const m of lista) {
     const cur = map.get(m.productoId) || { qty: 0, costo: 0 };
     const q = Number(m.cantidad) || 0;
+    if (m.tipo === "transferencia") continue;
     if (m.tipo === "entrada" && q > 0) {
       cur.costo = promedioPonderado(cur.qty, cur.costo, q, m.costoUnitario);
       cur.qty += q;

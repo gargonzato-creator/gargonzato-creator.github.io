@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import vm from "node:vm";
 import assert from "node:assert/strict";
-import { calcularBalance, lineaPedido, promedioPonderado, redondearGs, stockAlCostoDe } from "./formulas.js";
+import { calcularBalance, lineaPedido, lugaresProducto, precioDesdeMargen, promedioPonderado, redondear500, redondearGs, sacarStock, stockAlCostoDe, stockDe, textoLugares } from "./formulas.js";
 import { bloquesDesdeFilas, documentosDeBloques } from "./importar.js";
 
 const codigo = fs.readFileSync(new URL("./vendor/xlsx.full.min.js", import.meta.url), "utf8");
@@ -97,4 +97,19 @@ assert.equal(bal2.gastos, 10000);
 const sinCapital = calcularBalance({ ...data, config: {} }, {});
 assert.equal(sinCapital.alerta, "COMPLETAR DATOS");
 console.log("BALANCE_OK", bal.caja, bal.pagosProveedores, bal.deudaProveedor, bal.anticipoProveedor);
+assert.equal(precioDesdeMargen(10000, 80, "costo"), 18000);
+assert.equal(precioDesdeMargen(10000, 80, "venta"), 50000);
+assert.equal(precioDesdeMargen(10000, 100, "venta"), null);
+assert.equal(redondear500(102182), 102000);
+const viejo = { stock: 25, costo: 1000, precio: 18000 };
+assert.deepEqual(lugaresProducto(viejo), { "Depósito": 25 });
+assert.equal(stockDe(viejo), 25);
+assert.equal(textoLugares(viejo, ["Depósito", "China Market"]), "Dep 25");
+const sacado = sacarStock(viejo, "Depósito", 3);
+assert.equal(sacado.stock, 22);
+assert.equal(sacado.lugares["Depósito"], 22);
+assert.equal(sacado.avisos.length, 0);
+const corto = sacarStock({ stock: 2 }, "China Market", 5);
+assert.ok(corto.avisos.length > 0);
+assert.equal(corto.stock, -3);
 console.log("ok");

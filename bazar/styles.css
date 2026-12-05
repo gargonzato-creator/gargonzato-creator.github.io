@@ -115,6 +115,19 @@ input:focus, select:focus, textarea:focus { outline: 3px solid #ffc7ad; border-c
 .item .txt { flex: 1; min-width: 0; }
 .item strong { display: block; }
 .item small, .card small.muted { display: block; color: var(--muted); }
+.nom-row { display: flex; align-items: center; gap: 8px; }
+.nom-row strong { flex: 1; min-width: 0; }
+.stk { flex: none; }
+.stk {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 40px; min-height: 36px; padding: 2px 10px;
+  border-radius: 12px; font-size: 22px; font-weight: 800; line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.stk.ok { background: var(--okbg); color: var(--ok); }
+.stk.bajo { background: var(--midbg); color: var(--mid); }
+.stk.sin { background: var(--badbg); color: var(--bad); }
+.stk-lug { display: block; font-size: 13px; font-weight: 700; color: var(--muted); margin-top: 2px; }
 .badge {
   display: inline-block; font-size: 12px; font-weight: 750;
   border-radius: 999px; padding: 3px 8px; background: #efeae3; color: #5c4a30;

@@ -3,8 +3,8 @@
 // documento accesos/{uid} (rol "admin", o apps incluye "bazar"). Ver README.
 
 export const APP_ID = "bazar";
-export const APP_VERSION = "v1.1 (5/12)";
-export const ASSET_V = "2";
+export const APP_VERSION = "v1.2 (5/12)";
+export const ASSET_V = "3";
 
 export const firebaseConfig = {
   apiKey: "AIzaSyAOFcpSMEp2hsP9FWcc7f_zhyiH4Sm6G2Y",
@@ -29,11 +29,16 @@ export function configInicial() {
     pagosProximos: null,
     limiteDeuda: 0.25,
     margen: 0.8,
+    margenPct: 80,
+    margenModo: "costo",
     cotizacion: 5800,
     transporte: 0.35,
     proveedor: "Genesis",
     moneda: "USD",
     ubicacion: "Depósito",
+    lugares: ["Depósito", "China Market"],
+    lugarCompra: "Depósito",
+    lugarVenta: "Depósito",
     importado: false,
     ultimoImport: null,
   };
