@@ -9,8 +9,9 @@ import {
 import { URL_ENTRADA, enIconoIOS } from "./plataforma.js";
 import {
   MARGEN_DEFAULT, adivinarCategoria, calcularBalance, fechaISO, fmtCuando, fmtFecha,
-  fmtGs, fmtPct, fmtUsd, lineaPedido, margenDe, mesISO, nivelStock, norm,
-  promedioPonderado, redondearGs, revertirCosto, sugeridoReposicion, textoAlerta, totalesPedido,
+  fmtGs, fmtPct, fmtUsd, lineaPedido, margenDe, margenSobreCosto, margenSobreVenta, mesISO, nivelStock, nivelVisible, norm,
+  precioDesdeMargen, promedioPonderado, redondearGs, revertirCosto, sugeridoReposicion, textoAlerta, totalesPedido,
+  LUGAR_DEP, LUGAR_CHINA, listaLugares, configMargen, lugaresProducto, stockDe, moverEnLugar, sacarStock, textoLugares,
 } from "./formulas.js";
 import { documentosDeBloques, idProducto, leerArrayBuffer } from "./importar.js";
 
@@ -18,7 +19,7 @@ const ui = {
   pantalla: "inicio",
   q: "",
   qStock: "",
-  vistaStock: "lista",
+  vistaStock: "todos",
   carrito: leerCarrito(),
   medio: "efectivo",
   cliente: "",
@@ -99,6 +100,21 @@ function badgeStock(p) {
   return '<span class="badge ok">Ok</span>';
 }
 
+function lugarVentaActual() {
+  return ui.lugarVenta || state.config.lugarVenta || LUGAR_DEP;
+}
+function lugarCompraActual() {
+  return state.config.lugarCompra || LUGAR_DEP;
+}
+function htmlUnidades(p, lugar) {
+  const q = !lugar || lugar === "todos" ? stockDe(p) : stockDe(p, lugar);
+  const n = nivelVisible(p, q);
+  return `<span class="stk ${n}" aria-label="${q} unidades">${q}</span>`;
+}
+function htmlNombre(p, lugar) {
+  return `<span class="txt"><span class="nom-row"><strong>${esc(p.descripcion || "")}</strong>${htmlUnidades(p, lugar)}</span><small>${esc(p.codigo || "")} · ${fmtGs(p.precio)}</small><span class="stk-lug">${esc(textoLugares(p, listaLugares(state.config)))}</span></span>`;
+}
+
 function badgeEstado(e) {
   const mapa = { borrador: "Borrador", pedido: "Pedido", en_transito: "En tránsito", recibido: "Recibido", anulado: "Anulado" };
   const cls = e === "recibido" ? "ok" : e === "anulado" ? "bad" : e === "en_transito" ? "mid" : "navy";
@@ -130,6 +146,7 @@ function pintar() {
   const tabs = $("tabs");
   if (tabs) tabs.innerHTML = barra();
   pintarSync();
+  refrescarPrecios();
   if (id) {
     const el = document.getElementById(id);
     if (el) {
@@ -162,7 +179,7 @@ function vista() {
   const mapa = {
     inicio: vistaInicio, vender: vistaVender, stock: vistaStock, pedidos: vistaPedidos,
     pedido: vistaPedido, producto: vistaProducto, reposicion: vistaRepo, inventario: vistaInventario,
-    finanzas: vistaFinanzas, importar: vistaImportar, mas: vistaMas,
+    finanzas: vistaFinanzas, importar: vistaImportar, ajustes: vistaAjustes, mas: vistaMas,
   };
   return (mapa[ui.pantalla] || vistaInicio)() + (ui.sheet ? vistaSheet() : "");
 }
@@ -243,7 +260,7 @@ function htmlResultados(q, act) {
     return `<p class="muted">No está «${esc(q)}». <button type="button" class="btn-ghost btn-mini" data-act="producto-nuevo" data-nombre="${esc(q)}">Crear producto</button></p>`;
   }
   return lista.map((p) => `<button type="button" class="item" data-act="${act}" data-id="${esc(p.id)}">
-    ${foto(p)}<span class="txt"><strong>${esc(p.descripcion)}</strong><small>${esc(p.codigo)} · ${fmtGs(p.precio)} · stock ${p.stock || 0}</small></span>${badgeStock(p)}
+    ${foto(p)}${htmlNombre(p, lugarVentaActual())}
   </button>`).join("");
 }
 
@@ -253,7 +270,7 @@ function vistaVender() {
     const p = state.productos.find((x) => x.id === it.productoId);
     if (!p) return "";
     return `<div class="row" style="margin-bottom:8px">
-      <div class="grow"><strong>${esc(p.descripcion)}</strong><small class="muted">${esc(p.codigo)} · queda ${p.stock || 0}</small>
+      <div class="grow">${htmlNombre(p, lugarVentaActual())}
         <label class="f">Precio<input data-precio="${esc(p.id)}" inputmode="numeric" value="${redondearGs(it.precio)}"></label>
       </div>
       <div class="step">
@@ -267,6 +284,7 @@ function vistaVender() {
   return `<div class="venta">
     <div>
       <h1>Vender</h1>
+      <div class="chips" aria-label="De dónde sale">${lugaresCfgChips("lugar-venta", lugarVentaActual())}</div>
       <div class="buscar"><input id="q" placeholder="Buscar código o nombre" value="${esc(ui.q)}" autocomplete="off" enterkeyhint="search"></div>
       <div id="resultados">${htmlResultados(ui.q, "sumar")}</div>
       <button type="button" class="btn-ghost" data-act="toggle-hist">${ui.hist ? "Ocultar ventas" : "Ventas de hoy · " + hoy.length}</button>
@@ -294,74 +312,102 @@ function htmlVentas(lista) {
   </div>`).join("");
 }
 
+function totalesPorLugar() {
+  const nombres = listaLugares(state.config);
+  const tot = {};
+  for (const n of nombres) tot[n] = 0;
+  let costo = 0;
+  for (const p of productosVivos()) {
+    const m = lugaresProducto(p);
+    for (const [k, v] of Object.entries(m)) tot[k] = (tot[k] || 0) + v;
+    costo += stockDe(p) * (Number(p.costo) || 0);
+  }
+  return { tot, costo };
+}
+function lugaresCfgChips(act, elegido) {
+  return listaLugares(state.config).map((n) => `<button type="button" data-act="${act}" data-lugar="${esc(n)}" class="${elegido === n ? "on" : ""}">${esc(cortoChip(n))}</button>`).join("");
+}
+function cortoChip(n) {
+  return n;
+}
 function vistaStock() {
   const n = norm(ui.qStock);
-  let lista = productosVivos().filter((p) => !n || norm(p.codigo).includes(n) || norm(p.descripcion).includes(n) || norm(p.ubicacion).includes(n));
+  const filtro = ui.vistaStock || "todos";
+  let lista = productosVivos().filter((p) => !n || norm(p.codigo).includes(n) || norm(p.descripcion).includes(n) || norm(p.ubicacion).includes(n) || norm(textoLugares(p)).includes(n));
+  if (filtro !== "todos") lista = lista.filter((p) => stockDe(p, filtro) > 0);
   lista = lista.slice().sort((a, b) => (a.descripcion || "").localeCompare(b.descripcion || "", "es"));
-  let cuerpo = "";
-  if (ui.vistaStock === "deposito") {
-    const grupos = new Map();
-    for (const p of lista) {
-      const u = p.ubicacion || "Sin lugar";
-      if (!grupos.has(u)) grupos.set(u, []);
-      grupos.get(u).push(p);
-    }
-    for (const [lugar, items] of grupos) {
-      const costo = items.reduce((s, p) => s + (p.stock || 0) * (p.costo || 0), 0);
-      cuerpo += `<div class="lugar">${esc(lugar)} · ${fmtGs(costo)}</div>` + items.map(filaProducto).join("");
-    }
-  } else {
-    cuerpo = lista.map(filaProducto).join("") || `<p class="muted">No hay productos.</p>`;
-  }
+  const { tot, costo } = totalesPorLugar();
+  const resumen = listaLugares(state.config).map((lugar) => `<div class="card"><b>${tot[lugar] || 0}</b><span>${esc(lugar)}</span></div>`).join("");
   return `<div class="row"><h1 class="grow">Stock</h1><button type="button" class="btn btn-mini" data-act="producto-nuevo">+ Nuevo</button></div>
+    <div class="kpi">${resumen}<div class="card"><b>${fmtGs(costo)}</b><span>Al costo</span></div></div>
+    <button class="btn" type="button" data-act="entregar-china">Entregar a China Market</button>
     <div class="buscar"><input id="qStock" placeholder="Buscar" value="${esc(ui.qStock)}" autocomplete="off"></div>
     <div class="chips">
-      <button type="button" data-act="vista-stock" data-v="lista" class="${ui.vistaStock === "lista" ? "on" : ""}">Lista</button>
-      <button type="button" data-act="vista-stock" data-v="deposito" class="${ui.vistaStock === "deposito" ? "on" : ""}">Depósito</button>
+      <button type="button" data-act="vista-stock" data-v="todos" class="${filtro === "todos" ? "on" : ""}">Todos</button>
+      ${listaLugares(state.config).map((lugar) => `<button type="button" data-act="vista-stock" data-v="${esc(lugar)}" class="${filtro === lugar ? "on" : ""}">${esc(lugar)} ${tot[lugar] || 0}</button>`).join("")}
     </div>
-    ${cuerpo}`;
+    ${lista.map((p) => filaProducto(p, filtro)).join("") || `<p class="muted">No hay productos.</p>`}`;
 }
 
-function filaProducto(p) {
+function filaProducto(p, filtro) {
   const abierto = ui.abierto === p.id;
-  const mg = margenDe(p.precio, p.costo);
+  const mgC = margenSobreCosto(p.precio, p.costo);
+  const mgV = margenSobreVenta(p.precio, p.costo);
+  const lugar = !filtro || filtro === "todos" ? null : filtro;
   return `<div class="card">
     <button type="button" class="item" style="border:0;padding:0;margin:0" data-act="abrir" data-id="${esc(p.id)}">
-      ${foto(p)}<span class="txt"><strong>${esc(p.descripcion)}</strong><small>${esc(p.codigo)} · ${esc(p.categoria || "General")} · ${esc(p.ubicacion || "Sin lugar")}<br>Costo ${fmtGs(p.costo)} · Venta ${fmtGs(p.precio)} · Margen ${fmtPct(mg)} · Stock ${p.stock || 0}</small></span>${badgeStock(p)}
+      ${foto(p)}${htmlNombre(p, lugar || "todos")}
     </button>
+    <p class="small muted">Costo ${fmtGs(p.costo)} · Venta ${fmtGs(p.precio)} · Sobre costo ${fmtPct(mgC)} · Sobre venta ${fmtPct(mgV)}</p>
     ${abierto ? `<div class="grid-2" style="margin-top:8px">
-      <label class="f">Precio de venta<input data-campo="precio" data-id="${esc(p.id)}" inputmode="numeric" value="${p.precio || 0}"></label>
       <label class="f">Mínimo<input data-campo="minimo" data-id="${esc(p.id)}" inputmode="numeric" value="${p.minimo || 0}"></label>
-      <label class="f">Lugar<input data-campo="ubicacion" data-id="${esc(p.id)}" value="${esc(p.ubicacion || "")}"></label>
       <label class="f">Categoría<input data-campo="categoria" data-id="${esc(p.id)}" value="${esc(p.categoria || "")}"></label>
     </div>
-    <label class="f">Foto<input type="file" accept="image/*" data-foto="${esc(p.id)}"></label>
     <div class="row">
-      <button type="button" class="btn-ghost btn-mini" data-act="ir-producto" data-id="${esc(p.id)}">Editar</button>
-      <button type="button" class="btn-ghost btn-mini" data-act="pedir-anular" data-tipo="producto" data-id="${esc(p.id)}">Dar de baja</button>
+      <button type="button" class="btn-ghost btn-mini" data-act="ir-producto" data-id="${esc(p.id)}">Precio y margen</button>
+      <button type="button" class="btn-ghost btn-mini" data-act="pasar-abrir" data-id="${esc(p.id)}">Pasar</button>
+      <button type="button" class="btn-ghost btn-mini" data-act="ajuste-abrir" data-id="${esc(p.id)}">Ajustar</button>
     </div>` : ""}
   </div>`;
 }
 
+function margenProductoForm(p) {
+  const g = configMargen(state.config);
+  const propio = p && p.margenPct != null && p.margenPct !== "";
+  return {
+    pct: propio ? Number(p.margenPct) : g.pct,
+    modo: p && (p.margenModo === "venta" || p.margenModo === "costo") ? p.margenModo : g.modo,
+  };
+}
 function vistaProducto() {
   const nuevo = !ui.productoId;
   const p = nuevo ? (ui.form || {}) : (state.productos.find((x) => x.id === ui.productoId) || {});
   const f = ui.form || p;
+  const mg = margenProductoForm(f);
+  const modo = ui.margenModo || mg.modo;
   return `<h1>${nuevo ? "Nuevo producto" : "Producto"}</h1>
+    ${nuevo ? "" : htmlNombre(p, "todos")}
     <label class="f">Código<input id="pcod" value="${esc(f.codigo || "")}" autocapitalize="characters"></label>
     <label class="f">Descripción<input id="pdesc" value="${esc(f.descripcion || "")}"></label>
     <div class="grid-2">
       <label class="f">Categoría<input id="pcat" value="${esc(f.categoria || "")}"></label>
-      <label class="f">Lugar<input id="plugar" value="${esc(f.ubicacion || state.config.ubicacion || "Depósito")}"></label>
       <label class="f">Costo Gs.<input id="pcosto" inputmode="numeric" value="${f.costo || ""}"></label>
       <label class="f">Precio de venta<input id="pprecio" inputmode="numeric" value="${f.precio || ""}"></label>
-      <label class="f">Stock<input id="pstock" inputmode="numeric" value="${nuevo ? (f.stock || "") : (p.stock || 0)}" ${nuevo ? "" : "readonly"}></label>
+      <label class="f">Stock inicial en Depósito<input id="pstock" inputmode="numeric" value="${nuevo ? (f.stock || "") : stockDe(p)}" ${nuevo ? "" : "readonly"}></label>
       <label class="f">Mínimo<input id="pmin" inputmode="numeric" value="${f.minimo || 0}"></label>
+      <label class="f">Margen %<input id="pmargen" inputmode="decimal" value="${mg.pct}"></label>
     </div>
-    <p class="small muted">${nuevo ? "Si cargás stock, queda como entrada." : "El stock se cambia con un conteo o un ajuste."}</p>
+    <div class="chips">
+      <button type="button" data-act="modo-margen" data-m="costo" class="${modo === "costo" ? "on" : ""}">Sobre costo</button>
+      <button type="button" data-act="modo-margen" data-m="venta" class="${modo === "venta" ? "on" : ""}">Sobre venta</button>
+    </div>
+    <p id="vistaPrecio" class="nota"></p>
+    <p class="small muted">Sobre costo: precio = costo × (1 + %). Sobre venta: precio = costo ÷ (1 − %). Se redondea a Gs. 500. El precio guardado no cambia hasta que toques Aplicar margen.</p>
+    ${nuevo ? `<p class="small muted">Si cargás stock, entra en Depósito.</p>` : ""}
+    <button class="btn" type="button" data-act="aplicar-margen">Aplicar margen</button>
     <label class="f">Foto<input id="pfoto" type="file" accept="image/*"></label>
     ${f.foto ? `<img src="${f.foto}" alt="" style="width:96px;height:96px;object-fit:cover;border-radius:12px">` : ""}
-    <button class="btn" type="button" data-act="guardar-producto">Guardar</button>
+    <button class="btn-ghost" type="button" data-act="guardar-producto">Guardar ficha</button>
     ${nuevo ? "" : `<button class="btn-ghost" type="button" data-act="ajuste-abrir" data-id="${esc(p.id)}">Ajustar stock</button>`}`;
 }
 
@@ -379,8 +425,10 @@ function vistaPedido() {
   if (!b) return `<p class="muted">Elegí un pedido.</p><button class="btn" type="button" data-act="pedido-nuevo">Nuevo pedido</button>`;
   const cerrado = b.estado === "recibido" || b.anulado;
   const tot = totalesPedido(b.lineas || [], b.transferencia);
-  const lineaHTML = (l, i) => `<div class="card">
-    ${l.codigo || l.descripcion ? `<strong>${esc(l.descripcion || "Línea")}</strong> <small class="muted">${esc(l.codigo)}</small>` : `<div class="grid-2">
+  const lineaHTML = (l, i) => {
+    const prod = l.productoId ? state.productos.find((x) => x.id === l.productoId) : null;
+    return `<div class="card">
+    ${l.codigo || l.descripcion ? (prod ? htmlNombre(prod, "todos") : `<span class="nom-row"><strong>${esc(l.descripcion || "Línea")}</strong></span><small class="muted">${esc(l.codigo)}</small>`) : `<div class="grid-2">
       <label class="f">Código<input data-linea="codigo" data-i="${i}" value="${esc(l.codigo || "")}" ${cerrado ? "readonly" : ""}></label>
       <label class="f">Descripción<input data-linea="descripcion" data-i="${i}" value="${esc(l.descripcion || "")}" ${cerrado ? "readonly" : ""}></label>
     </div>`}
@@ -392,6 +440,7 @@ function vistaPedido() {
     <p class="small">${l.unidades || 0} u · final ${fmtGs(l.costoFinalGs)}/u · venta ${fmtGs(l.precioVenta)} · línea ${fmtGs(l.totalFinalGs)}</p>
     ${cerrado ? "" : `<button type="button" class="btn-ghost btn-mini" data-act="quitar-linea" data-i="${i}">Quitar</button>`}
   </div>`;
+  };
   const busca = cerrado ? "" : `<div class="buscar"><input id="qPed" placeholder="Sumar producto" value="${esc(ui.qPed)}" autocomplete="off"></div>
     <div id="resPed">${ui.qPed ? htmlResultados(ui.qPed, "sumar-pedido") : ""}</div>
     <button type="button" class="btn-ghost" data-act="linea-vacia">+ Línea sin catálogo</button>`;
@@ -409,10 +458,16 @@ function vistaPedido() {
       <button type="button" data-act="moneda" data-m="USD" class="${b.moneda === "USD" ? "on" : ""}" ${cerrado ? "disabled" : ""}>USD</button>
       <button type="button" data-act="moneda" data-m="GS" class="${b.moneda === "GS" ? "on" : ""}" ${cerrado ? "disabled" : ""}>Gs.</button>
     </div>
+    <div class="chips">
+      <button type="button" data-act="modo-pedido" data-m="costo" class="${(b.margenModo || "costo") === "costo" ? "on" : ""}" ${cerrado ? "disabled" : ""}>Margen sobre costo</button>
+      <button type="button" data-act="modo-pedido" data-m="venta" class="${b.margenModo === "venta" ? "on" : ""}" ${cerrado ? "disabled" : ""}>Margen sobre venta</button>
+    </div>
+    <p class="small muted">El precio sugerido se redondea a Gs. 500. No cambia el precio ya cargado en el producto.</p>
     <div class="grid-3">
       ${b.moneda === "USD" ? `<label class="f">Cotización<input id="pedCot" inputmode="numeric" value="${b.cotizacion || ""}" ${cerrado ? "readonly" : ""}></label>` : ""}
       <label class="f">Transporte %<input id="pedTrans" inputmode="decimal" value="${Math.round((Number(b.transportePct) || 0) * 1000) / 10}" ${cerrado ? "readonly" : ""}></label>
       <label class="f">Margen %<input id="pedMargen" inputmode="decimal" value="${Math.round((Number(b.margen) || 0) * 1000) / 10}" ${cerrado ? "readonly" : ""}></label>
+      <label class="f">Entra en<select id="pedLugar" ${cerrado ? "disabled" : ""}>${listaLugares(state.config).map((n) => `<option ${ (b.lugarEntrada || lugarCompraActual()) === n ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></label>
       <label class="f">Transferencia Gs.<input id="pedPago" inputmode="numeric" value="${b.transferencia || ""}" ${cerrado ? "readonly" : ""}></label>
     </div>
     ${(b.lineas || []).map(lineaHTML).join("")}
@@ -440,7 +495,7 @@ function vistaRepo() {
     <p class="muted">Productos en el mínimo o por debajo. El mínimo 0 no alerta: todavía no definiste el punto de pedido.</p>
     ${lista.length ? `<button class="btn" type="button" data-act="armar-repo">Armar pedido (${lista.length})</button>` : `<p class="muted">Nada para reponer.</p>`}
     ${lista.map((p) => `<div class="card row">
-      <div class="grow"><strong>${esc(p.descripcion)}</strong><small class="muted">${esc(p.codigo)} · stock ${p.stock || 0} · mínimo ${p.minimo || 0}</small></div>
+      <div class="grow">${htmlNombre(p, "todos")}<small class="muted">mínimo ${p.minimo || 0}</small></div>
       <div><span class="badge mid">Pedir ${sugeridoReposicion(p)}</span></div>
     </div>`).join("")}`;
 }
@@ -453,8 +508,9 @@ function vistaInventario() {
     cuerpo = `<button class="btn" type="button" data-act="conteo-nuevo">Empezar conteo</button>`;
   } else {
     const lista = productosVivos().slice().sort((a, b) => (a.descripcion || "").localeCompare(b.descripcion || "", "es"));
-    cuerpo = `<p class="small muted">Dejá en blanco lo que no contaste. Solo se ajusta lo que escribas.</p>` +
-      lista.map((p) => `<label class="f">${esc(p.descripcion)} <span class="muted">sistema ${p.stock || 0}</span>
+    const lugar = conteo.lugar || lugarConteo();
+    cuerpo = `<p class="small muted">Conteo de ${esc(lugar)}. Dejá en blanco lo que no contaste.</p>` +
+      lista.map((p) => `<label class="f">${htmlNombre(p, lugar)} <span class="muted">en ${esc(lugar)}: ${stockDe(p, lugar)}</span>
         <input data-conteo="${esc(p.id)}" inputmode="numeric" placeholder="Contado" value="${esc(conteo.items[p.id] ?? "")}"></label>`).join("") +
       `<button class="btn" type="button" data-act="conteo-cerrar">Cerrar conteo y ajustar</button>
        <button class="btn-ghost" type="button" data-act="conteo-cancelar">Cancelar</button>`;
@@ -574,12 +630,37 @@ function vistaImportar() {
     ${(ui.avisos || []).map((a) => `<p class="nota">${esc(a)}</p>`).join("")}`;
 }
 
+function vistaAjustes() {
+  const g = configMargen(state.config);
+  const modo = ui.margenCasa || g.modo;
+  const lugares = listaLugares(state.config);
+  return `<h1>Margen y lugares</h1>
+    <p class="muted">La utilidad que pide Tania arranca en 80 % sobre el costo, como la planilla. Los precios nuevos se redondean a Gs. 500. Los precios ya cargados no cambian solos.</p>
+    <label class="f">Margen de la casa %<input id="ajMargen" inputmode="decimal" value="${g.pct}"></label>
+    <div class="chips">
+      <button type="button" data-act="modo-casa" data-m="costo" class="${modo === "costo" ? "on" : ""}">Sobre costo</button>
+      <button type="button" data-act="modo-casa" data-m="venta" class="${modo === "venta" ? "on" : ""}">Sobre venta</button>
+    </div>
+    <label class="f">Costo de ejemplo<input id="ajCosto" inputmode="numeric" value="10000"></label>
+    <p id="ajPreview" class="nota"></p>
+    <button class="btn" type="button" data-act="guardar-margen">Guardar margen</button>
+    <button class="btn-ghost" type="button" data-act="aplicar-todos-ver">Aplicar a todos</button>
+    <h2>Lugares</h2>
+    <p class="small muted">El stock que ya estaba queda en Depósito. China Market es lo que se le entrega a Ali.</p>
+    ${lugares.map((n, i) => `<label class="f">${esc(n)}<input data-lugar-nom="${i}" data-orig="${esc(n)}" value="${esc(n)}"></label>`).join("")}
+    <label class="f">Agregar lugar<input id="ajNuevoLugar" placeholder="Nombre"></label>
+    <label class="f">Las compras entran en<select id="ajCompra">${lugares.map((n) => `<option ${(state.config.lugarCompra || LUGAR_DEP) === n ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></label>
+    <label class="f">Las ventas salen de<select id="ajVenta">${lugares.map((n) => `<option ${(state.config.lugarVenta || LUGAR_DEP) === n ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></label>
+    <button class="btn" type="button" data-act="guardar-lugares">Guardar lugares</button>`;
+}
+
 function vistaMas() {
   const links = [
     ["reposicion", "Reposición"],
     ["inventario", "Inventario y movimientos"],
     ["finanzas", "Finanzas"],
     ["importar", "Importar Excel"],
+    ["ajustes", "Margen y lugares"],
   ];
   return `<h1>Más</h1>
     ${links.map(([p, n]) => `<button type="button" class="card" style="width:100%;text-align:left" data-act="ir" data-p="${p}"><strong>${n}</strong></button>`).join("")}
@@ -611,11 +692,37 @@ function vistaSheet() {
   }
   if (s.tipo === "ajuste") {
     const p = state.productos.find((x) => x.id === s.id);
+    const lugar = s.lugar || lugarConteo();
     return `<div class="velo"><div class="caja"><h2>Ajustar ${esc(p?.descripcion || "")}</h2>
-      <p class="muted">Sistema: ${p?.stock || 0}</p>
+      ${p ? htmlNombre(p, "todos") : ""}
+      <label class="f">Lugar<select id="ajusteLugar">${listaLugares(state.config).map((n) => `<option ${n === lugar ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></label>
+      <p class="muted">En ese lugar: ${p ? stockDe(p, lugar) : 0}</p>
       <label class="f">Cantidad contada<input id="ajusteCant" inputmode="numeric"></label>
       <label class="f">Motivo<input id="ajusteMotivo" placeholder="Rotura, conteo…"></label>
       <button class="btn" type="button" data-act="ajuste-guardar">Ajustar</button>
+      <button class="btn-ghost" type="button" data-act="cerrar-sheet">Volver</button></div></div>`;
+  }
+  if (s.tipo === "pasar") {
+    const p = state.productos.find((x) => x.id === s.id);
+    const desde = s.desde || LUGAR_DEP;
+    const hasta = s.hasta || LUGAR_CHINA;
+    const lugares = listaLugares(state.config);
+    const titulo = hasta === LUGAR_CHINA && desde === LUGAR_DEP ? "Entregar a China Market" : "Pasar de lugar";
+    return `<div class="velo"><div class="caja"><h2>${titulo}</h2>
+      ${p ? htmlNombre(p, "todos") : `<label class="f">Producto<select id="pasarProd"><option value="">Elegí</option>${productosVivos().map((x) => `<option value="${esc(x.id)}">${esc(x.descripcion)} · ${stockDe(x, desde)}</option>`).join("")}</select></label>`}
+      <label class="f">Desde<select id="pasarDesde">${lugares.map((n) => `<option ${n === desde ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></label>
+      <label class="f">Hacia<select id="pasarHacia">${lugares.map((n) => `<option ${n === hasta ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></label>
+      <label class="f">Unidades<input id="pasarQty" inputmode="numeric" value="${s.qty || 1}"></label>
+      <button class="btn" type="button" data-act="pasar-guardar">${hasta === LUGAR_CHINA ? "Entregar a China Market" : "Pasar"}</button>
+      <button class="btn-ghost" type="button" data-act="cerrar-sheet">Volver</button></div></div>`;
+  }
+  if (s.tipo === "aplicar-todos") {
+    const filas = s.filas || [];
+    return `<div class="velo"><div class="caja"><h2>Aplicar margen a todos</h2>
+      <p class="small muted">${filas.length} precios cambian. Redondeo a Gs. 500. Los que ya dan igual no se tocan.</p>
+      ${filas.slice(0, 40).map((f) => `<div class="row"><span class="grow">${esc(f.nombre)}</span><b>${fmtGs(f.viejo)} → ${fmtGs(f.nuevo)}</b></div>`).join("")}
+      ${filas.length > 40 ? `<p class="small muted">Y ${filas.length - 40} más.</p>` : ""}
+      <button class="btn" type="button" data-act="aplicar-todos-ok">Aplicar</button>
       <button class="btn-ghost" type="button" data-act="cerrar-sheet">Volver</button></div></div>`;
   }
   return "";
@@ -631,6 +738,7 @@ function leerPedidoForm() {
   const cot = $("pedCot"); if (cot) b.cotizacion = redondearGs(cot.value);
   const tr = $("pedTrans"); if (tr) b.transportePct = (Number(String(tr.value).replace(",", ".")) || 0) / 100;
   const mg = $("pedMargen"); if (mg) b.margen = (Number(String(mg.value).replace(",", ".")) || 0) / 100;
+  const lug = $("pedLugar"); if (lug) b.lugarEntrada = lug.value;
   const pago = $("pedPago"); if (pago) b.transferencia = redondearGs(pago.value);
   recalcularPedido();
 }
@@ -643,7 +751,10 @@ function recalcularPedido() {
       cajas: l.cajas, unidCaja: l.unidCaja, costoUsd: l.costoUsd, costoGs: l.costoGs,
       moneda: b.moneda, cotizacion: b.cotizacion, transportePct: b.transportePct, margen: b.margen,
     });
-    return { ...l, ...calc, precioVenta: l.precioManual ? redondearGs(l.precioVenta) : calc.precioVenta };
+    const modo = b.margenModo || configMargen(state.config).modo;
+    const sug = precioDesdeMargen(calc.costoFinalGs, (Number(b.margen) || 0) * 100, modo);
+    const precio = l.precioManual ? redondearGs(l.precioVenta) : (sug == null ? calc.precioVenta : sug);
+    return { ...l, ...calc, precioVenta: precio };
   });
   Object.assign(b, totalesPedido(b.lineas, b.transferencia));
 }
@@ -671,9 +782,12 @@ async function recibir() {
     if (!(l.unidades > 0)) { toast("Hay una línea sin unidades"); return; }
     let p = l.productoId ? state.productos.find((x) => x.id === l.productoId) : null;
     if (!p && l.codigo) p = state.productos.find((x) => norm(x.codigo) === norm(l.codigo));
-    const antes = p ? (p.stock || 0) : 0;
-    const costo = promedioPonderado(antes, p ? p.costo : 0, l.unidades, l.costoFinalGs);
+    const lugar = b.lugarEntrada || lugarCompraActual();
+    const base = p || { stock: 0 };
+    const movido = moverEnLugar(base, lugar, l.unidades);
+    const costo = promedioPonderado(stockDe(base), p ? p.costo : 0, l.unidades, l.costoFinalGs);
     const id = p ? p.id : idProducto(l.codigo || l.descripcion);
+    const yaTienePrecio = p && Number(p.precio) > 0;
     const doc = {
       ...(p || {}),
       id,
@@ -681,11 +795,12 @@ async function recibir() {
       descripcion: l.descripcion || (p && p.descripcion) || l.codigo,
       categoria: (p && p.categoria) || l.categoria || adivinarCategoria(l.descripcion),
       costo,
-      precio: p && p.precioManual ? p.precio : (l.precioVenta || (p && p.precio) || 0),
+      precio: yaTienePrecio ? p.precio : (l.precioVenta || 0),
       precioManual: !!(p && p.precioManual),
-      stock: antes + l.unidades,
+      stock: movido.stock,
+      lugares: movido.lugares,
       minimo: p ? p.minimo || 0 : 0,
-      ubicacion: (p && p.ubicacion) || state.config.ubicacion || "Depósito",
+      ubicacion: lugar,
       unidCaja: l.unidCaja || (p && p.unidCaja) || 1,
       costoUsd: l.costoUsd || (p && p.costoUsd) || null,
       foto: (p && p.foto) || "",
@@ -725,8 +840,19 @@ async function anular(tipo, id, motivo) {
     for (const it of v.items || []) {
       const p = state.productos.find((x) => x.id === it.productoId);
       if (!p) continue;
-      const stock = (p.stock || 0) + it.cant;
-      pares.push({ col: "productos", doc: { ...p, stock } });
+      const devuelto = it.tomado && typeof it.tomado === "object" ? it.tomado : null;
+      let lugares;
+      let stock;
+      if (devuelto) {
+        lugares = { ...lugaresProducto(p) };
+        for (const [lug, q] of Object.entries(devuelto)) lugares[lug] = (lugares[lug] || 0) + Number(q || 0);
+        stock = Object.values(lugares).reduce((s, n) => s + n, 0);
+      } else {
+        const sumado = moverEnLugar(p, LUGAR_DEP, it.cant);
+        lugares = sumado.lugares;
+        stock = sumado.stock;
+      }
+      pares.push({ col: "productos", doc: { ...p, stock, lugares } });
       pares.push({ col: "movimientos", doc: {
         id: nid("m"), fecha: fechaISO(), tipo: "ajuste", productoId: p.id, codigo: p.codigo,
         descripcion: p.descripcion, cantidad: it.cant, costoUnitario: null, refTipo: "anulacion",
@@ -747,9 +873,10 @@ async function anular(tipo, id, motivo) {
       for (const l of p.lineas || []) {
         const prod = state.productos.find((x) => x.id === l.productoId);
         if (!prod) continue;
-        const stock = (prod.stock || 0) - (l.unidades || 0);
-        const costo = revertirCosto(prod.stock || 0, prod.costo || 0, l.unidades || 0, l.costoFinalGs || 0);
-        pares.push({ col: "productos", doc: { ...prod, stock, costo } });
+        const lugar = p.lugarEntrada || LUGAR_DEP;
+        const movido = moverEnLugar(prod, lugar, -(l.unidades || 0));
+        const costo = revertirCosto(stockDe(prod), prod.costo || 0, l.unidades || 0, l.costoFinalGs || 0);
+        pares.push({ col: "productos", doc: { ...prod, stock: movido.stock, lugares: movido.lugares, costo } });
         pares.push({ col: "movimientos", doc: {
           id: nid("m"), fecha: fechaISO(), tipo: "salida", productoId: prod.id, codigo: prod.codigo,
           descripcion: prod.descripcion, cantidad: -(l.unidades || 0), costoUnitario: l.costoFinalGs,
@@ -823,21 +950,25 @@ async function cobrar() {
   let total = 0;
   let costo = 0;
   const bajos = [];
+  const memoria = new Map();
+  const lugarVenta = lugarVentaActual();
   for (const it of ui.carrito) {
-    const p = state.productos.find((x) => x.id === it.productoId);
-    if (!p) continue;
+    const base = memoria.get(it.productoId) || state.productos.find((x) => x.id === it.productoId);
+    if (!base) continue;
     const cant = Math.max(1, Math.round(Number(it.cant) || 1));
     const precio = redondearGs(it.precio);
-    items.push({ productoId: p.id, codigo: p.codigo, descripcion: p.descripcion, cant, precio, costo: p.costo || 0 });
+    const sacado = sacarStock(base, lugarVenta, cant);
+    items.push({ productoId: base.id, codigo: base.codigo, descripcion: base.descripcion, cant, precio, costo: base.costo || 0, lugar: lugarVenta, tomado: sacado.tomado });
     total += precio * cant;
-    costo += (p.costo || 0) * cant;
-    const stock = (p.stock || 0) - cant;
-    if (stock < 0) bajos.push(p.descripcion);
-    pares.push({ col: "productos", doc: { ...p, stock } });
+    costo += (base.costo || 0) * cant;
+    if (sacado.avisos.length) bajos.push(base.descripcion + " (" + sacado.avisos.join(", ") + ")");
+    const doc = { ...base, stock: sacado.stock, lugares: sacado.lugares };
+    memoria.set(base.id, doc);
+    pares.push({ col: "productos", doc });
     pares.push({ col: "movimientos", doc: {
-      id: nid("m"), fecha: fechaISO(), tipo: "salida", productoId: p.id, codigo: p.codigo,
-      descripcion: p.descripcion, cantidad: -cant, costoUnitario: p.costo || 0,
-      refTipo: "venta", refId: ventaId, nota: "Venta", por: state.usuario, createdAt: ahora,
+      id: nid("m"), fecha: fechaISO(), tipo: "salida", productoId: base.id, codigo: base.codigo,
+      descripcion: base.descripcion, cantidad: -cant, costoUnitario: base.costo || 0,
+      refTipo: "venta", refId: ventaId, nota: "Venta · " + lugarVenta, por: state.usuario, createdAt: ahora,
     }});
   }
   if (!items.length) return;
@@ -852,7 +983,156 @@ async function cobrar() {
   ui.cliente = "";
   guardarCarrito();
   await guardarVarios(pares);
-  toast(bajos.length ? "Vendido. Quedó en negativo: " + bajos[0] : "Venta guardada · " + fmtGs(total));
+  toast(bajos.length ? "Venta guardada. " + bajos[0] : "Venta guardada · " + fmtGs(total));
+}
+
+function lugarConteo() {
+  const v = ui.vistaStock;
+  if (v && v !== "todos" && v !== "lista" && v !== "deposito") return v;
+  return LUGAR_DEP;
+}
+function leerMargenProducto() {
+  const pct = Number(String($("pmargen")?.value ?? "").replace(",", "."));
+  const modo = ui.margenModo || configMargen(state.config).modo;
+  return { pct: Number.isFinite(pct) ? pct : configMargen(state.config).pct, modo };
+}
+function refrescarPrecios() {
+  const vp = $("vistaPrecio");
+  if (vp && $("pcosto")) {
+    const costo = redondearGs($("pcosto").value);
+    const { pct, modo } = leerMargenProducto();
+    const precio = precioDesdeMargen(costo, pct, modo);
+    vp.textContent = precio == null
+      ? "El margen sobre venta tiene que ser menor a 100 %."
+      : `Quedaría ${fmtGs(precio)} · sobre costo ${fmtPct(margenSobreCosto(precio, costo))} · sobre venta ${fmtPct(margenSobreVenta(precio, costo))}`;
+  }
+  const aj = $("ajPreview");
+  if (aj && $("ajCosto")) {
+    const costo = redondearGs($("ajCosto").value || 0);
+    const pct = Number(String($("ajMargen")?.value || configMargen(state.config).pct).replace(",", "."));
+    const modo = ui.margenCasa || configMargen(state.config).modo;
+    const precio = precioDesdeMargen(costo, pct, modo);
+    aj.textContent = precio == null
+      ? "El margen sobre venta tiene que ser menor a 100 %."
+      : `Con costo ${fmtGs(costo)} el precio queda ${fmtGs(precio)} (a Gs. 500). Sobre costo ${fmtPct(margenSobreCosto(precio, costo))}, sobre venta ${fmtPct(margenSobreVenta(precio, costo))}.`;
+  }
+}
+async function aplicarMargen() {
+  const costo = redondearGs($("pcosto")?.value || 0);
+  const { pct, modo } = leerMargenProducto();
+  const nuevo = precioDesdeMargen(costo, pct, modo);
+  if (nuevo == null) { toast("El margen sobre venta tiene que ser menor a 100 %."); return; }
+  const campo = $("pprecio");
+  const viejo = redondearGs(campo?.value || 0);
+  if (campo) campo.value = String(nuevo);
+  ui.margenModo = modo;
+  if (!ui.productoId) { toast(`Precio ${fmtGs(nuevo)}. Guardá la ficha.`); refrescarPrecios(); return; }
+  const p = state.productos.find((x) => x.id === ui.productoId);
+  if (!p) return;
+  await guardar("productos", { ...p, costo, precio: nuevo, precioManual: true, margenPct: pct, margenModo: modo });
+  toast(`${fmtGs(viejo || p.precio)} → ${fmtGs(nuevo)}`);
+}
+async function guardarMargen() {
+  const pct = Number(String($("ajMargen")?.value || "").replace(",", "."));
+  if (!Number.isFinite(pct) || pct < 0) { toast("Escribí el margen"); return; }
+  const modo = ui.margenCasa || configMargen(state.config).modo;
+  if (modo === "venta" && pct >= 100) { toast("Sobre venta tiene que ser menor a 100 %."); return; }
+  await guardar("config", { ...state.config, id: "app", margenPct: pct, margenModo: modo, margen: pct / 100 });
+  toast("Margen guardado");
+}
+function filasAplicarTodos() {
+  const g = configMargen(state.config);
+  const pct = $("ajMargen") ? Number(String($("ajMargen").value).replace(",", ".")) : g.pct;
+  const modo = ui.margenCasa || g.modo;
+  return productosVivos().map((p) => {
+    const nuevo = precioDesdeMargen(p.costo, pct, modo);
+    return { id: p.id, nombre: p.descripcion, viejo: redondearGs(p.precio), nuevo, pct, modo };
+  }).filter((f) => f.nuevo != null && f.nuevo !== f.viejo);
+}
+function verAplicarTodos() {
+  const modo = ui.margenCasa || configMargen(state.config).modo;
+  const pct = Number(String($("ajMargen")?.value || "").replace(",", "."));
+  if (modo === "venta" && pct >= 100) { toast("Sobre venta tiene que ser menor a 100 %."); return; }
+  const filas = filasAplicarTodos();
+  if (!filas.length) { toast("Todos los precios ya están en ese margen"); return; }
+  ui.sheet = { tipo: "aplicar-todos", filas };
+  pintar();
+}
+async function aplicarTodos() {
+  const filas = ui.sheet && ui.sheet.filas || [];
+  const pares = [];
+  for (const f of filas) {
+    const p = state.productos.find((x) => x.id === f.id);
+    if (!p || f.nuevo == null) continue;
+    pares.push({ col: "productos", doc: { ...p, precio: f.nuevo, precioManual: true, margenPct: f.pct, margenModo: f.modo } });
+  }
+  if (!pares.length) { ui.sheet = null; pintar(); return; }
+  ui.sheet = null;
+  await guardarVarios(pares);
+  toast(`Margen aplicado a ${pares.length} productos`);
+}
+async function guardarLugares() {
+  const inputs = [...document.querySelectorAll("[data-lugar-nom]")];
+  const renombres = [];
+  const lugares = [];
+  for (const inp of inputs) {
+    const nuevo = inp.value.trim();
+    const viejo = inp.dataset.orig || "";
+    if (!nuevo) continue;
+    if (!lugares.includes(nuevo)) lugares.push(nuevo);
+    if (viejo && viejo !== nuevo) renombres.push([viejo, nuevo]);
+  }
+  const extra = ($("ajNuevoLugar")?.value || "").trim();
+  if (extra && !lugares.includes(extra)) lugares.push(extra);
+  if (!lugares.length) { toast("Dejá al menos un lugar"); return; }
+  const pares = [{ col: "config", doc: {
+    ...state.config, id: "app", lugares,
+    lugarCompra: $("ajCompra")?.value || lugares[0],
+    lugarVenta: $("ajVenta")?.value || LUGAR_DEP,
+  } }];
+  if (renombres.length) {
+    for (const p of state.productos) {
+      if (!p.lugares) continue;
+      const lugaresP = { ...p.lugares };
+      let cambio = false;
+      for (const [viejo, nuevo] of renombres) {
+        if (lugaresP[viejo] == null) continue;
+        lugaresP[nuevo] = (lugaresP[nuevo] || 0) + lugaresP[viejo];
+        delete lugaresP[viejo];
+        cambio = true;
+      }
+      if (cambio) pares.push({ col: "productos", doc: { ...p, lugares: lugaresP, stock: Object.values(lugaresP).reduce((s, n) => s + n, 0) } });
+    }
+  }
+  await guardarVarios(pares);
+  toast("Lugares guardados");
+}
+async function pasarLugar() {
+  const s = ui.sheet || {};
+  const id = s.id || $("pasarProd")?.value;
+  const p = state.productos.find((x) => x.id === id);
+  const desde = $("pasarDesde")?.value || LUGAR_DEP;
+  const hasta = $("pasarHacia")?.value || LUGAR_CHINA;
+  const qty = Math.round(Number($("pasarQty")?.value || 0));
+  if (!p) { toast("Elegí el producto"); return; }
+  if (desde === hasta) { toast("Elegí dos lugares distintos"); return; }
+  if (qty <= 0) { toast("Escribí las unidades"); return; }
+  if (stockDe(p, desde) < qty) { toast(`En ${desde} hay ${stockDe(p, desde)}`); return; }
+  const salio = moverEnLugar(p, desde, -qty);
+  const entro = moverEnLugar({ ...p, lugares: salio.lugares, stock: salio.stock }, hasta, qty);
+  const ahora = new Date().toISOString();
+  ui.sheet = null;
+  await guardarVarios([
+    { col: "productos", doc: { ...p, lugares: entro.lugares, stock: entro.stock } },
+    { col: "movimientos", doc: {
+      id: nid("m"), fecha: fechaISO(), tipo: "transferencia", productoId: p.id, codigo: p.codigo,
+      descripcion: p.descripcion, cantidad: 0, costoUnitario: p.costo || 0,
+      refTipo: "pasa", refId: p.id, lugarOrigen: desde, lugarDestino: hasta,
+      nota: desde === LUGAR_DEP && hasta === LUGAR_CHINA ? `Entrega a China Market · ${qty}` : `${desde} → ${hasta} · ${qty}`,
+      por: state.usuario, createdAt: ahora,
+    } },
+  ]);
+  toast(hasta === LUGAR_CHINA ? `Entregado a China Market · ${qty}` : `Pasaron ${qty}`);
 }
 
 function sumar(id) {
@@ -889,18 +1169,23 @@ async function guardarProducto() {
   if (!precio && costo) precio = redondearGs(costo * (1 + (state.config.margen ?? MARGEN_DEFAULT)));
   const stockNuevo = Math.round(Number($("pstock")?.value || 0));
   const ahora = new Date().toISOString();
+  const entrada = !previo ? moverEnLugar({ stock: 0 }, LUGAR_DEP, stockNuevo) : null;
+  const marg = leerMargenProducto();
   const doc = {
     ...(previo || {}),
     id,
     codigo: cod,
     descripcion,
     categoria: ($("pcat")?.value || "").trim() || adivinarCategoria(descripcion),
-    ubicacion: ($("plugar")?.value || "").trim() || "Depósito",
+    ubicacion: previo ? (previo.ubicacion || LUGAR_DEP) : LUGAR_DEP,
     costo,
     precio,
-    precioManual: true,
+    precioManual: previo ? !!previo.precioManual : !!precio,
+    margenPct: marg.pct,
+    margenModo: marg.modo,
     minimo: Math.max(0, Math.round(Number($("pmin")?.value || 0))),
-    stock: previo ? previo.stock || 0 : stockNuevo,
+    stock: previo ? stockDe(previo) : entrada.stock,
+    lugares: previo && previo.lugares ? previo.lugares : (entrada ? entrada.lugares : undefined),
     foto: (ui.form && ui.form.foto) || (previo && previo.foto) || "",
     activo: previo ? previo.activo !== false : true,
     unidCaja: (previo && previo.unidCaja) || 1,
@@ -912,7 +1197,7 @@ async function guardarProducto() {
     pares.push({ col: "movimientos", doc: {
       id: nid("m"), fecha: fechaISO(), tipo: "entrada", productoId: id, codigo: cod,
       descripcion, cantidad: stockNuevo, costoUnitario: costo, refTipo: "alta", refId: id,
-      nota: "Stock inicial", por: state.usuario, createdAt: ahora,
+      nota: "Stock inicial en Depósito", por: state.usuario, createdAt: ahora,
     }});
   }
   await guardarVarios(pares);
@@ -953,7 +1238,9 @@ function pedidoNuevo(lineas) {
     cotizacion: cfg.cotizacion || 5800,
     transportePct: cfg.transporte ?? 0.35,
     transferencia: 0,
-    margen: cfg.margen ?? MARGEN_DEFAULT,
+    margen: (configMargen(cfg).pct || 80) / 100,
+    margenModo: configMargen(cfg).modo,
+    lugarEntrada: cfg.lugarCompra || LUGAR_DEP,
     estado: "borrador",
     lineas: lineas || [],
     stockAplicado: false,
@@ -1007,13 +1294,31 @@ document.body.addEventListener("click", async (ev) => {
     if (act === "cobrar") return cobrar();
     if (act === "toggle-hist") { ui.hist = !ui.hist; pintar(); return; }
     if (act === "vista-stock") { ui.vistaStock = b.dataset.v; pintar(); return; }
+    if (act === "lugar-venta") { ui.lugarVenta = b.dataset.lugar; pintar(); return; }
+    if (act === "modo-margen") { ui.margenModo = b.dataset.m; pintar(); return; }
+    if (act === "modo-casa") { ui.margenCasa = b.dataset.m; pintar(); return; }
+    if (act === "modo-pedido") { leerPedidoForm(); ui.borrador.margenModo = b.dataset.m; recalcularPedido(); pintar(); return; }
+    if (act === "aplicar-margen") return aplicarMargen();
+    if (act === "guardar-margen") return guardarMargen();
+    if (act === "aplicar-todos-ver") return verAplicarTodos();
+    if (act === "aplicar-todos-ok") return aplicarTodos();
+    if (act === "guardar-lugares") return guardarLugares();
+    if (act === "entregar-china") { ui.sheet = { tipo: "pasar", id: "", desde: LUGAR_DEP, hasta: LUGAR_CHINA, qty: 1 }; pintar(); return; }
+    if (act === "pasar-abrir") { ui.sheet = { tipo: "pasar", id: b.dataset.id, desde: LUGAR_DEP, hasta: LUGAR_CHINA, qty: 1 }; pintar(); return; }
+    if (act === "pasar-guardar") return pasarLugar();
     if (act === "abrir") { ui.abierto = ui.abierto === b.dataset.id ? "" : b.dataset.id; pintar(); return; }
     if (act === "producto-nuevo") {
       ui.productoId = null;
       ui.form = { descripcion: b.dataset.nombre || "", categoria: adivinarCategoria(b.dataset.nombre || "") };
       return ir("producto");
     }
-    if (act === "ir-producto") { ui.productoId = b.dataset.id; ui.form = null; return ir("producto"); }
+    if (act === "ir-producto") {
+      const p = state.productos.find((x) => x.id === b.dataset.id);
+      ui.productoId = b.dataset.id;
+      ui.form = null;
+      ui.margenModo = margenProductoForm(p || {}).modo;
+      return ir("producto");
+    }
     if (act === "guardar-producto") return guardarProducto();
     if (act === "pedido-nuevo") return pedidoNuevo();
     if (act === "abrir-pedido") {
@@ -1055,7 +1360,7 @@ document.body.addEventListener("click", async (ev) => {
       return pedidoNuevo(lineas);
     }
     if (act === "conteo-nuevo") {
-      ui.conteo = { items: {} };
+      ui.conteo = { items: {}, lugar: lugarConteo() };
       pintar();
       return;
     }
@@ -1180,12 +1485,7 @@ document.body.addEventListener("change", async (ev) => {
       pintar();
     } catch (e) { toast("No se pudo la foto"); }
   }
-  if (t.id === "pcosto") {
-    const costo = redondearGs(t.value);
-    const precio = $("pprecio");
-    const margen = state.config.margen ?? MARGEN_DEFAULT;
-    if (precio && !precio.value.trim() && costo) precio.placeholder = String(redondearGs(costo * (1 + margen)));
-  }
+  if (t.id === "pcosto" || t.id === "pmargen" || t.id === "ajCosto" || t.id === "ajMargen") refrescarPrecios();
 });
 
 document.body.addEventListener("submit", async (ev) => {
@@ -1261,14 +1561,17 @@ async function cerrarConteo() {
     if (raw == null || String(raw).trim() === "") continue;
     const contado = Math.round(Number(raw));
     if (!Number.isFinite(contado)) continue;
-    const delta = contado - (p.stock || 0);
-    detalle.push({ productoId: p.id, sistema: p.stock || 0, contado });
+    const lugar = ui.conteo?.lugar || lugarConteo();
+    const sistema = stockDe(p, lugar);
+    const delta = contado - sistema;
+    detalle.push({ productoId: p.id, sistema, contado, lugar });
     if (!delta) continue;
-    pares.push({ col: "productos", doc: { ...p, stock: contado } });
+    const movido = moverEnLugar(p, lugar, delta);
+    pares.push({ col: "productos", doc: { ...p, stock: movido.stock, lugares: movido.lugares } });
     pares.push({ col: "movimientos", doc: {
       id: nid("m"), fecha: fechaISO(), tipo: "ajuste", productoId: p.id, codigo: p.codigo,
       descripcion: p.descripcion, cantidad: delta, costoUnitario: delta > 0 ? p.costo || 0 : null,
-      refTipo: "conteo", refId: id, nota: "Conteo", por: state.usuario, createdAt: ahora,
+      refTipo: "conteo", refId: id, nota: "Conteo " + lugar, por: state.usuario, createdAt: ahora,
     }});
   }
   if (!detalle.length) { toast("No escribiste ninguna cantidad"); return; }
@@ -1283,17 +1586,19 @@ async function guardarAjuste() {
   const p = state.productos.find((x) => x.id === s.id);
   const contado = Math.round(Number($("ajusteCant").value));
   const motivo = ($("ajusteMotivo").value || "").trim();
+  const lugar = ($("ajusteLugar") && $("ajusteLugar").value) || lugarConteo();
   if (!p || !Number.isFinite(contado)) { toast("Falta la cantidad"); return; }
   if (motivo.length < 3) { toast("Escribí el motivo"); return; }
-  const delta = contado - (p.stock || 0);
+  const delta = contado - stockDe(p, lugar);
   const ahora = new Date().toISOString();
   if (!delta) { ui.sheet = null; toast("Igual al sistema"); pintar(); return; }
+  const movido = moverEnLugar(p, lugar, delta);
   await guardarVarios([
-    { col: "productos", doc: { ...p, stock: contado } },
+    { col: "productos", doc: { ...p, stock: movido.stock, lugares: movido.lugares } },
     { col: "movimientos", doc: {
       id: nid("m"), fecha: fechaISO(), tipo: "ajuste", productoId: p.id, codigo: p.codigo,
       descripcion: p.descripcion, cantidad: delta, costoUnitario: delta > 0 ? p.costo || 0 : null,
-      refTipo: "ajuste", refId: p.id, nota: motivo, por: state.usuario, createdAt: ahora,
+      refTipo: "ajuste", refId: p.id, nota: motivo + " · " + lugar, por: state.usuario, createdAt: ahora,
     } },
   ]);
   ui.sheet = null;

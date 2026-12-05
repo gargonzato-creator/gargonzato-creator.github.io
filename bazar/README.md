@@ -21,6 +21,10 @@ En el iPhone o iPad: Safari → Compartir → **Agregar a inicio**. El ícono es
 
 Sin conexión se guarda en el aparato y sube al volver la señal.
 
+El margen de la casa arranca en 80 % sobre el costo (precio = costo × 1,8), como la planilla. También se puede calcular sobre la venta (precio = costo ÷ (1 − %); el % tiene que ser menor a 100). Los precios nuevos se redondean a Gs. 500. Los precios que ya están cargados no cambian hasta tocar «Aplicar margen» o «Aplicar a todos».
+
+No hay local. El stock que ya estaba queda en Depósito. China Market es lo que se le entrega a Ali. La venta sale de Depósito, salvo que elijas China Market. «Entregar a China Market» pasa unidades de Depósito a China Market. Si un producto no tiene lugares guardados, todo su stock cuenta como Depósito.
+
 ## Acceso (lo que tiene que hacer Tomás)
 
 No hay contraseñas en el código.
