@@ -19,7 +19,7 @@ fs.forEach(function(x){var r=indexedDB.open(x.name);r.onsuccess=function(){var d
 <link rel="manifest" href="manifest.webmanifest?v=3.3">
 <link rel="icon" href="icon-192.png?v=3.3">
 <link rel="apple-touch-icon" href="icon-180.png?v=3.3">
-<link rel="stylesheet" href="styles.css?v=9">
+<link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
 <header id="top">
@@ -87,6 +87,13 @@ fs.forEach(function(x){var r=indexedDB.open(x.name);r.onsuccess=function(){var d
       <div id="tMapa" class="tabpane">
         <nav class="sectores" id="navSectores" aria-label="Sector del mapa"></nav>
         <div id="mapaZonas"></div>
+        <div id="barraUnir" class="barra-unir hidden">
+          <div id="unirTexto" class="unir-texto">Tocá las mesas del sector que querés unir.</div>
+          <div class="row">
+            <button class="btn" id="btnUnirCancelar" type="button">Cancelar</button>
+            <button class="btn primary" id="btnUnirOk" type="button" disabled>Unir</button>
+          </div>
+        </div>
         <p class="muted small mapa-hint">Los números se repiten entre sectores: se muestra el sector (ej. Patio 3).</p>
         <div class="leyenda">
           <span><i class="dot libre"></i> Libre</span>
@@ -94,6 +101,7 @@ fs.forEach(function(x){var r=indexedDB.open(x.name);r.onsuccess=function(){var d
           <span><i class="dot ocupada"></i> Ocupada</span>
           <span><i class="dot deshabilitada"></i> Deshabilitada</span>
         </div>
+        <button class="btn" id="btnUnir" type="button">Unir mesas</button>
       </div>
       <div id="tLista" class="tabpane hidden">
         <button class="btn big" id="btnImprimir" type="button">Imprimir</button>
@@ -139,8 +147,11 @@ fs.forEach(function(x){var r=indexedDB.open(x.name);r.onsuccess=function(){var d
   <div class="sheet" id="sheetBox"></div>
 </div>
 <div id="toast" class="toast hidden"></div>
-<footer>Esto no está conectado a Bims ni a Google Calendar.<div id="versionApp" class="ver"></div></footer>
+<footer>
+  <div class="conex"><span id="conCal" class="con warn">Calendar: …</span><span id="conBims" class="con off">Bims: no conectado</span></div>
+  <div id="versionApp" class="ver"></div>
+</footer>
 <div id="hojaImpresion" class="hidden" hidden></div>
-<script type="module" src="app.js?v=11"></script>
+<script type="module" src="app.js?v=12"></script>
 </body>
 </html>

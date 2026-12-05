@@ -16,7 +16,7 @@ const firebaseConfig = {
   appId: "1:1058376237664:web:b3d63e5d6de5c759b57905"
 };
 
-export const APP_VERSION = "v3.4 (28/11)";
+export const APP_VERSION = "v3.5 (05/12)";
 // Misma cuenta compartida del personal que Inventario. No se crean claves nuevas.
 const CUENTA_PERSONAL = "personal.inventario@tg-apps-bbde7.firebaseapp.com";
 const TZ = "America/Asuncion";
@@ -24,6 +24,8 @@ const COL_ROOT = "reservas_carnes";
 const PATH_CONFIG = `${COL_ROOT}/config`;
 const PATH_MESAS = `${PATH_CONFIG}/mesas`;
 const PATH_RESERVAS = `${PATH_CONFIG}/reservas`;
+const PATH_UNIONES = `${PATH_CONFIG}/uniones`;
+const PATH_SYNC_CAL = `${PATH_CONFIG}/sync/calendar`;
 
 const TURNO_DEFAULT = { id: "sabado-noche", nombre: "Sábado noche", llegada_desde: "20:00", llegada_hasta: "22:00" };
 const MAPA_VERSION = "bims-pos-v3";
@@ -185,6 +187,9 @@ const st = {
   config: null,
   mesas: [],
   reservas: [],
+  uniones: [],
+  syncCal: undefined,
+  unir: null,
   editando: false,
   sembrando: false,
   unsub: {},
@@ -385,6 +390,10 @@ function escuchar() {
     sembrarSiFalta();
     pintar();
   }, (e) => { console.warn("config", e); toast("No se pudo leer la configuración"); });
+  st.unsub.syncCal = onSnapshot(doc(db, PATH_SYNC_CAL), (snap) => {
+    st.syncCal = snap.exists() ? snap.data() : null;
+    pintarConexiones();
+  }, (e) => { console.warn("syncCal", e); st.syncCal = undefined; pintarConexiones(); });
   st.unsub.mesas = onSnapshot(collection(db, PATH_MESAS), (snap) => {
     st.mesas = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
     st.mesasCargadas = true;
@@ -395,7 +404,14 @@ function escuchar() {
 }
 function escucharReservas() {
   if (st.unsub.reservas) { try { st.unsub.reservas(); } catch {} }
+  if (st.unsub.uniones) { try { st.unsub.uniones(); } catch {} }
   if (!st.uid || !st.fecha) return;
+  st.uniones = [];
+  const qu = query(collection(db, PATH_UNIONES), where("fecha", "==", st.fecha));
+  st.unsub.uniones = onSnapshot(qu, (snap) => {
+    st.uniones = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+    pintar();
+  }, (e) => { console.warn("uniones", e); });
   const q = query(collection(db, PATH_RESERVAS), where("fecha", "==", st.fecha));
   st.unsub.reservas = onSnapshot(q, (snap) => {
     st.reservas = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
@@ -411,8 +427,17 @@ function reservasDelTurno() {
 function reservasActivasEnMesa(mesaId) {
   return reservasDelTurno().filter((r) => r.mesaId === mesaId && r.estado !== "cancelada" && r.estado !== "no_se_presento");
 }
+function unionesActivas() {
+  const tid = turnoActual().id;
+  return st.uniones.filter((u) => u.activa !== false && (u.turnoId || TURNO_DEFAULT.id) === tid && Array.isArray(u.mesaIds));
+}
+function unionDeMesa(mesaId) {
+  return unionesActivas().find((u) => u.mesaIds.includes(mesaId)) || null;
+}
 function estadoMesa(mesa) {
   if (mesa.habilitada === false) return "deshabilitada";
+  const un = unionDeMesa(mesa.id);
+  if (un) return un.estado === "reservada" ? "reservada" : "ocupada";
   const rs = reservasActivasEnMesa(mesa.id);
   if (rs.some((r) => r.estado === "llego")) return "ocupada";
   if (rs.some((r) => r.estado === "confirmada" || r.estado === "pendiente")) return "reservada";
@@ -480,6 +505,8 @@ function pintar() {
   document.body.classList.toggle("mapa-foco", !!enMapa);
   if (st.editando) { pintarMapa($("#mapaEditar"), true); pintarTurnosEditar(); }
   else { pintarResumen(); pintarMapa($("#mapaZonas"), false); pintarLista(); }
+  pintarBarraUnir();
+  pintarConexiones();
   const el = $("#versionApp");
   if (el) el.textContent = `App ${APP_VERSION}`;
 }
@@ -518,6 +545,7 @@ function pintarSectorNav(root) {
   ).join("");
   root.querySelectorAll("[data-zona]").forEach((b) => {
     b.onclick = () => {
+      if (st.sector !== b.dataset.zona && st.unir) st.unir.ids = [];
       st.sector = b.dataset.zona;
       try { sessionStorage.setItem("resac_sector", st.sector); } catch {}
       pintar();
@@ -654,6 +682,54 @@ function layoutSector(mesas, availW, maxH) {
   const pos = new Map(items.map((t) => [t.id, { cx: t.cx, cy: t.cy, w: t.w, h: t.h }]));
   return { w: Math.round(mapW), h: Math.round(mapH), pos };
 }
+// Tablet / iPad: el plano de Bims es 1920×1200, así que los % de x/w se miden sobre 1920 y los de y/h sobre 1200.
+// Se escala todo con UN solo factor (sin deformar) para que las mesas conserven su proporción real.
+const DISENO_W = 1920, DISENO_H = 1200;
+const MESA_MIN_ANCHO_PX = 48;
+const ANCHO_TABLET_PX = 640;
+function layoutSectorAncho(mesas, availW, maxH) {
+  const MIN = MESA_MIN_ANCHO_PX, GAP = 8, MARGIN = 12;
+  const raw = mesas.map((m) => ({
+    id: m.id,
+    cx: (Number(m.x) || 50) * DISENO_W / 100,
+    cy: (Number(m.y) || 50) * DISENO_H / 100,
+    w: (Number(m.w) || 10) * DISENO_W / 100,
+    h: (Number(m.h) || 10) * DISENO_H / 100,
+  }));
+  if (!raw.length) return { w: availW, h: 200, pos: new Map() };
+  const x0 = Math.min(...raw.map((t) => t.cx - t.w / 2)), x1 = Math.max(...raw.map((t) => t.cx + t.w / 2));
+  const y0 = Math.min(...raw.map((t) => t.cy - t.h / 2)), y1 = Math.max(...raw.map((t) => t.cy + t.h / 2));
+  const bw = Math.max(1, x1 - x0), bh = Math.max(1, y1 - y0);
+  const innerW = Math.max(200, availW) - 2 * MARGIN;
+  const dimMin = Math.min(...raw.map((t) => Math.min(t.w, t.h)));
+  const sAncho = innerW / bw;
+  const sAlto = (maxH - 2 * MARGIN) / bh;
+  const sMin = MIN / dimMin;
+  // Entra a lo ancho; si la altura de la pantalla no alcanza, se achica hasta que la mesa más chica siga >= 48 px
+  // (si aun así no entra, la página se desplaza hacia abajo en vez de apretar las mesas).
+  const s = Math.min(sAncho, Math.max(sAlto, sMin), 1);
+  const items = raw.map((t) => ({
+    id: t.id,
+    cx: (t.cx - x0) * s, cy: (t.cy - y0) * s,
+    w: Math.max(t.w * s, MIN), h: Math.max(t.h * s, MIN),
+  }));
+  separarMesas(items, GAP, false);
+  let { minL, minT, maxR, maxB } = limitesMesas(items);
+  let contentW = maxR - minL;
+  if (contentW > innerW + 0.5) {
+    const k = innerW / contentW;
+    for (const t of items) t.cx = minL + (t.cx - minL) * k;
+    separarMesas(items, GAP, true);
+    ({ minL, minT, maxR, maxB } = limitesMesas(items));
+    contentW = maxR - minL;
+  }
+  const offX = MARGIN + Math.max(0, (innerW - contentW) / 2) - minL;
+  const offY = MARGIN - minT;
+  for (const t of items) { t.cx += offX; t.cy += offY; }
+  ({ maxB } = limitesMesas(items));
+  const pos = new Map(items.map((t) => [t.id, { cx: t.cx, cy: t.cy, w: t.w, h: t.h }]));
+  return { w: Math.round(availW), h: Math.ceil(maxB + MARGIN), pos, escala: s, tablet: true };
+}
 function pintarMapa(root, editando) {
   if (!root) return;
   pintarSectorNav(editando ? $("#navSectoresEditar") : $("#navSectores"));
@@ -670,7 +746,7 @@ function pintarMapa(root, editando) {
   const avail = Math.max(200, (scroll && scroll.clientWidth) || root.clientWidth || 320);
   const top = scroll ? scroll.getBoundingClientRect().top : 200;
   const maxH = Math.max(260, Math.round(window.innerHeight - top - 72));
-  const lay = layoutSector(mz, avail, maxH);
+  const lay = avail >= ANCHO_TABLET_PX ? layoutSectorAncho(mz, avail, maxH) : layoutSector(mz, avail, maxH);
   if (scroll) {
     scroll.style.height = lay.h + "px";
     scroll.style.maxHeight = lay.h + "px";
@@ -689,7 +765,9 @@ function pintarMapa(root, editando) {
       el.style.height = p.h + "px";
       el.dataset.w = String(p.w);
       el.dataset.h = String(p.h);
+      if (lay.tablet) { el.style.minWidth = "0"; el.style.minHeight = "0"; }
     });
+    if (!editando) pintarCajasUnion(mapa, lay);
   }
   root.querySelectorAll(".mesa").forEach((el) => engancharMesa(el, editando));
 }
@@ -704,12 +782,14 @@ addEventListener("resize", () => {
 });
 function htmlMesa(m, editando) {
   const est = editando ? (m.habilitada === false ? "deshabilitada" : "libre") : estadoMesa(m);
-  const r = !editando ? reservaDeMesa(m.id) : null;
-  const sub = r ? (r.nombre || "Reserva") : `${m.capacidad || "?"}p`;
+  const un = !editando ? unionDeMesa(m.id) : null;
+  const r = !editando && !un ? reservaDeMesa(m.id) : null;
+  const sub = un ? "Unión" : (r ? (r.nombre || "Reserva") : `${m.capacidad || "?"}p`);
+  const selU = !editando && st.unir && st.unir.ids.includes(m.id) ? " sel" : "";
   const label = m.nombre || m.numero || "";
   const forma = m.forma || "rect";
   const nocli = m.cliente === false ? " nocli" : "";
-  return `<button type="button" class="mesa ${est} ${forma}${editando ? " editando" : ""}${nocli}" data-id="${esc(m.id)}"
+  return `<button type="button" class="mesa ${est} ${forma}${editando ? " editando" : ""}${nocli}${un ? " unida" : ""}${selU}" data-id="${esc(m.id)}"
     data-w="${Number(m.w) || 10}" data-h="${Number(m.h) || 10}"
     style="left:${Number(m.x) || 50}%;top:${Number(m.y) || 50}%;width:${Number(m.w) || 10}%;height:${Number(m.h) || 10}%"
     aria-label="${esc(etiquetaMesa(m))}">
@@ -719,7 +799,10 @@ function htmlMesa(m, editando) {
 }
 function engancharMesa(el, editando) {
   if (!editando) {
-    el.addEventListener("click", () => abrirMesa(el.dataset.id));
+    el.addEventListener("click", () => {
+      if (st.unir) { alternarMesaUnir(el.dataset.id); return; }
+      abrirMesa(el.dataset.id);
+    });
     return;
   }
   let dragging = false, moved = false, px = 0, py = 0;
@@ -864,6 +947,188 @@ function imprimirLista() {
     }, 80);
   });
 }
+
+// ---------- Unir mesas (por fecha y turno; no cambia capacidades base) ----------
+function guardarUnion(id, datos) {
+  const vivo = { ...datos, updatedAt: serverTimestamp(), por: st.usuario || "" };
+  const respaldo = { ...datos, updatedAt: ST_MARK, por: st.usuario || "" };
+  return escribir(`${PATH_UNIONES}/${id}`, vivo, respaldo);
+}
+function etiquetaUnion(mesas) {
+  const zona = cortoZona(mesas[0]?.zona);
+  const noms = mesas.map((m) => String(m.nombre || m.numero || "").trim());
+  if (noms.every((n) => /^\d+$/.test(n))) return `${zona} ${noms.join("+")}`.trim();
+  return noms.join(" + ");
+}
+function pintarBarraUnir() {
+  const barra = $("#barraUnir"), btn = $("#btnUnir");
+  if (!barra || !btn) return;
+  const activo = !!st.unir;
+  barra.classList.toggle("hidden", !activo);
+  btn.classList.toggle("on", activo);
+  btn.textContent = activo ? "Cancelar unión" : "Unir mesas";
+  if (!activo) return;
+  const ms = st.unir.ids.map((id) => st.mesas.find((m) => m.id === id)).filter(Boolean);
+  const cap = ms.reduce((a, m) => a + (Number(m.capacidad) || 0), 0);
+  $("#unirTexto").textContent = ms.length
+    ? `${ms.length} mesa${ms.length === 1 ? "" : "s"}: ${etiquetaUnion(ms)} · ${cap} lugares`
+    : "Tocá las mesas del sector que querés unir.";
+  $("#btnUnirOk").disabled = ms.length < 2;
+}
+function alternarMesaUnir(id) {
+  const m = st.mesas.find((x) => x.id === id);
+  if (!m) return;
+  if (m.habilitada === false) { toast("Esa mesa está deshabilitada."); return; }
+  if (unionDeMesa(id)) { toast("Esa mesa ya está en una unión. Separala primero."); return; }
+  const i = st.unir.ids.indexOf(id);
+  if (i >= 0) st.unir.ids.splice(i, 1); else st.unir.ids.push(id);
+  pintar();
+}
+function iniciarUnir() {
+  if (st.unir) { st.unir = null; pintar(); return; }
+  st.unir = { ids: [] };
+  toast("Tocá las mesas a unir (del mismo sector).");
+  pintar();
+}
+function confirmarUnir() {
+  if (!st.unir) return;
+  const ms = st.unir.ids.map((id) => st.mesas.find((m) => m.id === id)).filter(Boolean);
+  if (ms.length < 2) { toast("Elegí al menos 2 mesas."); return; }
+  const base = ms.reduce((a, m) => a + (Number(m.capacidad) || 0), 0);
+  const etiqueta = etiquetaUnion(ms);
+  const conRes = ms.map((m) => ({ m, r: reservaDeMesa(m.id) })).filter((x) => x.r);
+  abrirSheet(`<h2>Unir ${esc(etiqueta)}</h2>
+    <p class="muted">${esc(fmtFechaLarga(st.fecha))} · ${esc(turnoActual().nombre || "")}. Es solo para esta fecha y turno: no cambia la capacidad de cada mesa y se puede separar después.</p>
+    ${conRes.length ? `<p class="aviso">Ojo: ${conRes.map((x) => `${esc(etiquetaMesa(x.m))} ya tiene la reserva de ${esc(x.r.nombre || "Reserva")}`).join("; ")}. Esas reservas no se tocan.</p>` : ""}
+    <form id="formUnion" class="stack" autocomplete="off">
+      <label>Lugares de la mesa unida
+        <input id="unCap" type="number" inputmode="numeric" min="1" max="60" value="${base}" required>
+      </label>
+      <div class="canales" id="unEstado">
+        <button type="button" class="btn on" data-est="ocupada">Ocupada</button>
+        <button type="button" class="btn" data-est="reservada">Reservada</button>
+      </div>
+      <label>Nota (opcional)
+        <input id="unNota" maxlength="120" placeholder="Ej.: clientes ocasionales">
+      </label>
+      <button class="btn big primary" type="submit">Unir mesas</button>
+      <button class="btn big" type="button" data-close>Cancelar</button>
+    </form>`);
+  let estado = "ocupada";
+  $$("#unEstado [data-est]").forEach((b) => b.onclick = () => {
+    estado = b.dataset.est;
+    $$("#unEstado [data-est]").forEach((x) => x.classList.toggle("on", x === b));
+  });
+  $("#formUnion").addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    const cap = Math.max(1, parseInt($("#unCap").value, 10) || base);
+    const id = `u_${st.fecha}_${turnoActual().id}_${idSector(ms[0].zona)}-${ms.map((m) => String(m.numero || m.nombre)).join("-")}`.replace(/[^A-Za-z0-9_-]/g, "_");
+    guardarUnion(id, {
+      fecha: st.fecha, turnoId: turnoActual().id, zona: ms[0].zona,
+      mesaIds: ms.map((m) => m.id), etiqueta, capacidad: cap, capacidad_base: base,
+      estado, nota: String($("#unNota").value || "").trim(), activa: true, creadoLocal: Date.now(),
+    }).then(() => toast("Mesas unidas"));
+    st.unir = null;
+    cerrarSheet();
+    pintar();
+  });
+}
+function abrirUnion(id) {
+  const u = st.uniones.find((x) => x.id === id);
+  if (!u) return;
+  const ms = u.mesaIds.map((mid) => st.mesas.find((m) => m.id === mid)).filter(Boolean);
+  const res = ms.map((m) => reservaDeMesa(m.id)).filter(Boolean);
+  const unicas = [...new Map(res.map((r) => [r.id, r])).values()];
+  abrirSheet(`<h2>Unión ${esc(u.etiqueta || etiquetaUnion(ms))}</h2>
+    <p>${esc(String(u.capacidad || "?"))} lugares · <span class="badge ${u.estado === "reservada" ? "confirmada" : "u-ocupada"}">${u.estado === "reservada" ? "Reservada" : "Ocupada"}</span></p>
+    ${u.nota ? `<p class="muted">${esc(u.nota)}</p>` : ""}
+    <p class="muted small">Mesas: ${ms.map((m) => esc(etiquetaMesa(m))).join(", ")} (capacidad base: ${esc(String(u.capacidad_base || ""))}). Vale para esta fecha y turno.</p>
+    ${unicas.length ? `<div class="stack">${unicas.map((r) => `<button type="button" class="btn" data-rid="${esc(r.id)}">${esc(r.nombre || "Reserva")} · ${esc(String(r.personas || "?"))} pers. · ${esc(nomEstado(r.estado))}</button>`).join("")}</div>` : ""}
+    <div class="stack">
+      <button class="btn big${u.estado === "ocupada" ? "" : " primary"}" type="button" id="btnUnEst">${u.estado === "ocupada" ? "Marcar como reservada" : "Marcar como ocupada"}</button>
+      <button class="btn big warn" type="button" id="btnSepararUn">Separar mesas</button>
+      <button class="btn big" type="button" data-close>Cerrar</button>
+    </div>
+    <p class="muted small">Al separar, cada mesa vuelve a su estado propio. Nada se borra.</p>`);
+  $$("[data-rid]", $("#sheetBox")).forEach((b) => b.onclick = () => abrirReserva(b.dataset.rid));
+  $("#btnUnEst").onclick = () => {
+    guardarUnion(u.id, { estado: u.estado === "ocupada" ? "reservada" : "ocupada" }).then(() => toast("Unión actualizada"));
+    cerrarSheet();
+  };
+  $("#btnSepararUn").onclick = () => {
+    if (!confirm(`¿Separamos ${u.etiqueta || "las mesas"}?`)) return;
+    guardarUnion(u.id, { activa: false, separadaLocal: Date.now() }).then(() => toast("Mesas separadas"));
+    cerrarSheet();
+  };
+}
+function pintarCajasUnion(mapa, lay) {
+  mapa.querySelectorAll(".union-caja, .union-lineas").forEach((e) => e.remove());
+  const zona = sectorActual();
+  const NS = "http://www.w3.org/2000/svg";
+  for (const u of unionesActivas()) {
+    const ps = u.mesaIds.map((id) => lay.pos.get(id)).filter(Boolean);
+    if (ps.length < 2 || (u.zona && u.zona !== zona)) continue;
+    const clase = u.estado === "reservada" ? "reservada" : "ocupada";
+    // Une los centros de las mesas con un árbol de líneas (Prim): se ve cuáles son y no abarca mesas ajenas.
+    const hechos = [ps[0]], resto = ps.slice(1), tramos = [];
+    while (resto.length) {
+      let mejor = null;
+      for (const a of hechos) for (const b of resto) {
+        const d = Math.hypot(a.cx - b.cx, a.cy - b.cy);
+        if (!mejor || d < mejor.d) mejor = { a, b, d };
+      }
+      tramos.push(mejor); hechos.push(mejor.b); resto.splice(resto.indexOf(mejor.b), 1);
+    }
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("class", `union-lineas ${clase}`);
+    svg.setAttribute("width", String(lay.w)); svg.setAttribute("height", String(lay.h));
+    for (const { a, b } of tramos) {
+      const ln = document.createElementNS(NS, "line");
+      ln.setAttribute("x1", a.cx); ln.setAttribute("y1", a.cy); ln.setAttribute("x2", b.cx); ln.setAttribute("y2", b.cy);
+      svg.appendChild(ln);
+    }
+    mapa.insertBefore(svg, mapa.firstChild);
+    const alta = ps.reduce((m, x) => (x.cy - x.h / 2 < m.cy - m.h / 2 ? x : m), ps[0]);
+    const chip = document.createElement("div");
+    chip.className = `union-caja ${clase}`;
+    chip.style.cssText = `left:${alta.cx}px;top:${Math.max(2, alta.cy - alta.h / 2 - 26)}px`;
+    chip.textContent = `Unión · ${u.capacidad || ""}p · ${u.estado === "reservada" ? "Reservada" : "Ocupada"}`;
+    mapa.appendChild(chip);
+  }
+}
+
+// ---------- Estado de las conexiones (pie) ----------
+function fmtHace(ms) {
+  const min = Math.max(0, Math.floor(ms / 60000));
+  if (min < 1) return "menos de 1 min";
+  if (min < 60) return `${min} min`;
+  const h = Math.floor(min / 60);
+  if (h < 24) return `${h} h`;
+  return `${Math.floor(h / 24)} d`;
+}
+const aMs = (v) => (typeof v === "number" ? v : (v && typeof v.toMillis === "function" ? v.toMillis() : (Date.parse(v) || 0)));
+function textoCalendar() {
+  const s = st.syncCal;
+  if (s === undefined) return { t: "Calendar: sin dato", c: "warn" };
+  if (!s) return { t: "Calendar: todavía no sincronizó", c: "warn" };
+  const ok = aMs(s.ultimo_ok_ms ?? s.ultimo_ok);
+  const edad = ok ? Date.now() - ok : 0;
+  if (s.estado === "error") {
+    return { t: `Calendar: error${ok ? ` (última vez bien hace ${fmtHace(edad)})` : ""}`, c: "err" };
+  }
+  if (!ok) return { t: "Calendar: todavía no sincronizó", c: "warn" };
+  const min = edad / 60000;
+  const atrasado = min > 120 ? " (atrasado)" : "";
+  return { t: `Calendar: sincronizado hace ${fmtHace(edad)}${atrasado}`, c: min > 120 ? "err" : (min > 30 ? "warn" : "ok") };
+}
+function pintarConexiones() {
+  const c = $("#conCal"), b = $("#conBims");
+  if (!c || !b) return;
+  const x = textoCalendar();
+  c.textContent = x.t; c.className = `con ${x.c}`;
+  b.textContent = "Bims: no conectado"; b.className = "con off";
+}
+setInterval(pintarConexiones, 30000);
 
 function pintarTurnosEditar() {
   const box = $("#listaTurnos");
@@ -1026,6 +1291,8 @@ function abrirMesa(mesaId) {
   const mesa = st.mesas.find((m) => m.id === mesaId);
   if (!mesa) return;
   const est = estadoMesa(mesa);
+  const un = unionDeMesa(mesa.id);
+  if (un) { abrirUnion(un.id); return; }
   const r = reservaDeMesa(mesa.id);
   if (r) { abrirReserva(r.id, mesa); return; }
   if (est === "deshabilitada") {
@@ -1059,6 +1326,7 @@ function abrirReserva(id) {
   abrirSheet(`<h2>${esc(r.nombre || "Reserva")}</h2>
     <p>${esc(String(r.personas || "?"))} pers. · ${esc(horaTxt)} · ${esc(mesaTxt)}${(r.zona && !String(mesaTxt).includes(r.zona) && !String(mesaTxt).includes(cortoZona(r.zona))) ? " · " + esc(r.zona) : ""}</p>
     <p class="muted small">${esc(nomCanal(r.canal))}${r.telefono ? " · " + esc(r.telefono) : ""}${r.notas ? " · " + esc(r.notas) : ""}</p>
+    ${r.mesa_calendario && !r.mesaId ? `<p class="muted small">El Calendar dice: ${esc(r.mesa_calendario)} (todavía sin asignar en el mapa).</p>` : ""}
     <p><span class="badge ${esc(r.estado)}">${esc(nomEstado(r.estado))}</span>${r.ocasional ? ' <span class="badge ocasional">Ocasional</span>' : ""}</p>
     <div class="stack">
       ${r.estado === "confirmada" || r.estado === "pendiente" ? `<button class="btn big primary estado" type="button" data-est="llego">Marcar que llegó</button>` : ""}
@@ -1144,16 +1412,20 @@ function abrirEditarMesa(mesaId) {
 }
 
 // ---------- Eventos de la vista ----------
-$("#btnSabAnt").onclick = () => { st.fecha = sabadoCercano(st.fecha, -1); escucharReservas(); pintar(); };
-$("#btnSabSig").onclick = () => { st.fecha = sabadoCercano(st.fecha, 1); escucharReservas(); pintar(); };
+$("#btnSabAnt").onclick = () => { st.unir = null; st.fecha = sabadoCercano(st.fecha, -1); escucharReservas(); pintar(); };
+$("#btnSabSig").onclick = () => { st.unir = null; st.fecha = sabadoCercano(st.fecha, 1); escucharReservas(); pintar(); };
 $("#fechaInput").addEventListener("change", () => {
-  if ($("#fechaInput").value) { st.fecha = $("#fechaInput").value; escucharReservas(); pintar(); }
+  if ($("#fechaInput").value) { st.unir = null; st.fecha = $("#fechaInput").value; escucharReservas(); pintar(); }
 });
 $("#selTurno").addEventListener("change", () => { st.turnoId = $("#selTurno").value; pintar(); });
 $("#btnOcasional").onclick = () => abrirNueva({ ocasional: true });
 $("#btnNuevaReserva").onclick = () => abrirNueva({});
 $("#btnImprimir").onclick = () => imprimirLista();
+$("#btnUnir").onclick = () => iniciarUnir();
+$("#btnUnirOk").onclick = () => confirmarUnir();
+$("#btnUnirCancelar").onclick = () => { st.unir = null; pintar(); };
 $$(".tab").forEach((t) => t.onclick = () => {
+  if (st.unir) st.unir = null;
   $$(".tab").forEach((x) => x.classList.remove("active"));
   t.classList.add("active");
   $("#tMapa").classList.toggle("hidden", t.dataset.tab !== "tMapa");
@@ -1161,7 +1433,7 @@ $$(".tab").forEach((t) => t.onclick = () => {
   document.body.classList.toggle("mapa-foco", t.dataset.tab === "tMapa" && !st.editando);
   if (t.dataset.tab === "tMapa") pintarMapa($("#mapaZonas"), false);
 });
-$("#btnEditarSalon").onclick = () => { st.editando = true; pintar(); };
+$("#btnEditarSalon").onclick = () => { st.unir = null; st.editando = true; pintar(); };
 $("#btnSalirEditar").onclick = () => { st.editando = false; pintar(); };
 $("#btnAgregarMesa").onclick = () => {
   const zona = sectorActual();
