@@ -1,0 +1,69 @@
+name: Decode Cabaña Ita Kua site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/payloads/ita-kua/**"
+      - ".github/workflows/decode-cabana-ita-kua-sitio.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Extract site into cabana-ita-kua/
+        run: |
+          python3 - <<'PY'
+          import base64, io, pathlib, tarfile, shutil
+
+          payload_dir = pathlib.Path(".github/payloads/ita-kua")
+          parts = sorted(payload_dir.glob("sitio.tar.gz.b64.part*"))
+          if not parts:
+              raise SystemExit("missing " + str(payload_dir / "sitio.tar.gz.b64.part*"))
+          raw = base64.b64decode("".join(p.read_text().strip() for p in parts))
+
+          folder = pathlib.Path("cabana-ita-kua")
+          if folder.exists():
+              for p in folder.rglob("*"):
+                  if p.is_file():
+                      p.unlink()
+              for p in sorted((p for p in folder.rglob("*") if p.is_dir()), reverse=True):
+                  if p != folder:
+                      try:
+                          p.rmdir()
+                      except OSError:
+                          pass
+          folder.mkdir(parents=True, exist_ok=True)
+
+          with tarfile.open(fileobj=io.BytesIO(raw), mode="r:gz") as tf:
+              for m in tf.getmembers():
+                  name = pathlib.Path(m.name)
+                  if name.is_absolute() or ".." in name.parts:
+                      raise SystemExit(f"blocked path {m.name}")
+              try:
+                  tf.extractall(folder, filter="data")
+              except TypeError:
+                  tf.extractall(folder)
+
+          files = [p for p in folder.rglob("*") if p.is_file()]
+          print("extracted", len(files), "files into cabana-ita-kua/")
+          for p in sorted(files):
+              print(p, p.stat().st_size)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A cabana-ita-kua
+          if git diff --cached --quiet; then
+            echo "No extracted changes to commit"
+          else
+            git commit -m "Publica el sitio de Cabaña Ita Kua en /cabana-ita-kua/"
+            git pull --rebase --quiet || git pull --rebase
+            git push
+          fi
