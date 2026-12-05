@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es-PY">
+<head><script>/*tg-canon v1*/(function(){try{var h=location.hostname;if(h!=="gargonzato-creator.github.io"&&h!=="tg-apps-bbde7.web.app")return;var dest="https://tg-apps-bbde7.firebaseapp.com"+location.pathname+location.search+location.hash;var sa=false;try{sa=navigator.standalone===true||matchMedia("(display-mode: standalone)").matches}catch(e){}
+function aviso(){var d=document.createElement("div");d.setAttribute("style","position:fixed;inset:0;z-index:2147483600;background:#fffdf8;color:#222;font:17px/1.45 -apple-system,system-ui,sans-serif;padding:28px 22px;overflow:auto");d.innerHTML='<h2 style="margin:0 0 10px">Este ícono es viejo</h2><p>La app se mudó a una dirección nueva, donde la sesión queda guardada.</p><ol style="padding-left:20px"><li>Borrá este ícono de la pantalla de inicio.</li><li>Abrí Safari y entrá a:<br><b style="word-break:break-all">'+dest.replace(/[<>"&]/g,"")+'</b></li><li>Compartir → «Agregar a inicio».</li></ol><a href="'+dest.replace(/"/g,"")+'" style="display:block;text-align:center;background:#0b2a5b;color:#fff;padding:14px;border-radius:12px;text-decoration:none;font-weight:600;margin-top:12px">Abrir la dirección nueva</a><button type="button" style="display:block;width:100%;margin-top:10px;padding:12px;border-radius:12px;border:0;background:none;color:#555;text-decoration:underline;font-size:15px">Seguir usando este ícono por ahora</button>';d.querySelector("button").onclick=function(){d.remove()};(document.body||document.documentElement).appendChild(d)}
+function ir(){if(sa){if(document.body)aviso();else document.addEventListener("DOMContentLoaded",aviso);return}location.replace(dest)}
+if(navigator.onLine===false)return;
+if(!window.indexedDB||!indexedDB.databases){ir();return}
+var listo=false,fin=function(p){if(listo)return;listo=true;if(!p)ir()};setTimeout(function(){fin(false)},1500);
+indexedDB.databases().then(function(l){var fs=(l||[]).filter(function(x){return x&&x.name&&x.name.indexOf("firestore/")===0}),n=fs.length,pend=false;if(!n)return fin(false);
+fs.forEach(function(x){var r=indexedDB.open(x.name);r.onsuccess=function(){var db=r.result;try{if(db.objectStoreNames.contains("mutations")){var c=db.transaction("mutations","readonly").objectStore("mutations").count();c.onsuccess=function(){if(c.result>0)pend=true;db.close();if(--n===0)fin(pend)};c.onerror=function(){db.close();if(--n===0)fin(pend)};return}}catch(e){}db.close();if(--n===0)fin(pend)};r.onerror=function(){if(--n===0)fin(pend)}})}).catch(function(){fin(false)})}catch(e){}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b2a5b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ita Kua">
+<title>Bazar Ita Kua</title>
+<link rel="manifest" href="manifest.webmanifest?v=1">
+<link rel="icon" href="icon-192.png?v=1">
+<link rel="apple-touch-icon" href="icon-180.png?v=1">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img src="icon-192.png?v=1" alt="" width="42" height="42">
+    <div><strong>Bazar Ita Kua</strong><span>Stock y ventas</span></div>
+  </div>
+  <div id="sync" class="sync off">Abriendo…</div>
+</header>
+<main id="main"><p class="muted">Abriendo…</p></main>
+<nav id="tabs" class="nav"></nav>
+<div id="toast" class="toast hidden"></div>
+<script src="vendor/xlsx.full.min.js?v=1"></script>
+<script type="module" src="app.js?v=1"></script>
+<script src="/tg-acceso.js?v=1" data-app="bazar" data-fbapp="bazar" defer></script>
+</body>
+</html>

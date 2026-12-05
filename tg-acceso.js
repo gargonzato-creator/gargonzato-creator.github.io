@@ -12,7 +12,7 @@
   var APP = (me && me.getAttribute("data-app")) || "";
   var FBAPP = (me && me.getAttribute("data-fbapp")) || "[DEFAULT]";
   var ROLES = (me && me.getAttribute("data-roles")) || ""; // "personal,propietario" en Rancho Rufino
-  var PERMITIDAS = { "rancho-rufino": 1, "formulador": 1, "maria-elena": 1 };
+  var PERMITIDAS = { "rancho-rufino": 1, "formulador": 1, "maria-elena": 1, "bazar": 1 };
   if (!PERMITIDAS[APP] || window.__tgAcceso) return;
   window.__tgAcceso = true;
   var CFG = {
@@ -266,7 +266,9 @@
     if (navigator.onLine === false) return;
     Promise.all([import(SDK + "firebase-app.js"), import(SDK + "firebase-auth.js")]).then(function (m) {
       var appMod = m[0]; authMod = m[1];
-      var app = appMod.initializeApp(CFG, FBAPP);
+      var app = null;
+      try { if (appMod.getApp) app = appMod.getApp(FBAPP); } catch (e) { app = null; }
+      if (!app) app = appMod.initializeApp(CFG, FBAPP);
       try { authInst = authMod.initializeAuth(app, { persistence: [authMod.indexedDBLocalPersistence, authMod.browserLocalPersistence] }); }
       catch (e) { authInst = authMod.getAuth(app); }
       authMod.onAuthStateChanged(authInst, alUsuario);
