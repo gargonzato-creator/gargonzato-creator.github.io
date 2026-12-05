@@ -1,0 +1,52 @@
+rules_version = '2';
+// FRAGMENTO para pegar dentro de las reglas que ya tiene tg-apps-bbde7.
+// No reemplaza el archivo entero y no se desplegó.
+// Bazar Ita Kua solo lee y escribe sus colecciones bazar_*.
+// El permiso es el mismo documento accesos/{uid} que usan las otras apps:
+//   rol == "admin"  (Tomás)  o  apps contiene "bazar"  (Nicole y Tania).
+// Un usuario de bazar no puede leer finanzas, inventario, reservas ni maria-elena,
+// y esas apps no leen bazar_*.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function accesoBazar() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/accesos/$(request.auth.uid))
+        && (
+          get(/databases/$(database)/documents/accesos/$(request.auth.uid)).data.rol == "admin"
+          || (
+            get(/databases/$(database)/documents/accesos/$(request.auth.uid)).data.apps is list
+            && "bazar" in get(/databases/$(database)/documents/accesos/$(request.auth.uid)).data.apps
+          )
+        );
+    }
+
+    match /bazar_config/{id} {
+      allow read, write: if accesoBazar();
+    }
+    match /bazar_productos/{id} {
+      allow read, write: if accesoBazar();
+    }
+    match /bazar_pedidos/{id} {
+      allow read, write: if accesoBazar();
+    }
+    match /bazar_ventas/{id} {
+      allow read, write: if accesoBazar();
+    }
+    match /bazar_movimientos/{id} {
+      allow read, write: if accesoBazar();
+    }
+    match /bazar_gastos/{id} {
+      allow read, write: if accesoBazar();
+    }
+    match /bazar_capital/{id} {
+      allow read, write: if accesoBazar();
+    }
+    match /bazar_cobros/{id} {
+      allow read, write: if accesoBazar();
+    }
+    match /bazar_conteos/{id} {
+      allow read, write: if accesoBazar();
+    }
+  }
+}

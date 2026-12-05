@@ -1,5 +1,5 @@
 /* Formulador TG (raíz). Solo atiende la raíz (/, /index.html y sus íconos); las otras apps
-   (/maria-elena/, /rancho-rufino/, /finanzas/, /inventario/) quedan afuera y sus cachés no se tocan. */
+   (/maria-elena/, /rancho-rufino/, /finanzas/, /inventario/, /bazar/, /reservas/) quedan afuera y sus cachés no se tocan. */
 const CACHE = "formulador-tg-v16";
 const ASSETS = ["./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./icon-maskable-192.png", "./icon-maskable-512.png"];
 const SDK = "https://www.gstatic.com/firebasejs/10.14.1/";
