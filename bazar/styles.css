@@ -164,6 +164,7 @@ input:focus, select:focus, textarea:focus { outline: 3px solid #ffc7ad; border-c
 .login { text-align: center; padding-top: 12px; }
 .login img.logo { width: min(280px, 78%); height: auto; margin: 8px auto 12px; }
 .nota { background: #fff7e8; border-radius: 12px; padding: 10px 12px; font-size: 15px; }
+.url-box { font: 13px ui-monospace, Menlo, monospace; background: #f1ede4; border-radius: 10px; padding: 10px; word-break: break-all; margin: 8px 0 12px; text-align: left; color: var(--navy); }
 .sep { height: 1px; background: var(--line); margin: 8px 0; }
 @media (min-width: 900px) {
   .venta { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 14px; align-items: start; }

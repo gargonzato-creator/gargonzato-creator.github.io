@@ -4,8 +4,9 @@
 import { APP_VERSION, EQUIPO, configInicial } from "./config.js";
 import {
   state, onChange, iniciar, entrarGoogle, entrarClave, entrarLocal, salir,
-  guardar, guardarVarios, syncUI, esLocalHost, nid,
+  guardar, guardarVarios, syncUI, esLocalHost, nid, mensajeAuth,
 } from "./db.js";
+import { URL_ENTRADA, enIconoIOS } from "./plataforma.js";
 import {
   MARGEN_DEFAULT, adivinarCategoria, calcularBalance, fechaISO, fmtCuando, fmtFecha,
   fmtGs, fmtPct, fmtUsd, lineaPedido, margenDe, mesISO, nivelStock, norm,
@@ -30,7 +31,6 @@ const ui = {
   sheet: null,
   avisos: [],
   hist: false,
-  loginMsg: "",
 };
 
 const $ = (id) => document.getElementById(id);
@@ -175,21 +175,33 @@ function vistaLogin() {
   const aviso = state.fase === "sin-permiso"
     ? `<div class="nota">${esc(state.usuario || state.email)} entró, pero esta app todavía no está habilitada. Tomás toca <b>Accesos</b> y elige Habilitar. Eso solo abre Bazar Ita Kua.</div>`
     : "";
+  const error = state.errorIngreso ? `<p class="nota" role="alert">${esc(state.errorIngreso)}</p>` : "";
+  const icono = enIconoIOS();
+  const google = icono
+    ? `<h2>Abrí en Safari para ingresar</h2>
+       <p class="muted">Google no entra desde el ícono. Abrí Safari, entrá ahí, y después volvé a este ícono.</p>
+       <div class="url-box">${esc(URL_ENTRADA)}</div>
+       <a class="btn" href="x-safari-${esc(URL_ENTRADA)}">Abrir en Safari</a>
+       <button type="button" class="btn-ghost" data-act="copiar-url">Copiar enlace</button>`
+    : `<p class="muted">Entrá con tu cuenta de Google. La primera vez, Tomás te habilita.</p>
+       <button class="btn" type="button" data-act="entrar-google">Entrar con Google</button>`;
+  const claveTxt = icono
+    ? "Si ya guardaste una clave de respaldo, podés entrar desde acá."
+    : "Si Google falla, usá el correo y la clave de respaldo que guardaste.";
   return `<section class="login">
-    <img class="logo" src="logo.png?v=1" alt="Bazar Ita Kua">
+    <img class="logo" src="logo.png?v=2" alt="Bazar Ita Kua">
     <h1>Bazar Ita Kua</h1>
-    <p class="muted">Entrá con tu cuenta de Google. La primera vez, Tomás te habilita.</p>
     ${aviso}
-    <p id="loginMsg" class="nota ${ui.loginMsg ? "" : "hidden"}">${esc(ui.loginMsg)}</p>
-    <button class="btn" type="button" data-act="entrar-google">Entrar con Google</button>
+    ${error}
+    ${google}
     <form id="formClave" class="card" style="text-align:left;margin-top:14px">
-      <p class="small muted">Si Google falla en el ícono de inicio, usá el correo y la clave de respaldo que guardaste.</p>
+      <p class="small muted">${claveTxt}</p>
       <label class="f">Correo<input id="email" type="email" autocomplete="username" inputmode="email"></label>
       <label class="f">Clave<input id="clave" type="password" autocomplete="current-password"></label>
       <button class="btn-ghost" type="submit">Entrar con correo</button>
     </form>
     ${local}
-    <p class="small muted">En el iPhone: Safari → Compartir → Agregar a inicio.</p>
+    ${icono ? "" : `<p class="small muted">En el iPhone: Safari → Compartir → Agregar a inicio. La primera vez entrá en Safari, no desde el ícono.</p>`}
   </section>`;
 }
 
@@ -975,7 +987,17 @@ document.body.addEventListener("click", async (ev) => {
   const act = b.dataset.act;
   try {
     if (act === "ir") return ir(b.dataset.p);
-    if (act === "entrar-google") { ui.loginMsg = "Abriendo Google…"; pintar(); await entrarGoogle(); return; }
+    if (act === "entrar-google") {
+      state.errorIngreso = "";
+      pintar();
+      try { await entrarGoogle(); }
+      catch (e) {
+        if (!state.errorIngreso) state.errorIngreso = mensajeAuth(e);
+        pintar();
+      }
+      return;
+    }
+    if (act === "copiar-url") { await copiarEnlace(b); return; }
     if (act === "entrar-local") { await entrarLocal(b.dataset.nombre); return; }
     if (act === "salir") { await salir(); return; }
     if (act === "sumar") return sumar(b.dataset.id);
@@ -1169,12 +1191,12 @@ document.body.addEventListener("change", async (ev) => {
 document.body.addEventListener("submit", async (ev) => {
   if (ev.target.id !== "formClave") return;
   ev.preventDefault();
-  ui.loginMsg = "Entrando…";
+  state.errorIngreso = "";
   pintar();
   try {
     await entrarClave($("email").value, $("clave").value);
   } catch (e) {
-    ui.loginMsg = "No entró. Revisá el correo y la clave, o pedile a Tomás.";
+    state.errorIngreso = mensajeAuth(e);
     pintar();
   }
 });
@@ -1278,6 +1300,37 @@ async function guardarAjuste() {
   toast("Stock ajustado");
 }
 
+async function copiarEnlace(btn) {
+  const txt = URL_ENTRADA;
+  const etiqueta = "Copiar enlace";
+  const ok = () => {
+    btn.textContent = "Copiado ✓";
+    setTimeout(() => { btn.textContent = etiqueta; }, 2500);
+  };
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(txt);
+      ok();
+      return;
+    }
+  } catch (e) {}
+  try {
+    const t = document.createElement("textarea");
+    t.value = txt;
+    t.setAttribute("readonly", "");
+    t.style.position = "fixed";
+    t.style.opacity = "0";
+    document.body.appendChild(t);
+    t.select();
+    const bien = document.execCommand("copy");
+    t.remove();
+    if (bien) ok();
+    else prompt("Copiá:", txt);
+  } catch (e) {
+    prompt("Copiá:", txt);
+  }
+}
+
 onChange(() => pedirPintado());
 
 async function boot() {
@@ -1286,7 +1339,16 @@ async function boot() {
   await iniciar();
   pintar();
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js", { scope: "./", updateViaCache: "none" }).catch(() => {});
+    let recargado = false;
+    const habia = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!habia || recargado) return;
+      recargado = true;
+      location.reload();
+    });
+    navigator.serviceWorker.register("sw.js", { scope: "./", updateViaCache: "none" }).then((reg) => {
+      reg.update().catch(() => {});
+    }).catch(() => {});
   }
 }
 boot().catch((e) => {

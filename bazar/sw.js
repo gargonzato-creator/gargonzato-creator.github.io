@@ -1,5 +1,5 @@
 // Bazar Ita Kua. Red primero; la copia queda por si no hay señal.
-const VERSION = "bazar-v1";
+const VERSION = "bazar-v2";
 const LOCAL = [
   "./",
   "./index.html",
