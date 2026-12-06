@@ -161,69 +161,53 @@ button { cursor: pointer; }
   text-underline-offset: 0.18em;
 }
 
-/* Header */
+/* Encabezado claro y barra fina */
 
-.site-header {
+.logo-band {
+  display: flex;
+  justify-content: center;
+  background: #fff;
+  padding: 22px 20px 20px;
+  padding-top: calc(22px + env(safe-area-inset-top));
+  border-bottom: 1px solid rgba(28, 25, 20, 0.08);
+}
+.brand {
+  display: block;
+  width: min(320px, calc(100vw - 56px));
+  margin: 0;
+  line-height: 0;
+}
+.brand-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: auto;
+}
+#catalogo, #contacto, #pedido, #inicio { scroll-margin-top: 3.5rem; }
+.topbar {
   position: sticky;
   top: 0;
   z-index: 40;
   display: flex;
   align-items: center;
-  gap: 0.7rem;
-  padding: 0.5rem 0.9rem;
-  padding-top: calc(0.5rem + env(safe-area-inset-top));
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 46px;
+  padding: 0 0.7rem;
   background: var(--header);
   color: var(--cream);
-  border-bottom: 1px solid rgba(196, 165, 116, 0.55);
+  border-bottom: 1px solid rgba(196, 165, 116, 0.45);
 }
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  min-width: 0;
-  flex: 1;
-  color: var(--cream);
-  text-decoration: none;
-}
-.brand:hover, .brand:focus-visible { color: var(--brass); }
-.logo { width: 40px; height: 40px; flex: none; display: block; }
-.brand { max-width: 260px; }
-.brand-logo {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-.brand-text { min-width: 0; }
-.brand-name {
-  display: block;
-  font-family: var(--serif);
-  font-weight: 560;
-  font-size: 1.02rem;
-  line-height: 1.1;
-  letter-spacing: -0.01em;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.brand-place {
-  display: block;
-  margin-top: 0.12rem;
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--brass);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.nav { display: none; }
+.nav { display: flex; align-items: center; gap: 0.1rem; }
 .nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--cream);
   text-decoration: none;
   font-weight: 700;
   font-size: 0.95rem;
-  padding: 0.4rem 0.55rem;
+  padding: 0.2rem 0.55rem;
   border-radius: 999px;
 }
 .nav a:hover, .nav a:focus-visible { color: var(--brass); }
@@ -254,13 +238,8 @@ button { cursor: pointer; }
 }
 
 @media (min-width: 900px) {
-  .site-header {
-    display: grid;
-    grid-template-columns: auto 1fr auto;
-    padding-inline: 1.25rem;
-  }
-  .nav { display: flex; justify-content: flex-end; align-items: center; gap: 0.15rem; }
-  .brand { flex: none; }
+  .logo-band { padding: 24px 24px 22px; }
+  .brand { width: 420px; }
 }
 
 /* Masthead */
@@ -271,14 +250,16 @@ button { cursor: pointer; }
   color: var(--cream);
   background: var(--masthead);
 }
-.masthead-inner { padding: 0.9rem 0 1rem; }
+.masthead-inner { padding: 1.55rem 0 1.7rem; }
 .masthead .eyebrow { color: var(--brass); }
 .masthead h1 {
   color: var(--cream);
-  font-size: clamp(2.05rem, 8.4vw, 4.2rem);
-  line-height: 0.95;
-  letter-spacing: -0.03em;
-  max-width: 12ch;
+  font-family: var(--serif);
+  font-weight: var(--heading-weight);
+  font-size: clamp(1.35rem, 4.4vw, 1.8rem);
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+  max-width: 26rem;
 }
 .lede {
   max-width: 36rem;
@@ -323,16 +304,7 @@ button { cursor: pointer; }
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-.masthead .btn { margin-top: 0.75rem; }
-@media (max-width: 899px) {
-  .brand-logo { max-height: 56px; width: auto; }
-  .masthead-inner { padding: 0.75rem 0 0.8rem; }
-  .masthead h1 { font-size: 1.9rem; }
-  .ornament { display: none; }
-  .lede { margin-top: 0.4rem; }
-  .entrega-resumen { margin-top: 0.5rem; }
-  .masthead .btn { margin-top: 0.6rem; }
-}
+.masthead .btn { margin-top: 1rem; }
 
 /* Catalog */
 
