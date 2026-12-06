@@ -6,19 +6,25 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#2a1c1c">
   <meta name="format-detection" content="telephone=no">
-  <title>Almacén de Carnes · Itacurubí de la Cordillera</title>
-  <meta name="description" content="Carnes, embutidos y almacén en Itacurubí de la Cordillera. Catálogo en guaraníes y pedido por WhatsApp.">
+  <title>Almacén de Carnes</title>
+  <meta name="description" content="Carnes, embutidos y almacén. Catálogo en guaraníes y pedido por WhatsApp.">
   <link rel="canonical" href="https://gargonzato-creator.github.io/almacen-de-carnes/">
   <meta property="og:title" content="Almacén de Carnes">
-  <meta property="og:description" content="Carnes, embutidos y almacén en Itacurubí de la Cordillera. Pedido por WhatsApp.">
+  <meta property="og:description" content="Carnes, embutidos y almacén. Catálogo en guaraníes y pedido por WhatsApp.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_PY">
   <meta property="og:url" content="https://gargonzato-creator.github.io/almacen-de-carnes/">
   <meta property="og:site_name" content="Almacén de Carnes">
+  <meta property="og:image" content="https://gargonzato-creator.github.io/almacen-de-carnes/logo.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="211">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Almacén de Carnes">
-  <meta name="twitter:description" content="Carnes, embutidos y almacén en Itacurubí de la Cordillera. Pedido por WhatsApp.">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="twitter:description" content="Carnes, embutidos y almacén. Catálogo en guaraníes y pedido por WhatsApp.">
+  <meta name="twitter:image" content="https://gargonzato-creator.github.io/almacen-de-carnes/logo.png">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -28,15 +34,10 @@
     "@context": "https://schema.org",
     "@type": "Butcher",
     "name": "Almacén de Carnes",
-    "description": "Carnes, embutidos y almacén en Itacurubí de la Cordillera, Paraguay.",
+    "description": "Carnes, embutidos y almacén. Catálogo en guaraníes y pedido por WhatsApp.",
     "url": "https://gargonzato-creator.github.io/almacen-de-carnes/",
+    "image": "https://gargonzato-creator.github.io/almacen-de-carnes/logo.png",
     "telephone": "+595981091586",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Itacurubí de la Cordillera",
-      "addressRegion": "Cordillera",
-      "addressCountry": "PY"
-    },
     "sameAs": ["https://www.instagram.com/almacendecarnespy/"]
   }
   </script>
@@ -45,21 +46,10 @@
   <a class="skip" href="#catalogo">Saltá al catálogo</a>
   <header class="site-header">
     <a class="brand" href="#inicio">
-      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-        <rect width="64" height="64" rx="14" fill="#2C1E1C"/>
-        <rect x="2.25" y="2.25" width="59.5" height="59.5" rx="12" fill="none" stroke="#C4A574" stroke-width="1.6"/>
-        <circle cx="32" cy="32" r="16" fill="none" stroke="#E7D3B0" stroke-width="1.3"/>
-        <circle cx="32" cy="32" r="13" fill="none" stroke="#C4A574" stroke-width="0.7"/>
-        <text x="32" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#F6F0E6">C</text>
-      </svg>
-      <span class="brand-text">
-        <span class="brand-name">Almacén de Carnes</span>
-        <span class="brand-place">Itacurubí de la Cordillera</span>
-      </span>
+      <img class="brand-logo" src="logo.png" alt="Almacén de Carnes" width="640" height="211">
     </a>
     <nav class="nav" aria-label="Secciones">
       <a href="#catalogo">Catálogo</a>
-      <a href="#horario">Horario</a>
       <a href="#contacto">Contacto</a>
     </nav>
     <a class="cart-link" href="#pedido" aria-expanded="false">Pedido <span id="cart-count" class="cart-count">0</span></a>
@@ -69,11 +59,10 @@
     <noscript class="noscript">Para ver el catálogo y armar el pedido, activá JavaScript. También podés escribirnos por WhatsApp.</noscript>
     <section class="masthead" id="inicio">
       <div class="wrap masthead-inner">
-        <p class="eyebrow">Itacurubí de la Cordillera · Paraguay</p>
         <h1>Almacén<br>de Carnes</h1>
         <p class="lede">Carnes, embutidos y productos del local. Armá el pedido y lo vemos por WhatsApp.</p>
         <p class="ornament" aria-hidden="true"><span></span></p>
-        <p class="hours-chip">Horario a confirmar</p>
+        <p class="entrega-resumen">Retiro en el local o envío a coordinar por WhatsApp.</p>
         <a class="btn btn-line" href="#catalogo">Ver el catálogo</a>
       </div>
     </section>
@@ -108,14 +97,15 @@
             <input id="cliente-nombre" name="nombre" autocomplete="name" maxlength="80" required>
           </label>
           <fieldset>
-            <legend>Cómo lo retirás</legend>
+            <legend>Entrega</legend>
+            <p class="note">Retiro en el local o envío a coordinar por WhatsApp.</p>
             <label class="choice">
               <input type="radio" name="entrega" value="retiro">
               <span>Retiro en el local</span>
             </label>
             <label class="choice">
               <input type="radio" name="entrega" value="delivery">
-              <span>Delivery Itacurubí de la Cordillera y alrededores — costo de envío a confirmar por WhatsApp</span>
+              <span>Envío a coordinar por WhatsApp</span>
             </label>
           </fieldset>
           <div id="campo-direccion" hidden>
@@ -136,20 +126,9 @@
       </aside>
     </div>
 
-    <section class="band band-sand" id="horario" aria-labelledby="horario-titulo">
-      <div class="wrap narrow">
-        <div class="hours-box">
-          <p class="pending-label">Pendiente de confirmación</p>
-          <h2 id="horario-titulo">Horario</h2>
-          <p>Todavía no está publicado el horario del local. Consultalo por WhatsApp antes de venir.</p>
-        </div>
-      </div>
-    </section>
-
     <section class="band" id="contacto" aria-labelledby="contacto-titulo">
       <div class="wrap">
-        <p class="eyebrow">Contacto</p>
-        <h2 id="contacto-titulo">Itacurubí de la Cordillera</h2>
+        <h2 id="contacto-titulo">Contacto</h2>
         <ul class="contact-list">
           <li>
             <a href="https://wa.me/595981091586?text=Hola.%20Escribo%20desde%20la%20p%C3%A1gina%20del%20Almac%C3%A9n%20de%20Carnes.">
@@ -165,13 +144,6 @@
               <span class="contact-action">Ver el perfil</span>
             </a>
           </li>
-          <li>
-            <div class="contact-static">
-              <span class="kicker">Lugar</span>
-              <span class="contact-value">Itacurubí de la Cordillera</span>
-              <span class="contact-action">Paraguay</span>
-            </div>
-          </li>
         </ul>
       </div>
     </section>
@@ -180,7 +152,6 @@
   <footer class="site-footer">
     <div class="wrap">
       <p class="footer-name">Almacén de Carnes</p>
-      <p>Itacurubí de la Cordillera · Paraguay</p>
       <p>El pedido se confirma por WhatsApp. Esta página no cobra.</p>
       <p><a href="https://www.instagram.com/almacendecarnespy/" target="_blank" rel="noopener noreferrer">Instagram @almacendecarnespy</a></p>
     </div>

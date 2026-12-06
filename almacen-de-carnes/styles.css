@@ -187,6 +187,12 @@ button { cursor: pointer; }
 }
 .brand:hover, .brand:focus-visible { color: var(--brass); }
 .logo { width: 40px; height: 40px; flex: none; display: block; }
+.brand { max-width: 260px; }
+.brand-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 .brand-text { min-width: 0; }
 .brand-name {
   display: block;
@@ -300,6 +306,11 @@ button { cursor: pointer; }
   border: 1px solid var(--brass);
   transform: rotate(45deg);
 }
+.entrega-resumen {
+  margin: 0.75rem 0 0;
+  max-width: 28rem;
+  color: rgba(246, 241, 230, 0.94);
+}
 .hours-chip {
   display: inline-flex;
   margin: 0.55rem 0 0;
@@ -313,6 +324,15 @@ button { cursor: pointer; }
   text-transform: uppercase;
 }
 .masthead .btn { margin-top: 0.75rem; }
+@media (max-width: 899px) {
+  .brand-logo { max-height: 56px; width: auto; }
+  .masthead-inner { padding: 0.75rem 0 0.8rem; }
+  .masthead h1 { font-size: 1.9rem; }
+  .ornament { display: none; }
+  .lede { margin-top: 0.4rem; }
+  .entrega-resumen { margin-top: 0.5rem; }
+  .masthead .btn { margin-top: 0.6rem; }
+}
 
 /* Catalog */
 
@@ -762,4 +782,11 @@ body.sheet-open .wa-float { display: none; }
     transition: none !important;
     animation: none !important;
   }
+}
+
+@media (max-width: 899px) {
+  .layout { padding-top: 0.4rem; }
+  .tools { margin: 0.3rem 0 0.2rem; }
+  .cats { margin-top: 0.35rem; }
+  .catalog h2 { margin-bottom: 0.15rem; }
 }
