@@ -1,11 +1,6 @@
 name: Decode Cabaña Ita Kua site
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/payloads/ita-kua/**"
-      - ".github/workflows/decode-cabana-ita-kua-sitio.yml"
   workflow_dispatch:
 
 permissions:
@@ -63,7 +58,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No extracted changes to commit"
           else
-            git commit -m "Publica el sitio de Cabaña Ita Kua en /cabana-ita-kua/"
+            git commit -m "Actualiza el sitio de Cabaña Ita Kua en /cabana-ita-kua/"
             git pull --rebase --quiet || git pull --rebase
             git push
           fi
