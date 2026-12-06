@@ -1,6 +1,11 @@
 name: Decode Cabaña Ita Kua site
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/payloads/ita-kua/**"
+      - ".github/workflows/decode-cabana-ita-kua-sitio.yml"
   workflow_dispatch:
 
 permissions:
