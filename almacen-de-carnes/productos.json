@@ -1,0 +1,4799 @@
+[
+  {
+    "id": "999",
+    "codigo": "1262",
+    "nombre": "BIDON DE AGUA GOND WANA 20L",
+    "categoria": "AGUAS (TIENDA)",
+    "unidad": "unidad",
+    "precio": 32000,
+    "disponible": true
+  },
+  {
+    "id": "249",
+    "codigo": "173",
+    "nombre": "DASANI AGUA C/G X 500ML",
+    "categoria": "AGUAS (TIENDA)",
+    "unidad": "unidad",
+    "precio": 5000,
+    "disponible": true
+  },
+  {
+    "id": "2191",
+    "codigo": "7909436959374",
+    "nombre": "DASANI AGUA X 1.5 L",
+    "categoria": "AGUAS (TIENDA)",
+    "unidad": "unidad",
+    "precio": 7000,
+    "disponible": true
+  },
+  {
+    "id": "250",
+    "codigo": "174",
+    "nombre": "DASANI AGUA X 2,25L",
+    "categoria": "AGUAS (TIENDA)",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": true
+  },
+  {
+    "id": "251",
+    "codigo": "175",
+    "nombre": "DASANI AGUA X 500ML",
+    "categoria": "AGUAS (TIENDA)",
+    "unidad": "unidad",
+    "precio": 5000,
+    "disponible": true
+  },
+  {
+    "id": "252",
+    "codigo": "176",
+    "nombre": "DASANI AGUA X 990ML",
+    "categoria": "AGUAS (TIENDA)",
+    "unidad": "unidad",
+    "precio": 6000,
+    "disponible": true
+  },
+  {
+    "id": "2436",
+    "codigo": "7909436959600",
+    "nombre": "AGUA DE LA COSTA C/G X 500 ML",
+    "categoria": "AGUAS (TIENDA)",
+    "unidad": "unidad",
+    "precio": 6000,
+    "disponible": false
+  },
+  {
+    "id": "2194",
+    "codigo": "7909436959377",
+    "nombre": "AGUA DE LA COSTA X 500 ML",
+    "categoria": "AGUAS (TIENDA)",
+    "unidad": "unidad",
+    "precio": 5000,
+    "disponible": false
+  },
+  {
+    "id": "876",
+    "codigo": "525",
+    "nombre": "AGUA DE LA FUENTE CON GAS X 600 ML",
+    "categoria": "AGUAS (TIENDA)",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "2291",
+    "codigo": "7909436959471",
+    "nombre": "DASANI AGUA C/G X 1.5 L",
+    "categoria": "AGUAS (TIENDA)",
+    "unidad": "unidad",
+    "precio": 7000,
+    "disponible": false
+  },
+  {
+    "id": "2437",
+    "codigo": "7909436959601",
+    "nombre": "ACEITE DE GIRASOL CAÑUELAS X LITRO",
+    "categoria": "ALMACÉN",
+    "unidad": "litro",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "555",
+    "codigo": "111",
+    "nombre": "ACEITE DE OLIVA EXTRA VIRGEN CAÑUELAS X 500ML",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "1651",
+    "codigo": "738",
+    "nombre": "ACEITUNAS NEGRAS VANOLI X 330 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "2299",
+    "codigo": "7909436959479",
+    "nombre": "ACETO BALSAMICO BASSO X 300 ML",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 22000,
+    "disponible": true
+  },
+  {
+    "id": "1440",
+    "codigo": "964",
+    "nombre": "ARROZ PRIMICIA GLASE TIPO 1 X 1KG",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 14000,
+    "disponible": true
+  },
+  {
+    "id": "2303",
+    "codigo": "7909436959482",
+    "nombre": "BENGALAS PARA BROWNIE",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 4000,
+    "disponible": true
+  },
+  {
+    "id": "2007",
+    "codigo": "7909436959194",
+    "nombre": "FAROFA CASERA X KG",
+    "categoria": "ALMACÉN",
+    "unidad": "kg",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "263",
+    "codigo": "197",
+    "nombre": "FAROFA ZAELI TRADICIONAL",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "2297",
+    "codigo": "7909436959477",
+    "nombre": "HARINA 000 PRIMICIA X KG",
+    "categoria": "ALMACÉN",
+    "unidad": "kg",
+    "precio": 5500,
+    "disponible": true
+  },
+  {
+    "id": "2298",
+    "codigo": "7909436959478",
+    "nombre": "HARINA 0000 PRIMICIA X 1 KG",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 7500,
+    "disponible": true
+  },
+  {
+    "id": "2178",
+    "codigo": "7909436959363",
+    "nombre": "MASA DE MBEJU X 1 KG",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "589",
+    "codigo": "310",
+    "nombre": "PASTAS ANITA FUSILLI X 400 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "602",
+    "codigo": "359",
+    "nombre": "SOPORTE PARA FILTRO MELITTA 103",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 17000,
+    "disponible": true
+  },
+  {
+    "id": "2296",
+    "codigo": "7909436959476",
+    "nombre": "VINAGRE DE VINO BLANCO X 5 L",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 29000,
+    "disponible": true
+  },
+  {
+    "id": "534",
+    "codigo": "443",
+    "nombre": "ACEITE DE OLIVA BASSO 500 ML",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": false
+  },
+  {
+    "id": "207",
+    "codigo": "112",
+    "nombre": "ACEITE GIRASOL CAÑUELAS 900ML",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "208",
+    "codigo": "114",
+    "nombre": "ACEITUNAS DESCAROZADAS VANOLI 160GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "887",
+    "codigo": "644",
+    "nombre": "ARROZ PRIMICIA PARBOILIZADO X KG",
+    "categoria": "ALMACÉN",
+    "unidad": "kg",
+    "precio": 12000,
+    "disponible": false
+  },
+  {
+    "id": "537",
+    "codigo": "135",
+    "nombre": "CEBOLLITAS EN VINAGRE X 200GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "1652",
+    "codigo": "739",
+    "nombre": "CHAMPIGNON FETEADO TOZZI X 170 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": false
+  },
+  {
+    "id": "202",
+    "codigo": "101",
+    "nombre": "CHOCLO PRIMICIA X 200G",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "1968",
+    "codigo": "7909436959155",
+    "nombre": "DATIL MIXTO MEDJOL",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": false
+  },
+  {
+    "id": "255",
+    "codigo": "187",
+    "nombre": "EL IMPERIO KUHNE PIMIENTOS JALAPEÑOS REBANADAS 330G",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": false
+  },
+  {
+    "id": "1009",
+    "codigo": "805",
+    "nombre": "ESPARRAGO VERDE VALLE FERTIL X 360GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 48000,
+    "disponible": false
+  },
+  {
+    "id": "536",
+    "codigo": "193",
+    "nombre": "ESPARRAGOS BLANCOS X 330GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 47000,
+    "disponible": false
+  },
+  {
+    "id": "577",
+    "codigo": "199",
+    "nombre": "FAROFA PINDUCA DE MANDIOCA SABOR PICANHA CON PIMIENTA X 250 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "262",
+    "codigo": "198",
+    "nombre": "FAROFA PINDUCA LEVEMENTE PICANTE 200G",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "1586",
+    "codigo": "690",
+    "nombre": "FAROFA PINDUCA MILHO TRADICIONAL X 400GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "2379",
+    "codigo": "7840045055121",
+    "nombre": "FEIJOADA PRIMICIA 420 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 13000,
+    "disponible": false
+  },
+  {
+    "id": "562",
+    "codigo": "203",
+    "nombre": "FRUTILLAS ENTERAS EN ALMIBAR X 330 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": false
+  },
+  {
+    "id": "538",
+    "codigo": "204",
+    "nombre": "GARBANZOS EMIGRANTE X 570",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "1934",
+    "codigo": "7909436959125",
+    "nombre": "HUEVOS DE CODORNIZ EN CONSERVA LIDER X 560GR.",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": false
+  },
+  {
+    "id": "277",
+    "codigo": "230",
+    "nombre": "INDEGA ARVEJAS PRIMICIA LATA 300G",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "584",
+    "codigo": "231",
+    "nombre": "INDEGA CARNE CONSERVADA X 340 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "203",
+    "codigo": "102",
+    "nombre": "INDEGA JARDINERA PRIMICIA LATA 200G",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "884",
+    "codigo": "663",
+    "nombre": "KUHNE BURGUER GHERKINS X 330 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": false
+  },
+  {
+    "id": "284",
+    "codigo": "240",
+    "nombre": "KUHNE PEPINILLOS CON AJO 720G",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": false
+  },
+  {
+    "id": "1446",
+    "codigo": "1605",
+    "nombre": "LA ESPAÑOLA ACEITE GIROLIVA X 500ML",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 59000,
+    "disponible": false
+  },
+  {
+    "id": "591",
+    "codigo": "252",
+    "nombre": "MELITTA FILTRO DE PAPEL 30 UDS",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 9000,
+    "disponible": false
+  },
+  {
+    "id": "590",
+    "codigo": "311",
+    "nombre": "PASTAS ANITA SPAGHETTI 5 X 400 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "2300",
+    "codigo": "7909436959480",
+    "nombre": "PASTAS ANITA TALLARIN X 400 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 6500,
+    "disponible": false
+  },
+  {
+    "id": "279",
+    "codigo": "233",
+    "nombre": "PEPINOS PRIMICIA TRADICIONAL X 300GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "585",
+    "codigo": "314",
+    "nombre": "PICADILLO DE CARNE INDEGA X 90 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 5000,
+    "disponible": false
+  },
+  {
+    "id": "583",
+    "codigo": "317",
+    "nombre": "PINDUCA FAROFA DE MANDIOCA SABOR BACON X 250 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": false
+  },
+  {
+    "id": "580",
+    "codigo": "318",
+    "nombre": "PINDUCA FAROFA DE MANDIOCA TRADICIONAL X 500 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": false
+  },
+  {
+    "id": "2301",
+    "codigo": "7909436959481",
+    "nombre": "POROTO ROJO PRIMICIA X 500 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 19000,
+    "disponible": false
+  },
+  {
+    "id": "2378",
+    "codigo": "7840045042930",
+    "nombre": "POROTOS ALUBIA PRIMICIA 380 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 11500,
+    "disponible": false
+  },
+  {
+    "id": "2368",
+    "codigo": "7909436959543",
+    "nombre": "PURE DE TOMATE BAGGIO DE LA HUERTA X 530 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "1554",
+    "codigo": "1606",
+    "nombre": "SAL GRILL TRADICIONAL CAJA X 500HR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "893",
+    "codigo": "676",
+    "nombre": "SOPORTE PARA FILTRO 100",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": false
+  },
+  {
+    "id": "1995",
+    "codigo": "",
+    "nombre": "SPAGHETTI AJI CON AJO Y LAUREL",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "891",
+    "codigo": "677",
+    "nombre": "SPAGHETTI ANITA AL HUEVO X 400 GR",
+    "categoria": "ALMACÉN",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "2156",
+    "codigo": "7909436959341",
+    "nombre": "ADES ALMENDRAS X 1 L",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 28000,
+    "disponible": true
+  },
+  {
+    "id": "2505",
+    "codigo": "7909436959651",
+    "nombre": "COCA COLA X 1L",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "677",
+    "codigo": "468",
+    "nombre": "COCA COLA X 2L",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "232",
+    "codigo": "156",
+    "nombre": "COCA COLA X 500ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "233",
+    "codigo": "157",
+    "nombre": "COCA COLA ZERO X 500ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "571",
+    "codigo": "179",
+    "nombre": "DE LA COSTA AGUA TONICA GRAPEFRUIT X 269ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": true
+  },
+  {
+    "id": "253",
+    "codigo": "474",
+    "nombre": "DEL VALLE DURAZNO 1 L",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "607",
+    "codigo": "182",
+    "nombre": "DEL VALLE DURAZNO 200ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 7000,
+    "disponible": true
+  },
+  {
+    "id": "415",
+    "codigo": "183",
+    "nombre": "DEL VALLE MANZANA 200 ml",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 7000,
+    "disponible": true
+  },
+  {
+    "id": "254",
+    "codigo": "184",
+    "nombre": "DEL VALLE NARANJA 200ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 7000,
+    "disponible": true
+  },
+  {
+    "id": "1854",
+    "codigo": "10027485",
+    "nombre": "FANTA GUARANA X 2L",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "260",
+    "codigo": "195",
+    "nombre": "FANTA GUARANA X 500ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "261",
+    "codigo": "196",
+    "nombre": "FANTA NARANJA X 500ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "451",
+    "codigo": "227",
+    "nombre": "HIELO X 3 KG",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "567",
+    "codigo": "294",
+    "nombre": "MONSTER MANGO LOCO X 473ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "324",
+    "codigo": "292",
+    "nombre": "MONSTER X 473ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "568",
+    "codigo": "321",
+    "nombre": "POWERADE AZUL X 500ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "875",
+    "codigo": "628",
+    "nombre": "RED BULL X 250 ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1840",
+    "codigo": "10027471",
+    "nombre": "SCHWEPPES GINGER ALE LATA 310 ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "342",
+    "codigo": "361",
+    "nombre": "SPRITE X 500ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "209",
+    "codigo": "115",
+    "nombre": "AGUA TONICA SCHWEPPES X 500ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "227",
+    "codigo": "151",
+    "nombre": "COCA COLA LATA X 354 ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "228",
+    "codigo": "152",
+    "nombre": "COCA COLA LATA ZERO X 354ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "676",
+    "codigo": "467",
+    "nombre": "COCA COLA X 1,5L",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": false
+  },
+  {
+    "id": "675",
+    "codigo": "469",
+    "nombre": "COCA COLA ZERO X 1,5L",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": false
+  },
+  {
+    "id": "877",
+    "codigo": "565",
+    "nombre": "COCA COLA ZERO X 2 L",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "570",
+    "codigo": "178",
+    "nombre": "DE LA COSTA AGUA TONICA FLOWER X 269 ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "1767",
+    "codigo": "10027399",
+    "nombre": "DE LA COSTA AGUA TONICA GINGER ALE X 269ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "569",
+    "codigo": "180",
+    "nombre": "DE LA COSTA AGUA TONICA ORIGINA X 269 ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "2351",
+    "codigo": "7909436959527",
+    "nombre": "DE LA COSTA TONICA GRAPEFRUIT POMELO X 500 ML PET",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "2195",
+    "codigo": "7909436959378",
+    "nombre": "DE LA COSTA TONICA X 500",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "1899",
+    "codigo": "10027528",
+    "nombre": "DEL VALLE MANZANA X 1 L",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "1898",
+    "codigo": "10027527",
+    "nombre": "DEL VALLE NARANJA X 1 L",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "2240",
+    "codigo": "7909436959423",
+    "nombre": "FANTA GHOST FACE LATA X 350 ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "1852",
+    "codigo": "10027483",
+    "nombre": "FANTA NARANJA X 2L",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "1853",
+    "codigo": "10027484",
+    "nombre": "FANTA PIÑA X 2L",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "457",
+    "codigo": "226",
+    "nombre": "HIELO PARA TERERE",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 5000,
+    "disponible": false
+  },
+  {
+    "id": "969",
+    "codigo": "1446",
+    "nombre": "KAFFEE SACRAMENTO X 355 ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "1876",
+    "codigo": "10027507",
+    "nombre": "MONSTER JUICE X 473ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "323",
+    "codigo": "291",
+    "nombre": "MONSTER SIN AZUCAR X 473ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "1851",
+    "codigo": "10027482",
+    "nombre": "POWERADE SOUR X 500ML",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": false
+  },
+  {
+    "id": "1768",
+    "codigo": "10027400",
+    "nombre": "SPRITE X 2 L",
+    "categoria": "BEBIDAS SIN ALCOHOL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "542",
+    "codigo": "116",
+    "nombre": "ALCOHOL EN PASTILLLA 8UDS",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 28000,
+    "disponible": true
+  },
+  {
+    "id": "594",
+    "codigo": "124",
+    "nombre": "BELO PAPEL ALUMINIO 45 CM X 7,0 M",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 14000,
+    "disponible": true
+  },
+  {
+    "id": "218",
+    "codigo": "134",
+    "nombre": "CARBON PAPACHO 5KG",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 28000,
+    "disponible": true
+  },
+  {
+    "id": "740",
+    "codigo": "428",
+    "nombre": "CEPILLO PARA PARRILLA",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 115000,
+    "disponible": true
+  },
+  {
+    "id": "896",
+    "codigo": "650",
+    "nombre": "COMJUNTO DE ESPETINHOS TRAMONTINA",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 85000,
+    "disponible": true
+  },
+  {
+    "id": "739",
+    "codigo": "427",
+    "nombre": "DISCO DE ARADO 50 CM CON TAPA",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 750000,
+    "disponible": true
+  },
+  {
+    "id": "572",
+    "codigo": "194",
+    "nombre": "ESPATULA CON ABRIDOR TRAMONTINA",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "736",
+    "codigo": "424",
+    "nombre": "FOGONERO ARES CIRCULAR TROYA",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 4800000,
+    "disponible": true
+  },
+  {
+    "id": "737",
+    "codigo": "425",
+    "nombre": "FOGONERO ODISEA ENCASTRABLE TROYA",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 2990000,
+    "disponible": true
+  },
+  {
+    "id": "1700",
+    "codigo": "1722",
+    "nombre": "FOSFORO ENCENDEDOR GABOARDI X 8 UNID",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "645",
+    "codigo": "478",
+    "nombre": "FOSFORO GABOARDI 200 UDS",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "897",
+    "codigo": "655",
+    "nombre": "GRILLERA PARA VERDURAS",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 150000,
+    "disponible": true
+  },
+  {
+    "id": "595",
+    "codigo": "205",
+    "nombre": "GRILLFLEX PLANCHA FLEXIBLE PARA PARRILLAS X 2 UDS",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "892",
+    "codigo": "656",
+    "nombre": "GUANTE DE CUERO GRIS",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "1842",
+    "codigo": "10027473",
+    "nombre": "GUANTE WAYU",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 155000,
+    "disponible": true
+  },
+  {
+    "id": "553",
+    "codigo": "308",
+    "nombre": "PAELLERO VALENCIANA X 3",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "741",
+    "codigo": "429",
+    "nombre": "PARRILLA LIBRO ESTACA",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 975000,
+    "disponible": true
+  },
+  {
+    "id": "375",
+    "codigo": "406",
+    "nombre": "TRAMONTINA GARRA PARA DESMENUZAR",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 85000,
+    "disponible": true
+  },
+  {
+    "id": "201",
+    "codigo": "133",
+    "nombre": "CARBON PAPACHO 3K",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": false
+  },
+  {
+    "id": "573",
+    "codigo": "137",
+    "nombre": "CHAIRA 8\" TRAMONTINA",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 85000,
+    "disponible": false
+  },
+  {
+    "id": "738",
+    "codigo": "426",
+    "nombre": "FOGONERO APOLO RECTANGULAR TROYA",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 4800000,
+    "disponible": false
+  },
+  {
+    "id": "545",
+    "codigo": "201",
+    "nombre": "FOGONERO ARES CIRCULAR",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 5273574,
+    "disponible": false
+  },
+  {
+    "id": "1366",
+    "codigo": "938",
+    "nombre": "FOSFORO FIAT LUX X 50 UN",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "541",
+    "codigo": "202",
+    "nombre": "FOSFORO PARRILLERO 10UDS",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 24000,
+    "disponible": false
+  },
+  {
+    "id": "1843",
+    "codigo": "10027474",
+    "nombre": "GUANTE WAYU LIMITED",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 185000,
+    "disponible": false
+  },
+  {
+    "id": "894",
+    "codigo": "661",
+    "nombre": "INJETOR DE TEMPEROS",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 70000,
+    "disponible": false
+  },
+  {
+    "id": "1892",
+    "codigo": "10027560",
+    "nombre": "JUEGO PARRILLERO LA VICTORIA",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 135000,
+    "disponible": false
+  },
+  {
+    "id": "616",
+    "codigo": "295",
+    "nombre": "MOR PARRILLA 03",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": false
+  },
+  {
+    "id": "356",
+    "codigo": "380",
+    "nombre": "Tramontina Afilador 10' Century",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": false
+  },
+  {
+    "id": "369",
+    "codigo": "400",
+    "nombre": "tramontina cuchillo p/ asado",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 93400,
+    "disponible": false
+  },
+  {
+    "id": "1653",
+    "codigo": "740",
+    "nombre": "TRAMONTINA HACHUELA BLACK",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 70000,
+    "disponible": false
+  },
+  {
+    "id": "378",
+    "codigo": "409",
+    "nombre": "tramontina juego p/ asado 12pzas",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 143500,
+    "disponible": false
+  },
+  {
+    "id": "357",
+    "codigo": "381",
+    "nombre": "Tramontina juego p/ asado 3 pcs. 8' Dynamic Blister",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 116000,
+    "disponible": false
+  },
+  {
+    "id": "358",
+    "codigo": "382",
+    "nombre": "Tramontina juego p/ asado 3 pcs. Churrasco Roble",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 200000,
+    "disponible": false
+  },
+  {
+    "id": "382",
+    "codigo": "413",
+    "nombre": "tramontina juego p/asado 3pzas",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 151300,
+    "disponible": false
+  },
+  {
+    "id": "384",
+    "codigo": "415",
+    "nombre": "tramontina juego p/asasdo 3pzas.(tab) cortes de carne",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 165000,
+    "disponible": false
+  },
+  {
+    "id": "386",
+    "codigo": "417",
+    "nombre": "tramontina tabla p/ cortar retangular",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 54500,
+    "disponible": false
+  },
+  {
+    "id": "895",
+    "codigo": "681",
+    "nombre": "WAYU AFILADOR ERGONOMICO",
+    "categoria": "CARBÓN Y ACCESORIOS DE PARRILLA",
+    "unidad": "unidad",
+    "precio": 158000,
+    "disponible": false
+  },
+  {
+    "id": "210",
+    "codigo": "123",
+    "nombre": "ASADITO WAGYU X 4 UNIDADES",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 69000,
+    "disponible": true
+  },
+  {
+    "id": "956",
+    "codigo": "645",
+    "nombre": "ASADO DE TIRA ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 113000,
+    "disponible": true
+  },
+  {
+    "id": "211",
+    "codigo": "125",
+    "nombre": "BIFE ANCHO C/HUESO ULTRA BLACK BEEF CLUB X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 128000,
+    "disponible": true
+  },
+  {
+    "id": "2095",
+    "codigo": "7909436959282",
+    "nombre": "BIFE ANCHO NIKKEI X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 84000,
+    "disponible": true
+  },
+  {
+    "id": "212",
+    "codigo": "126",
+    "nombre": "BIFE ANCHO ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 148000,
+    "disponible": true
+  },
+  {
+    "id": "749",
+    "codigo": "437",
+    "nombre": "BIFE ANCHO WAGYU X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 500000,
+    "disponible": true
+  },
+  {
+    "id": "213",
+    "codigo": "127",
+    "nombre": "BIFE DE CHORIZO BRANGUS X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 149000,
+    "disponible": true
+  },
+  {
+    "id": "2215",
+    "codigo": "7909436959398",
+    "nombre": "BIFE DE CHORIZO MADURADA SELLO 33 X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 236000,
+    "disponible": true
+  },
+  {
+    "id": "1692",
+    "codigo": "796",
+    "nombre": "BURGER CASERA CARNE X 150 GR",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "2174",
+    "codigo": "7909436959359",
+    "nombre": "BURGER CASERA CORDERO X 150 GR",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "2207",
+    "codigo": "7909436959390",
+    "nombre": "CARNE MOLIDA CONCEPCION X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 49000,
+    "disponible": true
+  },
+  {
+    "id": "2414",
+    "codigo": "7909436959580",
+    "nombre": "CHORIZO A LA CIRUELA EL ABUELO",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 28000,
+    "disponible": true
+  },
+  {
+    "id": "2413",
+    "codigo": "7909436959579",
+    "nombre": "CHORIZO CON PIÑA Y PANCETA EL ABUELO",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "452",
+    "codigo": "148",
+    "nombre": "CHORIZO CRIOLLO EL PATRON X 400 GR",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "443",
+    "codigo": "461",
+    "nombre": "CHORIZO CRIOLLO PICANTE EL PATRON X 400 GR",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "2411",
+    "codigo": "7909436959577",
+    "nombre": "CHORIZO DE CAMPO EL ABUELO",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "2412",
+    "codigo": "7909436959578",
+    "nombre": "CHORIZO TIPO RIOPLATENSE EL ABUELO",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "2500",
+    "codigo": "7909436959638",
+    "nombre": "CORDERO RES ENTERA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 58500,
+    "disponible": true
+  },
+  {
+    "id": "241",
+    "codigo": "165",
+    "nombre": "COSTILLA DE CERDO LA PORKCINA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 62000,
+    "disponible": true
+  },
+  {
+    "id": "242",
+    "codigo": "166",
+    "nombre": "COSTILLA ESPECIAL NEULAND X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "244",
+    "codigo": "168",
+    "nombre": "COSTILLA SELECCIÓN PUL X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 59000,
+    "disponible": true
+  },
+  {
+    "id": "1647",
+    "codigo": "734",
+    "nombre": "COSTILLAR ANGUS ESTANCIA 92 X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 73000,
+    "disponible": true
+  },
+  {
+    "id": "1870",
+    "codigo": "10027501",
+    "nombre": "CUPIM SELECCION PUL X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 68000,
+    "disponible": true
+  },
+  {
+    "id": "2214",
+    "codigo": "7909436959397",
+    "nombre": "ENTRAÑA MADURADA SELLO 33 KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 172000,
+    "disponible": true
+  },
+  {
+    "id": "874",
+    "codigo": "591",
+    "nombre": "HAMBURGUESA WAGYU X U.",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 48000,
+    "disponible": true
+  },
+  {
+    "id": "781",
+    "codigo": "595",
+    "nombre": "HUESO LIMPIO BEEF CLUB X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 39000,
+    "disponible": true
+  },
+  {
+    "id": "2409",
+    "codigo": "7909436959576",
+    "nombre": "MATAMBRITO CARAMELIZADO EL PATRON X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 69000,
+    "disponible": true
+  },
+  {
+    "id": "326",
+    "codigo": "301",
+    "nombre": "OCHSI MORCILLA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 44000,
+    "disponible": true
+  },
+  {
+    "id": "327",
+    "codigo": "302",
+    "nombre": "OCHSI PANCETA AHU/FETAS X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 103000,
+    "disponible": true
+  },
+  {
+    "id": "328",
+    "codigo": "303",
+    "nombre": "OCHSI PARRILLERO C/P X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 48000,
+    "disponible": true
+  },
+  {
+    "id": "329",
+    "codigo": "304",
+    "nombre": "OCHSI PARRILLERO S/P X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 59000,
+    "disponible": true
+  },
+  {
+    "id": "2455",
+    "codigo": "7909436959617",
+    "nombre": "OCHSI VIENA PICANTE X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 58000,
+    "disponible": true
+  },
+  {
+    "id": "330",
+    "codigo": "305",
+    "nombre": "OCHSI VIENA S/P X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 58000,
+    "disponible": true
+  },
+  {
+    "id": "2213",
+    "codigo": "7909436959396",
+    "nombre": "OJO DE BIFE MADURADO SELLO 33 X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 250000,
+    "disponible": true
+  },
+  {
+    "id": "731",
+    "codigo": "419",
+    "nombre": "PANCETA EL CHANCHITO RICO X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "317",
+    "codigo": "281",
+    "nombre": "T-BONE WAGYU X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 472000,
+    "disponible": true
+  },
+  {
+    "id": "2250",
+    "codigo": "7909436959433",
+    "nombre": "TAPA CUADRIL LOS LAZOS X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 162000,
+    "disponible": true
+  },
+  {
+    "id": "2273",
+    "codigo": "7909436959454",
+    "nombre": "TOCINETA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 200000,
+    "disponible": true
+  },
+  {
+    "id": "1476",
+    "codigo": "816",
+    "nombre": "TOMAHAWK ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 197000,
+    "disponible": true
+  },
+  {
+    "id": "881",
+    "codigo": "640",
+    "nombre": "VACIO SELECCION PUL X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 79000,
+    "disponible": true
+  },
+  {
+    "id": "748",
+    "codigo": "436",
+    "nombre": "VACIO WAGYU X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 354000,
+    "disponible": true
+  },
+  {
+    "id": "2107",
+    "codigo": "7909436959294",
+    "nombre": "ASADO DE TIRA NIKKEI X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 88000,
+    "disponible": false
+  },
+  {
+    "id": "2101",
+    "codigo": "7909436959288",
+    "nombre": "BIFE DE CHORIZO CHORTI",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 126000,
+    "disponible": false
+  },
+  {
+    "id": "1531",
+    "codigo": "1542",
+    "nombre": "BIFE DE CHORIZO ESTANCIA 92 X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 100000,
+    "disponible": false
+  },
+  {
+    "id": "2108",
+    "codigo": "7909436959295",
+    "nombre": "BIFE DE CHORIZO NIKKEI X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 101000,
+    "disponible": false
+  },
+  {
+    "id": "214",
+    "codigo": "128",
+    "nombre": "BIFE DE CHORIZO ULTRA WHITE X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 116000,
+    "disponible": false
+  },
+  {
+    "id": "215",
+    "codigo": "129",
+    "nombre": "BIFE DE VACIO ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 70000,
+    "disponible": false
+  },
+  {
+    "id": "216",
+    "codigo": "130",
+    "nombre": "BONDIOLA DE CERDO LA PORKCINA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 57000,
+    "disponible": false
+  },
+  {
+    "id": "1594",
+    "codigo": "696",
+    "nombre": "BROCHETI BEEF CLUB X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 67000,
+    "disponible": false
+  },
+  {
+    "id": "219",
+    "codigo": "136",
+    "nombre": "CENTRO DE AGUJA ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 110000,
+    "disponible": false
+  },
+  {
+    "id": "1894",
+    "codigo": "10027523",
+    "nombre": "CHORIZO PARRILLERO S/P GUARANI X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 39000,
+    "disponible": false
+  },
+  {
+    "id": "1572",
+    "codigo": "758",
+    "nombre": "COLA EXPORTACION BBEF CLUB X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 40000,
+    "disponible": false
+  },
+  {
+    "id": "234",
+    "codigo": "158",
+    "nombre": "COLITA CUADRIL BRANGUS X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 120000,
+    "disponible": false
+  },
+  {
+    "id": "1731",
+    "codigo": "10027365",
+    "nombre": "COLITA CUADRIL ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 96000,
+    "disponible": false
+  },
+  {
+    "id": "950",
+    "codigo": "649",
+    "nombre": "COLITA CUADRIL ULTRA WHITE X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 95000,
+    "disponible": false
+  },
+  {
+    "id": "235",
+    "codigo": "159",
+    "nombre": "COLITA CUADRIL VICTORIA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 98000,
+    "disponible": false
+  },
+  {
+    "id": "238",
+    "codigo": "162",
+    "nombre": "COSTELETA DE AGUJA PREMIUM BEEF CLUB X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 62000,
+    "disponible": false
+  },
+  {
+    "id": "239",
+    "codigo": "163",
+    "nombre": "COSTELETA DE RUEDA ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 68000,
+    "disponible": false
+  },
+  {
+    "id": "1896",
+    "codigo": "10027525",
+    "nombre": "COSTILLA CAMPO 9 X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 91000,
+    "disponible": false
+  },
+  {
+    "id": "240",
+    "codigo": "164",
+    "nombre": "COSTILLA DE CERDO EN TIRAS LA PORKCINA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 53000,
+    "disponible": false
+  },
+  {
+    "id": "2057",
+    "codigo": "7909436959244",
+    "nombre": "COSTILLA JANELA PUL X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": false
+  },
+  {
+    "id": "2096",
+    "codigo": "7909436959283",
+    "nombre": "COSTILLA NIKKEI X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 79000,
+    "disponible": false
+  },
+  {
+    "id": "954",
+    "codigo": "651",
+    "nombre": "COSTILLA PREMIUM EXPORT BEEF CLUB X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 98000,
+    "disponible": false
+  },
+  {
+    "id": "243",
+    "codigo": "167",
+    "nombre": "COSTILLA PREMIUN X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 79000,
+    "disponible": false
+  },
+  {
+    "id": "1662",
+    "codigo": "762",
+    "nombre": "COSTILLA REGULAR PUL X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 51000,
+    "disponible": false
+  },
+  {
+    "id": "245",
+    "codigo": "169",
+    "nombre": "COSTILLA TIRA ANCHA VICTORIA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 79000,
+    "disponible": false
+  },
+  {
+    "id": "745",
+    "codigo": "433",
+    "nombre": "COSTILLITA DELANTERO ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 79000,
+    "disponible": false
+  },
+  {
+    "id": "744",
+    "codigo": "432",
+    "nombre": "COSTILLITA TEEN BEEF BEEF CLUB X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 86000,
+    "disponible": false
+  },
+  {
+    "id": "1585",
+    "codigo": "689",
+    "nombre": "CUPIM ENTERO PREMIUM X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 84000,
+    "disponible": false
+  },
+  {
+    "id": "2109",
+    "codigo": "7909436959296",
+    "nombre": "CUPIM NIKKEI X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": false
+  },
+  {
+    "id": "246",
+    "codigo": "171",
+    "nombre": "CUPIM PARRILLERO ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 84000,
+    "disponible": false
+  },
+  {
+    "id": "259",
+    "codigo": "192",
+    "nombre": "ENTRECOSTILLA ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 142000,
+    "disponible": false
+  },
+  {
+    "id": "750",
+    "codigo": "438",
+    "nombre": "FLAT IRON WAGYU X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 392000,
+    "disponible": false
+  },
+  {
+    "id": "898",
+    "codigo": "657",
+    "nombre": "HAMBURGUESA BBQ AHUMADA GUARANI X 6 U",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 38000,
+    "disponible": false
+  },
+  {
+    "id": "1038",
+    "codigo": "817",
+    "nombre": "HAMBURGUESA BRANGUS X 2U",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 28000,
+    "disponible": false
+  },
+  {
+    "id": "937",
+    "codigo": "658",
+    "nombre": "HAMBURGUESA CLASICA GUARANI X 6U",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 27000,
+    "disponible": false
+  },
+  {
+    "id": "938",
+    "codigo": "659",
+    "nombre": "HAMBURGUESA TIPO CASERA GUARANI X 6U",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": false
+  },
+  {
+    "id": "906",
+    "codigo": "660",
+    "nombre": "HAMBURGUESA ULTRA BLACK X 2 U",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 28000,
+    "disponible": false
+  },
+  {
+    "id": "2331",
+    "codigo": "7909436959508",
+    "nombre": "LOMO DE CORDERO X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 86000,
+    "disponible": false
+  },
+  {
+    "id": "1609",
+    "codigo": "711",
+    "nombre": "MARUCHA STEAK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 151000,
+    "disponible": false
+  },
+  {
+    "id": "286",
+    "codigo": "247",
+    "nombre": "MATAMBRITO DE CERDO LA PORKCINA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 56000,
+    "disponible": false
+  },
+  {
+    "id": "321",
+    "codigo": "288",
+    "nombre": "MOLLEJA DE CORAZON VICTORIA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 13000,
+    "disponible": false
+  },
+  {
+    "id": "1547",
+    "codigo": "1143",
+    "nombre": "MORCILLA VASCA FRANZ PAQ. X 6U",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 21000,
+    "disponible": false
+  },
+  {
+    "id": "1548",
+    "codigo": "757",
+    "nombre": "MORCILLITA WILLY X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 58000,
+    "disponible": false
+  },
+  {
+    "id": "615",
+    "codigo": "300",
+    "nombre": "OCHSI BUTIFARRA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 69000,
+    "disponible": false
+  },
+  {
+    "id": "1808",
+    "codigo": "10027440",
+    "nombre": "OCHSI PANCETA AHU/CUBOS",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 110500,
+    "disponible": false
+  },
+  {
+    "id": "2433",
+    "codigo": "7909436959599",
+    "nombre": "PALETA DE CORDERO X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 60000,
+    "disponible": false
+  },
+  {
+    "id": "1418",
+    "codigo": "898",
+    "nombre": "PALETA Y COSTILLA DE CORDERO X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 60000,
+    "disponible": false
+  },
+  {
+    "id": "733",
+    "codigo": "421",
+    "nombre": "PANCETA AHUMADA STUDENKO X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 80000,
+    "disponible": false
+  },
+  {
+    "id": "732",
+    "codigo": "420",
+    "nombre": "PANCETA AHUMADA UPISA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 101000,
+    "disponible": false
+  },
+  {
+    "id": "2045",
+    "codigo": "7909436959232",
+    "nombre": "PANCETA EN CUBOS WILLY",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 104000,
+    "disponible": false
+  },
+  {
+    "id": "331",
+    "codigo": "313",
+    "nombre": "PECETO VICTORIA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 66000,
+    "disponible": false
+  },
+  {
+    "id": "1417",
+    "codigo": "880",
+    "nombre": "PERNIL DE CORDERO X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 70000,
+    "disponible": false
+  },
+  {
+    "id": "333",
+    "codigo": "320",
+    "nombre": "PLATEADA PREMIUM BEEF CLUB CONCEPCION X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 73000,
+    "disponible": false
+  },
+  {
+    "id": "334",
+    "codigo": "322",
+    "nombre": "PRIME RIB ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 146000,
+    "disponible": false
+  },
+  {
+    "id": "1501",
+    "codigo": "1530",
+    "nombre": "SALCHICHA PARRILLERA EL PATRON X 350GR.",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": false
+  },
+  {
+    "id": "343",
+    "codigo": "362",
+    "nombre": "STEAK DE CHORIZO ESTANCIA 92 X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 103000,
+    "disponible": false
+  },
+  {
+    "id": "344",
+    "codigo": "363",
+    "nombre": "STINCO ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 45000,
+    "disponible": false
+  },
+  {
+    "id": "955",
+    "codigo": "678",
+    "nombre": "T-BONE 5 CM ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 126000,
+    "disponible": false
+  },
+  {
+    "id": "1654",
+    "codigo": "741",
+    "nombre": "T-BONE STEAK ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 126000,
+    "disponible": false
+  },
+  {
+    "id": "349",
+    "codigo": "373",
+    "nombre": "TAPA CUADRIL A LA VICTORIA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 110000,
+    "disponible": false
+  },
+  {
+    "id": "1442",
+    "codigo": "1044",
+    "nombre": "TAPA CUADRIL BRANGUS X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 171000,
+    "disponible": false
+  },
+  {
+    "id": "1925",
+    "codigo": "10027554",
+    "nombre": "TAPA CUADRIL ESTANCIA 92 X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 180000,
+    "disponible": false
+  },
+  {
+    "id": "350",
+    "codigo": "374",
+    "nombre": "TAPA CUADRIL GRILL VICTORIA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 136000,
+    "disponible": false
+  },
+  {
+    "id": "2100",
+    "codigo": "7909436959287",
+    "nombre": "TAPA CUADRIL PREMIUM CHORTI",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 181000,
+    "disponible": false
+  },
+  {
+    "id": "351",
+    "codigo": "375",
+    "nombre": "TAPA CUADRIL SELECCIÓN PUL X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 180000,
+    "disponible": false
+  },
+  {
+    "id": "1573",
+    "codigo": "1348",
+    "nombre": "TAPA CUADRIL ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 202000,
+    "disponible": false
+  },
+  {
+    "id": "2010",
+    "codigo": "7909436959197",
+    "nombre": "TAPA CUADRIL ULTRA WHITE X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 202000,
+    "disponible": false
+  },
+  {
+    "id": "1608",
+    "codigo": "710",
+    "nombre": "TOMAHAWK DE 6 HUESOS X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 125500,
+    "disponible": false
+  },
+  {
+    "id": "2097",
+    "codigo": "7909436959284",
+    "nombre": "TOMAHAWK NIKKEI X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 90000,
+    "disponible": false
+  },
+  {
+    "id": "2106",
+    "codigo": "7909436959293",
+    "nombre": "TOMAHAWK WAGYU X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 550000,
+    "disponible": false
+  },
+  {
+    "id": "1897",
+    "codigo": "10027526",
+    "nombre": "VACIO CAMPO 9 X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 88000,
+    "disponible": false
+  },
+  {
+    "id": "359",
+    "codigo": "383",
+    "nombre": "VACIO CONCEPCION X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 71500,
+    "disponible": false
+  },
+  {
+    "id": "360",
+    "codigo": "384",
+    "nombre": "VACIO REGULAR PUL X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 72000,
+    "disponible": false
+  },
+  {
+    "id": "730",
+    "codigo": "418",
+    "nombre": "VACIO ROJO ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 103000,
+    "disponible": false
+  },
+  {
+    "id": "361",
+    "codigo": "385",
+    "nombre": "VACIO TIPO A CONCEPCION X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 73000,
+    "disponible": false
+  },
+  {
+    "id": "362",
+    "codigo": "386",
+    "nombre": "VACIO ULTRA BLACK X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 103000,
+    "disponible": false
+  },
+  {
+    "id": "363",
+    "codigo": "387",
+    "nombre": "VACIO VICTORIA X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 68000,
+    "disponible": false
+  },
+  {
+    "id": "1511",
+    "codigo": "683",
+    "nombre": "WILLY CHORIZO PARRILLERO EXTRA PICANTE X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "kg",
+    "precio": 72000,
+    "disponible": false
+  },
+  {
+    "id": "2066",
+    "codigo": "7909436959253",
+    "nombre": "WILLY SALAMIN X KG",
+    "categoria": "CARNES Y EMBUTIDOS",
+    "unidad": "unidad",
+    "precio": 130000,
+    "disponible": false
+  },
+  {
+    "id": "236",
+    "codigo": "160",
+    "nombre": "CORONA X 210ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "268",
+    "codigo": "209",
+    "nombre": "HEINEKEN X 250ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "958",
+    "codigo": "7840050009737",
+    "nombre": "MICHELOB ULTRA X 275 ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "2069",
+    "codigo": "7909436959256",
+    "nombre": "MICHELOB ULTRA X 710",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "2224",
+    "codigo": "7909436959407",
+    "nombre": "STELLA ARTOIS PURA MALTA X 269",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": true
+  },
+  {
+    "id": "1884",
+    "codigo": "10027515",
+    "nombre": "STELLA ARTOIS X 330ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "1867",
+    "codigo": "10027498",
+    "nombre": "BUD 66 X 269ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "762",
+    "codigo": "567",
+    "nombre": "CORONA CERO X 330 ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": false
+  },
+  {
+    "id": "1912",
+    "codigo": "10027541",
+    "nombre": "CORONA X 330ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 17000,
+    "disponible": false
+  },
+  {
+    "id": "769",
+    "codigo": "593",
+    "nombre": "HEINEKEN LATA 269 ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "770",
+    "codigo": "594",
+    "nombre": "HEINEKEN LATA SILVER 269 ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "266",
+    "codigo": "207",
+    "nombre": "HEINEKEN SILVER X 250ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "267",
+    "codigo": "208",
+    "nombre": "HEINEKEN SILVER X 330ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": false
+  },
+  {
+    "id": "454",
+    "codigo": "241",
+    "nombre": "LA CHUCHI X 355 ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "458",
+    "codigo": "286",
+    "nombre": "MICHELOB ULTRA X 269 ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "963",
+    "codigo": "1149",
+    "nombre": "MILLER GENUINE DRAFT X 269ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "651",
+    "codigo": "496",
+    "nombre": "MOQUETERO IPA X 473 ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": false
+  },
+  {
+    "id": "1753",
+    "codigo": "10027386",
+    "nombre": "MUNICH ORIGINAL LATA X 269ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 6000,
+    "disponible": false
+  },
+  {
+    "id": "462",
+    "codigo": "298",
+    "nombre": "MUNICH ULTRA LATA X 269 ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 7000,
+    "disponible": false
+  },
+  {
+    "id": "614",
+    "codigo": "299",
+    "nombre": "MUNICH ULTRA X 275ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "2196",
+    "codigo": "7909436959379",
+    "nombre": "MUNICH ULTRA X 600",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": false
+  },
+  {
+    "id": "336",
+    "codigo": "328",
+    "nombre": "SAJONIA EL 4 ROJO X 640ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": false
+  },
+  {
+    "id": "650",
+    "codigo": "508",
+    "nombre": "SAJONIA GOLDEN X 650 ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": false
+  },
+  {
+    "id": "337",
+    "codigo": "329",
+    "nombre": "SAJONIA LAGER X 640ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": false
+  },
+  {
+    "id": "338",
+    "codigo": "330",
+    "nombre": "SAJONIA NARANJITO X 640ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": false
+  },
+  {
+    "id": "339",
+    "codigo": "332",
+    "nombre": "SAJONIA PALE ALE X 640ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": false
+  },
+  {
+    "id": "455",
+    "codigo": "357",
+    "nombre": "SHAMIGO AMERICAN PALE ALE X 354 ML",
+    "categoria": "CERVEZAS TIENDA",
+    "unidad": "unidad",
+    "precio": 22000,
+    "disponible": false
+  },
+  {
+    "id": "1856",
+    "codigo": "10027487",
+    "nombre": "CAMARONCITO PRECOCIDO X 500GR",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 120000,
+    "disponible": true
+  },
+  {
+    "id": "2401",
+    "codigo": "2401C",
+    "nombre": "CHIPAGUAZÚ CIELO NUTRI X 800 GR",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 57000,
+    "disponible": true
+  },
+  {
+    "id": "2486",
+    "codigo": "7909436959650",
+    "nombre": "CHIPITA FROZEN FOODS X KG",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "kg",
+    "precio": 87000,
+    "disponible": true
+  },
+  {
+    "id": "2155",
+    "codigo": "7909436959340",
+    "nombre": "GUACAMOLE X 450 GR",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "2402",
+    "codigo": "2402C",
+    "nombre": "LASAÑA DE CARNE X 500 GR",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 52000,
+    "disponible": true
+  },
+  {
+    "id": "2473",
+    "codigo": "7909436959619",
+    "nombre": "LASAÑA DE VERDURAS X 500 GR",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "441",
+    "codigo": "246",
+    "nombre": "MANDIOCA PELADA EL PATRON",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 14000,
+    "disponible": true
+  },
+  {
+    "id": "2487",
+    "codigo": "7909436959629",
+    "nombre": "PAN DE QUESO FROZEN X KG",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "kg",
+    "precio": 51000,
+    "disponible": true
+  },
+  {
+    "id": "2459",
+    "codigo": "PZT-ITF-MAR",
+    "nombre": "PIZZA ITALIANA FAMILIAR MARGARITA",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 38000,
+    "disponible": true
+  },
+  {
+    "id": "2460",
+    "codigo": "PZT-ITF-PEP",
+    "nombre": "PIZZA ITALIANA FAMILIAR PEPPERONI",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "2461",
+    "codigo": "PZT-ITF-TIR",
+    "nombre": "PIZZA ITALIANA FAMILIAR TIRO AL AIRE",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 79000,
+    "disponible": true
+  },
+  {
+    "id": "2463",
+    "codigo": "PZT-ITP-MAR",
+    "nombre": "PIZZA ITALIANA PERSONAL MARGARITA",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 24000,
+    "disponible": true
+  },
+  {
+    "id": "2464",
+    "codigo": "PZT-ITP-PEP",
+    "nombre": "PIZZA ITALIANA PERSONAL PEPPERONI",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 24000,
+    "disponible": true
+  },
+  {
+    "id": "1751",
+    "codigo": "10027384",
+    "nombre": "SOPA EN BANDEJA CIELO NUTRI X 1.2KG",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": true
+  },
+  {
+    "id": "2498",
+    "codigo": "7909436959635",
+    "nombre": "TARTA DE JAMON Y QUESO",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "899",
+    "codigo": "646",
+    "nombre": "CAMARON MEDIANO",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 62000,
+    "disponible": false
+  },
+  {
+    "id": "1661",
+    "codigo": "766",
+    "nombre": "CHIPA GUASU EN BANDEJA EL PATRON X 1KG",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": false
+  },
+  {
+    "id": "755",
+    "codigo": "439",
+    "nombre": "COLIFLOR FRUTOS DEL MAIPO X 2KG",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 89000,
+    "disponible": false
+  },
+  {
+    "id": "2403",
+    "codigo": "2403C",
+    "nombre": "LASAÑA DE CARNE X 1000 GR",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 86000,
+    "disponible": false
+  },
+  {
+    "id": "2404",
+    "codigo": "2404C",
+    "nombre": "LASAÑA DE POLLO X 1000 GR",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 71000,
+    "disponible": false
+  },
+  {
+    "id": "2462",
+    "codigo": "PZT-ITP-4Q",
+    "nombre": "PIZZA ITALIANA PERSONAL 4 QUESOS",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "2465",
+    "codigo": "PZT-ITP-TIR",
+    "nombre": "PIZZA ITALIANA PERSONAL TIRO AL AIRE",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 26000,
+    "disponible": false
+  },
+  {
+    "id": "2466",
+    "codigo": "PZT-UFA-MOZ",
+    "nombre": "PIZZA URUGUAYA FAMILIAR MOZARELLA",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 38000,
+    "disponible": false
+  },
+  {
+    "id": "2467",
+    "codigo": "PZT-UFA-NAP",
+    "nombre": "PIZZA URUGUAYA FAMILIAR NAPOLITANA",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 51000,
+    "disponible": false
+  },
+  {
+    "id": "2468",
+    "codigo": "PZT-UFA-PEP",
+    "nombre": "PIZZA URUGUAYA FAMILIAR PEPPERONI",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": false
+  },
+  {
+    "id": "2469",
+    "codigo": "PZT-UFA-PES",
+    "nombre": "PIZZA URUGUAYA FAMILIAR PESTO",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 51000,
+    "disponible": false
+  },
+  {
+    "id": "2470",
+    "codigo": "PZT-UPE-JYP",
+    "nombre": "PIZZA URUGUAYA PERSONAL JAMON Y PANCETA",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 27000,
+    "disponible": false
+  },
+  {
+    "id": "2471",
+    "codigo": "PZT-UPE-MOZ",
+    "nombre": "PIZZA URUGUAYA PERSONAL MOZARELLA",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": false
+  },
+  {
+    "id": "2456",
+    "codigo": "2456C",
+    "nombre": "PIZZA URUGUAYA PERSONAL NAPOLITANA",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 24000,
+    "disponible": false
+  },
+  {
+    "id": "2472",
+    "codigo": "PZT-UPE-PEP",
+    "nombre": "PIZZA URUGUAYA PERSONAL PEPPERONI",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 24000,
+    "disponible": false
+  },
+  {
+    "id": "2175",
+    "codigo": "7909436959360",
+    "nombre": "TARTA DE POLLO",
+    "categoria": "CONGELADOS Y PIZZAS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": false
+  },
+  {
+    "id": "908",
+    "codigo": "647",
+    "nombre": "CAMPARI BITTER X 750ML",
+    "categoria": "DESTILADOS Y APERITIVOS",
+    "unidad": "unidad",
+    "precio": 189000,
+    "disponible": true
+  },
+  {
+    "id": "2453",
+    "codigo": "7791200200729",
+    "nombre": "CINZANO SPRITZ X 750 ML",
+    "categoria": "DESTILADOS Y APERITIVOS",
+    "unidad": "unidad",
+    "precio": 106000,
+    "disponible": true
+  },
+  {
+    "id": "909",
+    "codigo": "648",
+    "nombre": "CINZANO VERMOUTH ROSSO X 1L",
+    "categoria": "DESTILADOS Y APERITIVOS",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "2270",
+    "codigo": "7909436959451",
+    "nombre": "JOHNNIE WALKER RED LABEL X 1L",
+    "categoria": "DESTILADOS Y APERITIVOS",
+    "unidad": "unidad",
+    "precio": 220000,
+    "disponible": true
+  },
+  {
+    "id": "2311",
+    "codigo": "7909436959488",
+    "nombre": "CACHAÇA VELHO BARREIRO X 910ML",
+    "categoria": "DESTILADOS Y APERITIVOS",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": false
+  },
+  {
+    "id": "2308",
+    "codigo": "7909436959485",
+    "nombre": "TEQUILA DON JULIO BLANCO X 750ML",
+    "categoria": "DESTILADOS Y APERITIVOS",
+    "unidad": "unidad",
+    "precio": 480000,
+    "disponible": false
+  },
+  {
+    "id": "2310",
+    "codigo": "7909436959487",
+    "nombre": "TEQUILA TEQUILERO REPOSADO X 750ML",
+    "categoria": "DESTILADOS Y APERITIVOS",
+    "unidad": "unidad",
+    "precio": 85000,
+    "disponible": false
+  },
+  {
+    "id": "2309",
+    "codigo": "7909436959486",
+    "nombre": "WHISKY BUCHANAN'S DELUXE 12 AÑOS X 1L",
+    "categoria": "DESTILADOS Y APERITIVOS",
+    "unidad": "unidad",
+    "precio": 350000,
+    "disponible": false
+  },
+  {
+    "id": "1536",
+    "codigo": "1675",
+    "nombre": "COCA COLA X 350ML",
+    "categoria": "GASEOSAS Y TONICAS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "1875",
+    "codigo": "10027506",
+    "nombre": "COCA COLA ZERO 350ML",
+    "categoria": "GASEOSAS Y TONICAS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "1627",
+    "codigo": "714",
+    "nombre": "FANTA GUARANA X 350 ML",
+    "categoria": "GASEOSAS Y TONICAS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "1626",
+    "codigo": "713",
+    "nombre": "FANTA NARANJA X 350 ML",
+    "categoria": "GASEOSAS Y TONICAS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "503",
+    "codigo": "354",
+    "nombre": "SCHWEPPES LATA ORIGINAL X 310 ML",
+    "categoria": "GASEOSAS Y TONICAS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "1841",
+    "codigo": "10027472",
+    "nombre": "SCHWEPPES PINK TONIC 310 ML",
+    "categoria": "GASEOSAS Y TONICAS",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "1574",
+    "codigo": "1676",
+    "nombre": "SPRITE X 350ML",
+    "categoria": "GASEOSAS Y TONICAS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "340",
+    "codigo": "355",
+    "nombre": "SCHWEPPES LATA SIN AZUCAR 310ML",
+    "categoria": "GASEOSAS Y TONICAS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "464",
+    "codigo": "119",
+    "nombre": "AMANDAU BOMBON CREMA AMERICANA",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "766",
+    "codigo": "531",
+    "nombre": "AMANDAU OSITO",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "1826",
+    "codigo": "10027458",
+    "nombre": "AMANDAU PALITO FRUTILLA RELLENO",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "509",
+    "codigo": "211",
+    "nombre": "HELADO BON O BON CORAZON X 61GR",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "511",
+    "codigo": "213",
+    "nombre": "HELADO COFLER BLOCK X 63GR",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": true
+  },
+  {
+    "id": "2153",
+    "codigo": "7909436959338",
+    "nombre": "AMANDAU ALFAJOR HELADO",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "2154",
+    "codigo": "7909436959339",
+    "nombre": "AMANDAU BANANA SPLIT RELLENO",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": false
+  },
+  {
+    "id": "466",
+    "codigo": "118",
+    "nombre": "AMANDAU BOMBON DULCE DE LECHE",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": false
+  },
+  {
+    "id": "765",
+    "codigo": "529",
+    "nombre": "AMANDAU CROCK 3 CHOCOLATES",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "764",
+    "codigo": "1608",
+    "nombre": "AMANDAU CROCK AMERICANA",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "763",
+    "codigo": "530",
+    "nombre": "AMANDAU CROCK DULCEDE LECHE",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "2227",
+    "codigo": "7909436959410",
+    "nombre": "AMANDAU DIET. BOMBON AMERICANA",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "1825",
+    "codigo": "10027457",
+    "nombre": "AMANDAU PALITO FRUTILLA",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "506",
+    "codigo": "212",
+    "nombre": "HELADO COFLER CHOCOLINAS COOKIES Y CREAM X 66GR",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": false
+  },
+  {
+    "id": "508",
+    "codigo": "214",
+    "nombre": "HELADO COFLER CON ALMENDRAS X 63GR",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": false
+  },
+  {
+    "id": "512",
+    "codigo": "215",
+    "nombre": "HELADO COFLER CREMA AMERICANA GRANIZADA X 110GR",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": false
+  },
+  {
+    "id": "510",
+    "codigo": "216",
+    "nombre": "HELADO CONO BON O BON X 104GR",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 16000,
+    "disponible": false
+  },
+  {
+    "id": "507",
+    "codigo": "217",
+    "nombre": "HELADO PALITO ROCKLETS X 51GR",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": false
+  },
+  {
+    "id": "513",
+    "codigo": "239",
+    "nombre": "KOPA HELADA CHOCO/DULCE DE LECHE",
+    "categoria": "HELADOS",
+    "unidad": "unidad",
+    "precio": 13000,
+    "disponible": false
+  },
+  {
+    "id": "2424",
+    "codigo": "7909436959590",
+    "nombre": "DULCE DE LECHE DE BUFALA BUFABELLA X 440GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 54000,
+    "disponible": true
+  },
+  {
+    "id": "725",
+    "codigo": "488",
+    "nombre": "JAMON IBERICO X 60 GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 73000,
+    "disponible": true
+  },
+  {
+    "id": "910",
+    "codigo": "664",
+    "nombre": "LECHE TREBOL X 500ML",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": true
+  },
+  {
+    "id": "735",
+    "codigo": "423",
+    "nombre": "MANTECA TREBOL X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "kg",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "1444",
+    "codigo": "1699",
+    "nombre": "OCHSI C/ QUESO X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "kg",
+    "precio": 58000,
+    "disponible": true
+  },
+  {
+    "id": "728",
+    "codigo": "500",
+    "nombre": "QUESO DE CABRA X 150 GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 58000,
+    "disponible": true
+  },
+  {
+    "id": "1879",
+    "codigo": "10027510",
+    "nombre": "QUESO MOZZARELLA RODY X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "kg",
+    "precio": 85000,
+    "disponible": true
+  },
+  {
+    "id": "1569",
+    "codigo": "1692",
+    "nombre": "QUESO PARMESANO RODY X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "kg",
+    "precio": 92000,
+    "disponible": true
+  },
+  {
+    "id": "2423",
+    "codigo": "7909436959589",
+    "nombre": "QUESO PROVOLONE DE BUFALA BUFABELLA X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "kg",
+    "precio": 197500,
+    "disponible": true
+  },
+  {
+    "id": "440",
+    "codigo": "323",
+    "nombre": "QUESO PROVOLONE JERSEY",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 47000,
+    "disponible": true
+  },
+  {
+    "id": "2135",
+    "codigo": "7909436959322",
+    "nombre": "QUESO PROVOLONE PROCOLE X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "kg",
+    "precio": 145000,
+    "disponible": true
+  },
+  {
+    "id": "1012",
+    "codigo": "846",
+    "nombre": "SALMON AHUMADO X 500GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 198000,
+    "disponible": true
+  },
+  {
+    "id": "734",
+    "codigo": "422",
+    "nombre": "CHORIZO PARRILLERO CON QUESO WILLY X",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "kg",
+    "precio": 62000,
+    "disponible": false
+  },
+  {
+    "id": "2509",
+    "codigo": "7909436959655",
+    "nombre": "CREMA DE LECHE FRIMESA 20% X 200 GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 9500,
+    "disponible": false
+  },
+  {
+    "id": "1510",
+    "codigo": "1107",
+    "nombre": "CREMA DE LECHE MOCOCA 200GR.",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "559",
+    "codigo": "170",
+    "nombre": "CREMA DE LECHE NESTLE X 200GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": false
+  },
+  {
+    "id": "664",
+    "codigo": "472",
+    "nombre": "CREMA DE LECHE PARMALAT X 200 GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": false
+  },
+  {
+    "id": "939",
+    "codigo": "653",
+    "nombre": "DULCE DE LECHE PRIMICIA X 200GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "726",
+    "codigo": "476",
+    "nombre": "EL POZO JAMON SERRANO X 80 GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 49000,
+    "disponible": false
+  },
+  {
+    "id": "940",
+    "codigo": "654",
+    "nombre": "FRANZ CHORIZO C/QUESO X 4U",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 27000,
+    "disponible": false
+  },
+  {
+    "id": "1769",
+    "codigo": "10027401",
+    "nombre": "ILOLAY QUESO TYBO FETEADO X 500GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 67000,
+    "disponible": false
+  },
+  {
+    "id": "996",
+    "codigo": "823",
+    "nombre": "LACTOLANDA QUESO MOZZARELLA FETAS X 250GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 48000,
+    "disponible": false
+  },
+  {
+    "id": "2369",
+    "codigo": "7840042000216",
+    "nombre": "LECHE LACTOLANDA ENTERA ULTRA X 1 L",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "665",
+    "codigo": "487",
+    "nombre": "LECHE TREBOL X 1L",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "1445",
+    "codigo": "682",
+    "nombre": "LOMO AHUMADO WILLY X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "kg",
+    "precio": 95000,
+    "disponible": false
+  },
+  {
+    "id": "1598",
+    "codigo": "700",
+    "nombre": "POLENGHI QUESO CHEDDAR X 144GR.",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "1568",
+    "codigo": "1108",
+    "nombre": "QUESO AZUL RODY X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "kg",
+    "precio": 134000,
+    "disponible": false
+  },
+  {
+    "id": "1839",
+    "codigo": "10027470",
+    "nombre": "QUESO AZUL SAN CRISTOBAL X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "kg",
+    "precio": 110500,
+    "disponible": false
+  },
+  {
+    "id": "2092",
+    "codigo": "7909436959279",
+    "nombre": "QUESO CAMEMBERT DE VACA X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 132000,
+    "disponible": false
+  },
+  {
+    "id": "1584",
+    "codigo": "688",
+    "nombre": "QUESO IBERICO X 150GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": false
+  },
+  {
+    "id": "727",
+    "codigo": "501",
+    "nombre": "QUESO MANCHEGO X 150 GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 82000,
+    "disponible": false
+  },
+  {
+    "id": "1039",
+    "codigo": "824",
+    "nombre": "QUESO MOZZARELLA LA SERENISIMA X 220GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 31000,
+    "disponible": false
+  },
+  {
+    "id": "1838",
+    "codigo": "10027469",
+    "nombre": "QUESO PARMESANO C/AJI SAN CRISTOBAL X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "kg",
+    "precio": 91000,
+    "disponible": false
+  },
+  {
+    "id": "1631",
+    "codigo": "718",
+    "nombre": "QUESO PROVOLONE FETAS SAN CRISTOBAL X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "kg",
+    "precio": 91000,
+    "disponible": false
+  },
+  {
+    "id": "2081",
+    "codigo": "7909436959268",
+    "nombre": "QUESO RACLETTE X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 176800,
+    "disponible": false
+  },
+  {
+    "id": "729",
+    "codigo": "502",
+    "nombre": "QUESO SANDUBOM X 120 GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": false
+  },
+  {
+    "id": "2082",
+    "codigo": "7909436959269",
+    "nombre": "QUESO SCAMORZA AHUMADO X KG",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "kg",
+    "precio": 200000,
+    "disponible": false
+  },
+  {
+    "id": "1011",
+    "codigo": "842",
+    "nombre": "SALMON AHUMADO X 100GR",
+    "categoria": "LÁCTEOS, QUESOS Y FIAMBRES",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": false
+  },
+  {
+    "id": "2391",
+    "codigo": "7909436959563",
+    "nombre": "ESPONJA DE COCINA X UNIDAD",
+    "categoria": "LIMPIEZA Y DESCARTABLES",
+    "unidad": "unidad",
+    "precio": 3500,
+    "disponible": true
+  },
+  {
+    "id": "2390",
+    "codigo": "7909436959562",
+    "nombre": "JABON LIQUIDO SOL X 2 L",
+    "categoria": "LIMPIEZA Y DESCARTABLES",
+    "unidad": "unidad",
+    "precio": 29000,
+    "disponible": true
+  },
+  {
+    "id": "564",
+    "codigo": "309",
+    "nombre": "PALITOS ESCARBADIENTES THEOTO X 100 UDS",
+    "categoria": "LIMPIEZA Y DESCARTABLES",
+    "unidad": "unidad",
+    "precio": 2500,
+    "disponible": true
+  },
+  {
+    "id": "2389",
+    "codigo": "7909436959561",
+    "nombre": "PAPEL HIGIENICO LIDER PRICE 300 M X ROLLO",
+    "categoria": "LIMPIEZA Y DESCARTABLES",
+    "unidad": "unidad",
+    "precio": 13000,
+    "disponible": true
+  },
+  {
+    "id": "2392",
+    "codigo": "7909436959564",
+    "nombre": "PAPEL TOALLA DE MANO LIDER PRICE 80 M X ROLLO",
+    "categoria": "LIMPIEZA Y DESCARTABLES",
+    "unidad": "unidad",
+    "precio": 14500,
+    "disponible": true
+  },
+  {
+    "id": "2076",
+    "codigo": "7909436959263",
+    "nombre": "PAN ARTESANAL",
+    "categoria": "PANIFICADOS",
+    "unidad": "unidad",
+    "precio": 5000,
+    "disponible": true
+  },
+  {
+    "id": "1689",
+    "codigo": "793",
+    "nombre": "PAN DE CAMPO MASA MADRE",
+    "categoria": "PANIFICADOS",
+    "unidad": "unidad",
+    "precio": 24000,
+    "disponible": true
+  },
+  {
+    "id": "2157",
+    "codigo": "7909436959342",
+    "nombre": "SANTA MASA PAN DE AJO PICANTE X 400 G",
+    "categoria": "PANIFICADOS",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "2146",
+    "codigo": "7909436959332",
+    "nombre": "CROISSANT X UNIDAD",
+    "categoria": "PANIFICADOS",
+    "unidad": "unidad",
+    "precio": 17000,
+    "disponible": false
+  },
+  {
+    "id": "756",
+    "codigo": "440",
+    "nombre": "PAN DE AJO C/QUESO JAKARU X 240GR",
+    "categoria": "PANIFICADOS",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "957",
+    "codigo": "670",
+    "nombre": "PAN DE AJO SANTA MASSA TRADICIONAL X 240 GR",
+    "categoria": "PANIFICADOS",
+    "unidad": "unidad",
+    "precio": 22000,
+    "disponible": false
+  },
+  {
+    "id": "2065",
+    "codigo": "7909436959252",
+    "nombre": "SANTA MASA PAN DE AJO X 400 GR",
+    "categoria": "PANIFICADOS",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": false
+  },
+  {
+    "id": "520",
+    "codigo": "138",
+    "nombre": "CHILI LIME SAZONADOR LA VICTORIA",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "517",
+    "codigo": "200",
+    "nombre": "FISHER LAND LA VICTORIA",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "1754",
+    "codigo": "10027387",
+    "nombre": "HELLMANN'S MAYONESA AJO X 340GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "1363",
+    "codigo": "943",
+    "nombre": "HELLMANN'S MAYONESA ASADO X 340GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "558",
+    "codigo": "218",
+    "nombre": "HELLMANN'S MAYONESA CASERA X 340GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "204",
+    "codigo": "103",
+    "nombre": "INDEGA SAL ENTREFINA YODADA PRIMICIA 500G",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "521",
+    "codigo": "238",
+    "nombre": "INDIAN CURRY",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "1325",
+    "codigo": "1305",
+    "nombre": "KETCHUP HEINZ X 397GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "663",
+    "codigo": "485",
+    "nombre": "KETCHUP HELLMAN'S X 400 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "522",
+    "codigo": "244",
+    "nombre": "LOUISIANA CAJUN LA VICTORIA",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "773",
+    "codigo": "606",
+    "nombre": "MADE FOR MEAT BLACK GARLIC X 235ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "885",
+    "codigo": "665",
+    "nombre": "MADE FOR MEAT CHIPOTLE BURGUER STYLE X 235 ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "886",
+    "codigo": "666",
+    "nombre": "MADE FOR MEAT SMOKED PEPPER BBQ X 235 ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "419",
+    "codigo": "245",
+    "nombre": "MADE FOR MEAT SRIRACHA CHILLI X 235 ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "2312",
+    "codigo": "7909436959489",
+    "nombre": "MANTEQUILLA DE MIEL Y CANELA X 20GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 5000,
+    "disponible": true
+  },
+  {
+    "id": "289",
+    "codigo": "250",
+    "nombre": "MC CORMICK HIMALAYAN PINK SALT GRINADER X 70 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "288",
+    "codigo": "249",
+    "nombre": "MC CORMICK MOLINITO SAL DE MAR X 60G",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "290",
+    "codigo": "251",
+    "nombre": "MC CORMICK SAZON MOZTAZA MOLINA SECA 49G",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "1967",
+    "codigo": "7909436959154",
+    "nombre": "MERMELADA DE DATILES",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": true
+  },
+  {
+    "id": "1413",
+    "codigo": "1352",
+    "nombre": "MIEL DE ABEJA X 350GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "2418",
+    "codigo": "7909436959584",
+    "nombre": "MOSTAZA FRENCH'S HONEY DIJON X 340GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 42000,
+    "disponible": true
+  },
+  {
+    "id": "526",
+    "codigo": "306",
+    "nombre": "OLE CONDIMENTO PARA PAELLA LA VICTORA X 55 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "598",
+    "codigo": "336",
+    "nombre": "SAL CONDIMENTADA PRIMICIA X 450 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1733",
+    "codigo": "10027367",
+    "nombre": "SAL FINA YODADA PRIMICIA POTE X 500GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "550",
+    "codigo": "339",
+    "nombre": "SAL GRILL BBQ CAJA X 500GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "527",
+    "codigo": "340",
+    "nombre": "SAL GRILL BBQ LA VICTORIA X 550GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 37000,
+    "disponible": true
+  },
+  {
+    "id": "2422",
+    "codigo": "7909436959588",
+    "nombre": "SAL HIMALAYA OM CACAO Y PIMIENTA X 400GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 48000,
+    "disponible": true
+  },
+  {
+    "id": "2420",
+    "codigo": "7909436959586",
+    "nombre": "SAL HIMALAYA OM FRAMBUESA X 400GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 48000,
+    "disponible": true
+  },
+  {
+    "id": "2421",
+    "codigo": "7909436959587",
+    "nombre": "SAL HIMALAYA OM VINO TINTO Y ROMERO X 400GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 48000,
+    "disponible": true
+  },
+  {
+    "id": "557",
+    "codigo": "343",
+    "nombre": "SAL MARINA DEL MEDITERRANEO FINA X 500GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 48000,
+    "disponible": true
+  },
+  {
+    "id": "1036",
+    "codigo": "902",
+    "nombre": "SAL MARINA ENTREFINA PRIMICIA POTE X 500GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "597",
+    "codigo": "350",
+    "nombre": "SAL MARINA FINA PRIMICIA POTE X 500 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "282",
+    "codigo": "236",
+    "nombre": "SAL PARRILLERA PRIMICIA POTE X 500GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1819",
+    "codigo": "10027451",
+    "nombre": "SALSA MACHA LA MEXICANA X 230GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 52000,
+    "disponible": true
+  },
+  {
+    "id": "1993",
+    "codigo": "7909436959180",
+    "nombre": "SALSA PICANTE COPETIN",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "2419",
+    "codigo": "7909436959585",
+    "nombre": "SALSA SCHASCHLIK GUT & GUNSTIG X 250ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 24000,
+    "disponible": true
+  },
+  {
+    "id": "533",
+    "codigo": "352",
+    "nombre": "SAZONADOR MOSTAZA MOLIDA X 49GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 27000,
+    "disponible": true
+  },
+  {
+    "id": "592",
+    "codigo": "353",
+    "nombre": "SAZONADOR PARA TACO X 28 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "345",
+    "codigo": "364",
+    "nombre": "STUBBS HICKORY BOURBON BBQ X 510GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": true
+  },
+  {
+    "id": "523",
+    "codigo": "366",
+    "nombre": "SUPER TOPPING LA VICTORIA",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "1969",
+    "codigo": "7909436959156",
+    "nombre": "SYRUP DE DATIL",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 140000,
+    "disponible": true
+  },
+  {
+    "id": "890",
+    "codigo": "679",
+    "nombre": "TABASCO GARLIC PEPPER SAUCE X 60 ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "256",
+    "codigo": "188",
+    "nombre": "TABASCO HABANERO SAUCE X 60ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "258",
+    "codigo": "190",
+    "nombre": "TABASCO SALSA PICANTE PIMIENTO ROJO 60ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "889",
+    "codigo": "680",
+    "nombre": "TABASCO SMOKED RED JALAPEÑOS X 60 ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "514",
+    "codigo": "120",
+    "nombre": "AMERICAN BURGER LA VICTORIA",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "604",
+    "codigo": "121",
+    "nombre": "AMERICAN CAESAR X 500ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": false
+  },
+  {
+    "id": "2005",
+    "codigo": "7909436959192",
+    "nombre": "CHIMICHURRI POTE 350 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": false
+  },
+  {
+    "id": "2006",
+    "codigo": "7909436959193",
+    "nombre": "CONFITADO POTE 155 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 90000,
+    "disponible": false
+  },
+  {
+    "id": "515",
+    "codigo": "185",
+    "nombre": "DELI CHICKEN LA VICTORIA",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "997",
+    "codigo": "825",
+    "nombre": "HELLMANN'S MAYONESA PICANTE X 250GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": false
+  },
+  {
+    "id": "518",
+    "codigo": "219",
+    "nombre": "HERBS DE PEOVENCE LA VICTORIA",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "198",
+    "codigo": "100",
+    "nombre": "INDEGA AJI MOLIDO PRIMICIA 25G",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "278",
+    "codigo": "232",
+    "nombre": "INDEGA OREGANO PRIMICIA 25G",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "280",
+    "codigo": "234",
+    "nombre": "INDEGA PIMENTON DULCE 15G",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "281",
+    "codigo": "235",
+    "nombre": "INDEGA ROMERO PRIMICIA 15G",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "535",
+    "codigo": "349",
+    "nombre": "MADE FOR MEAT SALSA DE AJO BLACK GARLIC 235ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": false
+  },
+  {
+    "id": "287",
+    "codigo": "248",
+    "nombre": "MC CORMICK MOLINITO PIMIENTA NEGRA 28GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": false
+  },
+  {
+    "id": "532",
+    "codigo": "287",
+    "nombre": "MC CORMICK PIMIENTA NEGRA Y BLANCA X 35GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 32000,
+    "disponible": false
+  },
+  {
+    "id": "1010",
+    "codigo": "810",
+    "nombre": "MERMELADA DE COPETIN X 135GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 16000,
+    "disponible": false
+  },
+  {
+    "id": "2454",
+    "codigo": "SAVORA250",
+    "nombre": "MOSTAZA SAVORA X 250 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 17000,
+    "disponible": false
+  },
+  {
+    "id": "525",
+    "codigo": "307",
+    "nombre": "ORALE GUEY CONDIMENTO MEJICANO LA VICTORIA X 55 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "888",
+    "codigo": "671",
+    "nombre": "PIMIENTA NEGRA MOLIDA PRIMICIA X 25 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 7000,
+    "disponible": false
+  },
+  {
+    "id": "530",
+    "codigo": "316",
+    "nombre": "PIMIENTA NEGRA MOLINILLO",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": false
+  },
+  {
+    "id": "599",
+    "codigo": "333",
+    "nombre": "SAL CONDIMENTADA PAQ. X 400GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 7000,
+    "disponible": false
+  },
+  {
+    "id": "461",
+    "codigo": "334",
+    "nombre": "SAL CONDIMENTADA PRIMICIA 200 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "529",
+    "codigo": "337",
+    "nombre": "SAL DE MAR MOLINITO X 60GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": false
+  },
+  {
+    "id": "596",
+    "codigo": "338",
+    "nombre": "SAL GRILL AJO PEPER X 550 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 42000,
+    "disponible": false
+  },
+  {
+    "id": "1365",
+    "codigo": "933",
+    "nombre": "SAL GRILL GAUCHO X 550 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": false
+  },
+  {
+    "id": "1552",
+    "codigo": "1287",
+    "nombre": "SAL GRILL GRINDER LEMON TWIST X 550GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": false
+  },
+  {
+    "id": "1553",
+    "codigo": "1290",
+    "nombre": "SAL GRILL GRINDER RANCH X 550GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": false
+  },
+  {
+    "id": "528",
+    "codigo": "341",
+    "nombre": "SAL GRILL LEMON TWIST LA VICTORIA X 550GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": false
+  },
+  {
+    "id": "1555",
+    "codigo": "1338",
+    "nombre": "SAL MARINA DEL MEDITERRANEO GRUESA X 500GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 48000,
+    "disponible": false
+  },
+  {
+    "id": "556",
+    "codigo": "344",
+    "nombre": "SAL MARINA GRUESA HIERBEPARX 500GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 48000,
+    "disponible": false
+  },
+  {
+    "id": "574",
+    "codigo": "345",
+    "nombre": "SAL YODADA GRUESA X 500GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "560",
+    "codigo": "348",
+    "nombre": "SALSA DE AJI PICANTE PRIMICIA X 150ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "561",
+    "codigo": "351",
+    "nombre": "SAVORA MASTAZA X 200 GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": false
+  },
+  {
+    "id": "524",
+    "codigo": "358",
+    "nombre": "SHICHIMI TOGARASHI",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "346",
+    "codigo": "365",
+    "nombre": "STUBBS ORIGINAL BBQ X 510GR",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": false
+  },
+  {
+    "id": "437",
+    "codigo": "368",
+    "nombre": "TABASCO BUFFALO X 150ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 57000,
+    "disponible": false
+  },
+  {
+    "id": "438",
+    "codigo": "369",
+    "nombre": "TABASCO CHIPOTLE X 150ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 57000,
+    "disponible": false
+  },
+  {
+    "id": "257",
+    "codigo": "189",
+    "nombre": "TABASCO GREEN PEPPER SAUCE X 60 ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": false
+  },
+  {
+    "id": "540",
+    "codigo": "370",
+    "nombre": "TABASCO HABANERO SAUCE X 150ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 82000,
+    "disponible": false
+  },
+  {
+    "id": "348",
+    "codigo": "371",
+    "nombre": "TABASCO SASLSA PICANTE AHUMADA 60ML",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": false
+  },
+  {
+    "id": "543",
+    "codigo": "372",
+    "nombre": "TABASCO SIRRACHA SAUCE",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 38000,
+    "disponible": false
+  },
+  {
+    "id": "605",
+    "codigo": "394",
+    "nombre": "YOGHURT DRESSING",
+    "categoria": "SALSAS Y CONDIMENTOS",
+    "unidad": "unidad",
+    "precio": 33000,
+    "disponible": false
+  },
+  {
+    "id": "878",
+    "codigo": "605",
+    "nombre": "LAYS STAX ORIGINAL X 134 GR",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 28000,
+    "disponible": true
+  },
+  {
+    "id": "2189",
+    "codigo": "7841224000864",
+    "nombre": "MATUTE CON KURATU",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "2188",
+    "codigo": "7841224000871",
+    "nombre": "MATUTE CON ROMERO",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "1994",
+    "codigo": "7841224000857",
+    "nombre": "MATUTE ORIGINAL",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "2221",
+    "codigo": "7909436959404",
+    "nombre": "PAPA PRINGLES ORIGINAL",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "2223",
+    "codigo": "7909436959406",
+    "nombre": "PAPA PRINGLES QUESO",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "2204",
+    "codigo": "7909436959387",
+    "nombre": "PETTIZ MANI CEBOLLA Y PEREJIL X 70 GR",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "2205",
+    "codigo": "7909436959388",
+    "nombre": "PETTIZ MANI NATURAL X 70 GR",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "2410",
+    "codigo": "7802000020940",
+    "nombre": "TOSTITOS REDONDOS X 165 GR",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 23000,
+    "disponible": true
+  },
+  {
+    "id": "2237",
+    "codigo": "7909436959420",
+    "nombre": "LAYS CLASICAS X 50 GR",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": false
+  },
+  {
+    "id": "1326",
+    "codigo": "1284",
+    "nombre": "MANI CROCANTE NATURAL PETTIZ X 120GR",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": false
+  },
+  {
+    "id": "1900",
+    "codigo": "10027529",
+    "nombre": "MANI CROCANTE PETTIZ X 500 GR",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": false
+  },
+  {
+    "id": "2222",
+    "codigo": "7909436959405",
+    "nombre": "PAPA PRINGLES CHURRASCO",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "970",
+    "codigo": "1652",
+    "nombre": "RUMBA GALLETITA X 110 GR",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "971",
+    "codigo": "1481",
+    "nombre": "SALADIX DUO X 80 GR",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "551",
+    "codigo": "346",
+    "nombre": "SALADIX PICANTE X 100GR",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 9000,
+    "disponible": false
+  },
+  {
+    "id": "552",
+    "codigo": "347",
+    "nombre": "SALADIX PIZZA X 100G",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": false
+  },
+  {
+    "id": "1443",
+    "codigo": "1395",
+    "nombre": "TOSTITOS X 285 GR",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": false
+  },
+  {
+    "id": "1820",
+    "codigo": "10027452",
+    "nombre": "TOTOPOS ORIGINAL LA MEXICANA X 300GR",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "1821",
+    "codigo": "10027453",
+    "nombre": "TOTOPOS PICANTES LA MEXICANA X 300GR.",
+    "categoria": "SNACKS",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": false
+  },
+  {
+    "id": "949",
+    "codigo": "673",
+    "nombre": "SOMBRERO COLONA NEGRO",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 320000,
+    "disponible": false
+  },
+  {
+    "id": "948",
+    "codigo": "674",
+    "nombre": "SOMBRERO MUNDIAL REF 659",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 330000,
+    "disponible": false
+  },
+  {
+    "id": "947",
+    "codigo": "675",
+    "nombre": "SOMBRERO RANCHERO MARRON",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 470000,
+    "disponible": false
+  },
+  {
+    "id": "656",
+    "codigo": "520",
+    "nombre": "CORDERO CON PIEL DE LOBO X 750 ML",
+    "categoria": "VINOS Y ESPUMANTES TIENDA",
+    "unidad": "unidad",
+    "precio": 90000,
+    "disponible": true
+  },
+  {
+    "id": "658",
+    "codigo": "473",
+    "nombre": "D.V CATENA X 750 ML",
+    "categoria": "VINOS Y ESPUMANTES TIENDA",
+    "unidad": "unidad",
+    "precio": 165000,
+    "disponible": true
+  },
+  {
+    "id": "882",
+    "codigo": "526",
+    "nombre": "ALMA MORA CABERNET SAUVIGNON X 750 ML",
+    "categoria": "VINOS Y ESPUMANTES TIENDA",
+    "unidad": "unidad",
+    "precio": 90000,
+    "disponible": false
+  },
+  {
+    "id": "632",
+    "codigo": "117",
+    "nombre": "ALMA MORA MALBEC X 750 ML",
+    "categoria": "VINOS Y ESPUMANTES TIENDA",
+    "unidad": "unidad",
+    "precio": 90000,
+    "disponible": false
+  },
+  {
+    "id": "657",
+    "codigo": "444",
+    "nombre": "ANGELICA ZAPATA X 750 ML",
+    "categoria": "VINOS Y ESPUMANTES TIENDA",
+    "unidad": "unidad",
+    "precio": 320000,
+    "disponible": false
+  },
+  {
+    "id": "2307",
+    "codigo": "7909436959484",
+    "nombre": "ESPUMANTE FEDERICO DE ALVEAR ROSADO DULCE X 750ML",
+    "categoria": "VINOS Y ESPUMANTES TIENDA",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": false
+  },
+  {
+    "id": "285",
+    "codigo": "243",
+    "nombre": "LA MASCOTA MALBEC X 750 ML",
+    "categoria": "VINOS Y ESPUMANTES TIENDA",
+    "unidad": "unidad",
+    "precio": 200000,
+    "disponible": false
+  },
+  {
+    "id": "883",
+    "codigo": "614",
+    "nombre": "NAVARRO CORREA EXTRA BRUT X 750 ML",
+    "categoria": "VINOS Y ESPUMANTES TIENDA",
+    "unidad": "unidad",
+    "precio": 150000,
+    "disponible": false
+  },
+  {
+    "id": "1576",
+    "codigo": "1371",
+    "nombre": "OPI MALBEC X 750ML",
+    "categoria": "VINOS Y ESPUMANTES TIENDA",
+    "unidad": "unidad",
+    "precio": 140000,
+    "disponible": false
+  },
+  {
+    "id": "655",
+    "codigo": "521",
+    "nombre": "VINO MOSQUITA MUERTA X 750 ML",
+    "categoria": "VINOS Y ESPUMANTES TIENDA",
+    "unidad": "unidad",
+    "precio": 180000,
+    "disponible": false
+  },
+  {
+    "id": "652",
+    "codigo": "522",
+    "nombre": "VINO PERRO CALLEJERO",
+    "categoria": "VINOS Y ESPUMANTES TIENDA",
+    "unidad": "unidad",
+    "precio": 100000,
+    "disponible": false
+  },
+  {
+    "id": "654",
+    "codigo": "523",
+    "nombre": "VINO RUTINI CABERNET X 750 ML",
+    "categoria": "VINOS Y ESPUMANTES TIENDA",
+    "unidad": "unidad",
+    "precio": 167000,
+    "disponible": false
+  },
+  {
+    "id": "653",
+    "codigo": "524",
+    "nombre": "VINO RUTINI MALBEC X 750 ML",
+    "categoria": "VINOS Y ESPUMANTES TIENDA",
+    "unidad": "unidad",
+    "precio": 230000,
+    "disponible": false
+  },
+  {
+    "id": "549",
+    "codigo": "389",
+    "nombre": "YEBA MATE PANTANO LIMON X 250GR",
+    "categoria": "YERBA Y MATE",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "2427",
+    "codigo": "7909436959593",
+    "nombre": "BOMBILLA ALPACA 19 CM",
+    "categoria": "YERBA Y MATE",
+    "unidad": "unidad",
+    "precio": 16000,
+    "disponible": false
+  },
+  {
+    "id": "588",
+    "codigo": "390",
+    "nombre": "YERBA MATE INDEGA CLASICA X 500 GR",
+    "categoria": "YERBA Y MATE",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": false
+  },
+  {
+    "id": "547",
+    "codigo": "391",
+    "nombre": "YERBA MATE INDEGA KUÑA GUAPA X 500GR",
+    "categoria": "YERBA Y MATE",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": false
+  },
+  {
+    "id": "548",
+    "codigo": "392",
+    "nombre": "YERBA MATE KURUPI MEGA MENTA X500GR",
+    "categoria": "YERBA Y MATE",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": false
+  },
+  {
+    "id": "456",
+    "codigo": "393",
+    "nombre": "YERBA MATE PANTANO LIMON X 500GR",
+    "categoria": "YERBA Y MATE",
+    "unidad": "unidad",
+    "precio": 14000,
+    "disponible": false
+  }
+]
