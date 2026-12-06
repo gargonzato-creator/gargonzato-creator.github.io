@@ -289,7 +289,20 @@
         <ul class="cabin-grid" role="list">
           <li>
             <article class="cabin">
-              <img class="cabin-photo" src="img/cabana-rustica.jpg" alt="Cabaña Rústica de troncos con piscina privada" width="1600" height="1200" loading="lazy" decoding="async">
+              <div class="cabin-media">
+                <img class="cabin-photo" src="img/cabana-rustica.jpg" alt="Cabaña Rústica de troncos con piscina privada" width="1600" height="1200" loading="lazy" decoding="async">
+                <div class="cabin-thumbs" role="group" aria-label="Fotos de la Cabaña Rústica">
+                  <button type="button" aria-pressed="true" data-src="img/cabana-rustica.jpg" data-alt="Cabaña Rústica de troncos con piscina privada">
+                    <img src="img/cabana-rustica.jpg" alt="" width="1600" height="1200" loading="lazy" decoding="async">
+                  </button>
+                  <button type="button" aria-pressed="false" data-src="img/cabana-rustica-2.jpg" data-alt="Exterior de la Cabaña Rústica, con piscina y terraza">
+                    <img src="img/cabana-rustica-2.jpg" alt="" width="1600" height="1200" loading="lazy" decoding="async">
+                  </button>
+                  <button type="button" aria-pressed="false" data-src="img/cabana-rustica-3.jpg" data-alt="Interior de la Cabaña Rústica, con hogar de piedra y estar">
+                    <img src="img/cabana-rustica-3.jpg" alt="" width="1600" height="1200" loading="lazy" decoding="async">
+                  </button>
+                </div>
+              </div>
               <div class="cabin-copy">
                 <p class="idx" aria-hidden="true">01</p>
                 <h3>Rústica</h3>
@@ -302,7 +315,20 @@
           </li>
           <li>
             <article class="cabin cabin-campestre">
-              <img class="cabin-photo" src="img/cabana-campestre.jpg" alt="Cabaña Campestre de piedra y madera sobre la formación rocosa" width="1067" height="1600" loading="lazy" decoding="async">
+              <div class="cabin-media">
+                <img class="cabin-photo" src="img/cabana-campestre.jpg" alt="Cabaña Campestre de piedra y madera sobre la formación rocosa" width="1067" height="1600" loading="lazy" decoding="async">
+                <div class="cabin-thumbs" role="group" aria-label="Fotos de la Cabaña Campestre">
+                  <button type="button" aria-pressed="true" data-src="img/cabana-campestre.jpg" data-alt="Cabaña Campestre de piedra y madera sobre la formación rocosa">
+                    <img src="img/cabana-campestre.jpg" alt="" width="1067" height="1600" loading="lazy" decoding="async">
+                  </button>
+                  <button type="button" aria-pressed="false" data-src="img/cabana-campestre-2.jpg" data-alt="Cabaña Campestre sobre la roca, vista desde abajo">
+                    <img src="img/cabana-campestre-2.jpg" alt="" width="1067" height="1600" loading="lazy" decoding="async">
+                  </button>
+                  <button type="button" aria-pressed="false" data-src="img/cabana-campestre-3.jpg" data-alt="Estar de la Cabaña Campestre, con vista panorámica a través del ventanal">
+                    <img src="img/cabana-campestre-3.jpg" alt="" width="1600" height="1200" loading="lazy" decoding="async">
+                  </button>
+                </div>
+              </div>
               <div class="cabin-copy">
                 <p class="idx" aria-hidden="true">02</p>
                 <h3>Campestre</h3>
@@ -315,26 +341,51 @@
           </li>
           <li>
             <article class="cabin cabin-baja">
-              <img class="cabin-photo" src="img/cabana-2.jpg" alt="Cabaña Baja: cabaña de troncos junto a la laguna, rodeada de vegetación" width="1065" height="1600" loading="lazy" decoding="async">
+              <div class="cabin-draw" aria-hidden="true">
+                <svg class="illus" viewBox="0 0 800 500" focusable="false">
+                  <path fill="rgba(244,235,218,0.14)" stroke="#F4EBDA" stroke-width="3" d="M70 360h660v70H70z"/>
+                  <path fill="#C4653A" d="M250 250l150-90 150 90H250z"/>
+                  <rect x="280" y="250" width="240" height="110" fill="#F4EBDA"/>
+                  <rect x="300" y="200" width="200" height="50" fill="#E7D7BE"/>
+                  <path fill="#C4653A" d="M280 200l120-70 120 70H280z"/>
+                  <rect x="372" y="286" width="36" height="74" fill="#163026"/>
+                  <rect x="430" y="278" width="48" height="36" fill="#163026"/>
+                  <rect x="320" y="214" width="36" height="24" fill="#163026"/>
+                </svg>
+              </div>
               <div class="cabin-copy">
                 <p class="idx" aria-hidden="true">03</p>
                 <h3>Baja</h3>
-                <p class="capacity">Hasta 4-6 personas</p>
+                <p class="capacity">Hasta 4 a 6 personas</p>
                 <ul>
-                  <li>Dos pisos</li>
+                  <li>Dos plantas</li>
                 </ul>
               </div>
             </article>
           </li>
           <li>
-            <article class="cabin cabin-alta">
-              <img class="cabin-photo" src="img/cabana-1.jpg" alt="Cabaña Alta: cabaña de techo a dos aguas sobre la roca, con escalera de piedra" width="1600" height="1067" loading="lazy" decoding="async">
+            <article class="cabin cabin-nordica">
+              <div class="cabin-media">
+                <img class="cabin-photo" src="img/cabana-nordica.jpg" alt="Cabaña Nórdica de techo a dos aguas sobre la roca (hasta 8 personas, sin piscina)" width="1600" height="1067" loading="lazy" decoding="async">
+                <div class="cabin-thumbs" role="group" aria-label="Fotos de la Cabaña Nórdica">
+                  <button type="button" aria-pressed="true" data-src="img/cabana-nordica.jpg" data-alt="Cabaña Nórdica de techo a dos aguas sobre la roca (hasta 8 personas, sin piscina)">
+                    <img src="img/cabana-nordica.jpg" alt="" width="1600" height="1067" loading="lazy" decoding="async">
+                  </button>
+                  <button type="button" aria-pressed="false" data-src="img/cabana-nordica-2.jpg" data-alt="Frente de la Cabaña Nórdica, con escalera de piedra y balcón">
+                    <img src="img/cabana-nordica-2.jpg" alt="" width="1600" height="1067" loading="lazy" decoding="async">
+                  </button>
+                  <button type="button" aria-pressed="false" data-src="img/cabana-nordica-3.jpg" data-alt="Comedor de la Cabaña Nórdica, con vista a las rocas">
+                    <img src="img/cabana-nordica-3.jpg" alt="" width="1600" height="1200" loading="lazy" decoding="async">
+                  </button>
+                </div>
+              </div>
               <div class="cabin-copy">
                 <p class="idx" aria-hidden="true">04</p>
-                <h3>Alta</h3>
-                <p class="capacity">Hasta 10 personas</p>
+                <h3>Nórdica</h3>
+                <p class="capacity">Hasta 8 personas</p>
                 <ul>
-                  <li>6 habitaciones, piscina privada</li>
+                  <li>Chalet tipo A, de dos plantas</li>
+                  <li>Sin pileta</li>
                 </ul>
               </div>
             </article>
@@ -363,8 +414,16 @@
             </p>
           </div>
           <figure class="resto-lead">
-            <img src="img/resto-1.jpg" alt="Mesa de madera y parrilla de ladrillo al aire libre, rodeada de vegetación" width="1600" height="1065" loading="lazy" decoding="async">
+            <img src="img/resto-pasarela.jpg" alt="Pasarela de madera hacia el restaurante de Ita Kua, entre vegetación" width="1200" height="1600" loading="lazy" decoding="async">
           </figure>
+          <ul class="resto-venue" role="list">
+            <li>
+              <img src="img/extra-3.jpg" alt="Fachada del restaurante, con techo a dos aguas y pasarela de madera" width="1600" height="1065" loading="lazy" decoding="async">
+            </li>
+            <li>
+              <img src="img/resto-1.jpg" alt="Mesa de madera y parrilla de ladrillo al aire libre, rodeada de vegetación" width="1600" height="1065" loading="lazy" decoding="async">
+            </li>
+          </ul>
           <ul class="menu-cards" role="list">
             <li class="menu-card">
               <h3>Tenedor libre de parrilla a leña</h3>
@@ -383,31 +442,24 @@
               </div>
             </li>
           </ul>
-          <ul class="resto-slots" role="list">
-            <li class="resto-slot">
-              <svg class="illus" viewBox="0 0 320 220" aria-hidden="true" focusable="false">
-                <ellipse cx="160" cy="132" rx="92" ry="28" fill="#E7D7BE"/>
-                <path d="M86 132h148" stroke="#C4A15A" stroke-width="3"/>
-                <circle cx="124" cy="124" r="8" fill="none" stroke="#1B3328" stroke-width="3"/>
-                <circle cx="196" cy="124" r="8" fill="none" stroke="#1B3328" stroke-width="3"/>
-              </svg>
-              <img class="frame-photo" src="img/resto-2.jpg" alt="Bife a la plancha, listo para servir, con el fuego de la parrilla al fondo" width="1065" height="1600" loading="lazy" decoding="async">
+          <ul class="resto-dishes" role="list" aria-label="Del menú">
+            <li>
+              <figure>
+                <img src="img/resto-2.jpg" alt="Bife a la plancha, listo para servir, con el fuego de la parrilla al fondo" width="1065" height="1600" loading="lazy" decoding="async">
+                <figcaption>Bife a la plancha, listo para servir, con el fuego de la parrilla al fondo</figcaption>
+              </figure>
             </li>
-            <li class="resto-slot">
-              <svg class="illus" viewBox="0 0 320 220" aria-hidden="true" focusable="false">
-                <circle cx="118" cy="120" r="28" fill="none" stroke="#F4EBDA" stroke-width="3"/>
-                <circle cx="202" cy="120" r="28" fill="none" stroke="#E0B15E" stroke-width="3"/>
-                <path d="M70 170c40-20 140-20 180 0" fill="none" stroke="#C4653A" stroke-width="4" stroke-linecap="round"/>
-              </svg>
-              <img class="frame-photo" src="img/resto-3.jpg" alt="Dos copas de vino tinto frente al fuego de la chimenea" width="1065" height="1600" loading="lazy" decoding="async">
+            <li>
+              <figure>
+                <img src="img/resto-3.jpg" alt="Dos copas de vino tinto frente al fuego de la chimenea" width="1065" height="1600" loading="lazy" decoding="async">
+                <figcaption>Dos copas de vino tinto frente al fuego de la chimenea</figcaption>
+              </figure>
             </li>
-            <li class="resto-slot">
-              <svg class="illus" viewBox="0 0 320 220" aria-hidden="true" focusable="false">
-                <path d="M70 150c30-40 150-40 180 0" fill="none" stroke="#E0B15E" stroke-width="4" stroke-linecap="round"/>
-                <rect x="130" y="118" width="60" height="16" rx="4" fill="#F4EBDA"/>
-                <circle cx="160" cy="78" r="14" fill="#C4653A"/>
-              </svg>
-              <img class="frame-photo" src="img/resto-4.jpg" alt="Pan tostado a las brasas, sobre el fuego de la parrilla" width="1065" height="1600" loading="lazy" decoding="async">
+            <li>
+              <figure>
+                <img src="img/resto-4.jpg" alt="Pan tostado a las brasas, sobre el fuego de la parrilla" width="1065" height="1600" loading="lazy" decoding="async">
+                <figcaption>Pan tostado a las brasas, sobre el fuego de la parrilla</figcaption>
+              </figure>
             </li>
           </ul>
         </div>
@@ -433,17 +485,17 @@
           </li>
           <li>
             <figure class="mosaic-item is-portrait">
-              <button type="button" class="shot" data-caption="Puente de madera sobre la laguna y cabaña de troncos al fondo">
-                <img src="img/extra-2.jpg" alt="" width="1067" height="1600" loading="lazy" decoding="async">
-                <span class="sr-only">Ampliar: Puente de madera sobre la laguna y cabaña de troncos al fondo</span>
+              <button type="button" class="shot" data-caption="Formación rocosa y mirador de paja vistos desde la laguna">
+                <img src="img/roca-2.jpg" alt="" width="1067" height="1600" loading="lazy" decoding="async">
+                <span class="sr-only">Ampliar: Formación rocosa y mirador de paja vistos desde la laguna</span>
               </button>
-              <figcaption>Puente de madera sobre la laguna y cabaña de troncos al fondo</figcaption>
+              <figcaption>Formación rocosa y mirador de paja vistos desde la laguna</figcaption>
             </figure>
           </li>
           <li>
             <figure class="mosaic-item is-portrait">
               <button type="button" class="shot" data-caption="Laguna con nenúfares y la formación rocosa con el mirador al fondo">
-                <img src="img/extra-5.jpg" alt="" width="1200" height="1600" loading="lazy" decoding="async">
+                <img src="img/roca-3.jpg" alt="" width="1200" height="1600" loading="lazy" decoding="async">
                 <span class="sr-only">Ampliar: Laguna con nenúfares y la formación rocosa con el mirador al fondo</span>
               </button>
               <figcaption>Laguna con nenúfares y la formación rocosa con el mirador al fondo</figcaption>
@@ -451,11 +503,29 @@
           </li>
           <li>
             <figure class="mosaic-item">
-              <button type="button" class="shot" data-caption="Restaurante y Almacén de Carnes, con techo a dos aguas y pasarela de madera">
-                <img src="img/extra-3.jpg" alt="" width="1600" height="1065" loading="lazy" decoding="async">
-                <span class="sr-only">Ampliar: Restaurante y Almacén de Carnes, con techo a dos aguas y pasarela de madera</span>
+              <button type="button" class="shot" data-caption="Canoa roja Ita Kua en la laguna, con una cabaña al fondo">
+                <img src="img/canoa-2.jpg" alt="" width="1600" height="1067" loading="lazy" decoding="async">
+                <span class="sr-only">Ampliar: Canoa roja Ita Kua en la laguna, con una cabaña al fondo</span>
               </button>
-              <figcaption>Restaurante y Almacén de Carnes, con techo a dos aguas y pasarela de madera</figcaption>
+              <figcaption>Canoa roja Ita Kua en la laguna, con una cabaña al fondo</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="mosaic-item is-portrait">
+              <button type="button" class="shot" data-caption="Mirador de paja visto desde abajo, sobre la cima de la roca">
+                <img class="pos-low" src="img/mirador-2.jpg" alt="" width="1065" height="1600" loading="lazy" decoding="async">
+                <span class="sr-only">Ampliar: Mirador de paja visto desde abajo, sobre la cima de la roca</span>
+              </button>
+              <figcaption>Mirador de paja visto desde abajo, sobre la cima de la roca</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="mosaic-item">
+              <button type="button" class="shot" data-caption="Interior del mirador de paja, con bancos de madera y vista al paisaje">
+                <img src="img/mirador-3.jpg" alt="" width="1600" height="1067" loading="lazy" decoding="async">
+                <span class="sr-only">Ampliar: Interior del mirador de paja, con bancos de madera y vista al paisaje</span>
+              </button>
+              <figcaption>Interior del mirador de paja, con bancos de madera y vista al paisaje</figcaption>
             </figure>
           </li>
           <li>
@@ -465,15 +535,6 @@
                 <span class="sr-only">Ampliar: Tramo calmo del arroyo, de aguas claras entre rocas y vegetación</span>
               </button>
               <figcaption>Tramo calmo del arroyo, de aguas claras entre rocas y vegetación</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="mosaic-item is-portrait">
-              <button type="button" class="shot" data-caption="Mirador de paja visto desde abajo, sobre la cima de la roca">
-                <img class="pos-low" src="img/extra-6.jpg" alt="" width="1065" height="1600" loading="lazy" decoding="async">
-                <span class="sr-only">Ampliar: Mirador de paja visto desde abajo, sobre la cima de la roca</span>
-              </button>
-              <figcaption>Mirador de paja visto desde abajo, sobre la cima de la roca</figcaption>
             </figure>
           </li>
         </ul>
@@ -760,6 +821,26 @@
           show(index - 1);
         }
       });
+
+      var groups = document.querySelectorAll(".cabin-thumbs");
+      for (var g = 0; g < groups.length; g++) {
+        (function (group) {
+          var photo = group.parentElement.querySelector(".cabin-photo");
+          var buttons = group.querySelectorAll("button");
+          for (var b = 0; b < buttons.length; b++) {
+            buttons[b].setAttribute("aria-label", buttons[b].getAttribute("data-alt") || "Foto");
+            buttons[b].addEventListener("click", function () {
+              var alt = this.getAttribute("data-alt") || "";
+              photo.src = this.getAttribute("data-src");
+              photo.alt = alt;
+              for (var k = 0; k < buttons.length; k++) {
+                var on = buttons[k] === this;
+                buttons[k].setAttribute("aria-pressed", on ? "true" : "false");
+              }
+            });
+          }
+        })(groups[g]);
+      }
     })();
   </script>
 </body>
