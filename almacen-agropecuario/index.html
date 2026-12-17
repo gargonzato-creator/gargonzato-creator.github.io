@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#14241c">
   <meta name="format-detection" content="telephone=no">
   <title>Almacén Agropecuario</title>
   <meta name="description" content="Insumos para el campo y la veterinaria. Catálogo en guaraníes y pedido por WhatsApp.">
@@ -15,15 +15,16 @@
   <meta property="og:locale" content="es_PY">
   <meta property="og:url" content="https://gargonzato-creator.github.io/almacen-agropecuario/">
   <meta property="og:site_name" content="Almacén Agropecuario">
-  <meta property="og:image" content="https://gargonzato-creator.github.io/almacen-agropecuario/logo.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="640">
-  <meta property="og:image:height" content="234">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://gargonzato-creator.github.io/almacen-agropecuario/img/hero_agro.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Almacén Agropecuario">
   <meta name="twitter:description" content="Insumos para el campo y la veterinaria. Catálogo en guaraníes y pedido por WhatsApp.">
-  <meta name="twitter:image" content="https://gargonzato-creator.github.io/almacen-agropecuario/logo.png">
+  <meta name="twitter:image" content="https://gargonzato-creator.github.io/almacen-agropecuario/img/hero_agro.jpg">
   <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="preload" as="image" href="img/hero_agro.jpg">
   <link rel="apple-touch-icon" href="favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,11 +44,117 @@
   </script>
 </head>
 <body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="ico-sanidad" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 7h8v5"/>
+        <path d="M18.5 12h11l1.7 3.2V36a3.2 3.2 0 0 1-3.2 3.2h-8a3.2 3.2 0 0 1-3.2-3.2V15.2L18.5 12z"/>
+        <path d="M24 21.5v8M20 25.5h8"/>
+      </g>
+    </symbol>
+    <symbol id="ico-manejo" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 40V13M19 40V17M29 40V12M39 40V18"/>
+        <path d="M9 18h30M9 26h30M9 33h30"/>
+      </g>
+    </symbol>
+    <symbol id="ico-agricultura" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24 42V14"/>
+        <path d="M24 16c-2.2-4.5-.4-8.2 0-11"/>
+        <path d="M24 18c-7 .4-9 4.2-6.4 7.2 2.6-1.6 5-3.6 6.4-7.2z"/>
+        <path d="M24 18c7 .4 9 4.2 6.4 7.2-2.6-1.6-5-3.6-6.4-7.2z"/>
+        <path d="M24 26c-7 .4-9 4.2-6.4 7.2 2.6-1.6 5-3.6 6.4-7.2z"/>
+        <path d="M24 26c7 .4 9 4.2 6.4 7.2-2.6-1.6-5-3.6-6.4-7.2z"/>
+        <path d="M24 34c-5.5.4-7 3.2-5 5.6 2.2-1.4 4-3.2 5-5.6z"/>
+        <path d="M24 34c5.5.4 7 3.2 5 5.6-2.2-1.4-4-3.2-5-5.6z"/>
+      </g>
+    </symbol>
+    <symbol id="ico-nutricion" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16.5 19c.6-5 3.2-8 7.5-8s6.9 3 7.5 8"/>
+        <path d="M15 19h18l1.6 4.2L33 37.2A3.2 3.2 0 0 1 29.8 40H18.2A3.2 3.2 0 0 1 15 37.2l-1.6-14z"/>
+        <path d="M18 19c1.6 2.6 3.4 3.8 6 3.8S28.4 21.6 30 19"/>
+        <circle cx="24" cy="30" r="2.3"/>
+      </g>
+    </symbol>
+    <symbol id="ico-arreos" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 27c0-7.2 3.8-13 9-13s9 5.8 9 13"/>
+        <path d="M15 27v8M19.5 30.5V38M24 31.5V39M28.5 30.5V38M33 27v8"/>
+      </g>
+    </symbol>
+    <symbol id="ico-vestimenta" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 8h8.5c.8 0 1.5.7 1.5 1.5V25l7.2 3.2c.8.4 1.3 1.2 1.3 2.1V37H15v-6.2c0-.7.4-1.4 1-1.8L20 26.2V9.5C20 8.7 19.3 8 18.5 8H18z"/>
+        <path d="M15 37h22"/>
+        <path d="M22 15h4M22 19.5h4"/>
+      </g>
+    </symbol>
+    <symbol id="ico-casa" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 23 22 11l14 12"/>
+        <path d="M12 22.5V38h20V22.5"/>
+        <path d="M19 38v-8h6v8"/>
+        <path d="M37 38V28"/>
+        <path d="M37 32c3.2-.6 4.6-3.6 4.6-3.6-2.4.6-4 2.2-4.6 3.6z"/>
+        <path d="M37 33.5C33.8 32.9 32.4 30 32.4 30c2.4.6 4 2.2 4.6 3.5z"/>
+      </g>
+    </symbol>
+    <symbol id="ico-varios" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M11 18h26l-3.2 16H14.2L11 18z"/>
+        <path d="M11 18 18 12h18l-5 6"/>
+        <path d="M18 12v6M31 12v6"/>
+        <path d="M24 18v16"/>
+      </g>
+    </symbol>
+    <symbol id="ico-lecheria" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18.5 17h9l1.8 3.4V34a3.4 3.4 0 0 1-3.4 3.4h-5.8A3.4 3.4 0 0 1 16.7 34V20.4L18.5 17z"/>
+        <path d="M21 17v-2.6a3 3 0 0 1 6 0V17"/>
+        <path d="M16.5 23h13"/>
+        <path d="M29.2 21.5H32a2.8 2.8 0 0 1 2.8 2.8v4.4A2.8 2.8 0 0 1 32 31.5h-2.8"/>
+      </g>
+    </symbol>
+    <symbol id="ico-pasturas" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 40c.4-8 .2-14-2.6-22"/>
+        <path d="M24 40c.2-9 .6-16 0-24"/>
+        <path d="M33 40c-.4-8-.2-13 2.8-20"/>
+        <path d="M10 40h28"/>
+      </g>
+    </symbol>
+    <symbol id="ico-genetica" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 24c0-5.2 2.6-9 6-9s6 3.8 6 9-2.6 8.5-6 8.5-6-3.3-6-8.5z"/>
+        <path d="M19.5 22C16 19.5 13 16 14.2 12.5"/>
+        <path d="M28.5 22C32 19.5 35 16 33.8 12.5"/>
+        <path d="M17.5 27c-3.4 1.2-5 3.6-4.2 6"/>
+        <path d="M30.5 27c3.4 1.2 5 3.6 4.2 6"/>
+        <path d="M22 31.5h4"/>
+      </g>
+    </symbol>
+  </svg>
   <a class="skip" href="#catalogo">Saltá al catálogo</a>
-  <header class="logo-band">
-    <a class="brand" href="#inicio">
-      <img class="brand-logo" src="logo.png" alt="Almacén Agropecuario" width="640" height="234">
-    </a>
+  <header class="hero" id="inicio">
+    <img class="hero-photo" src="img/hero_agro.jpg" alt="Tranquera de madera en un campo al atardecer" width="1280" height="720">
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <a class="brand" href="#inicio">
+        <img class="brand-logo" src="logo.png" alt="Almacén Agropecuario" width="640" height="234">
+      </a>
+      <div class="hero-copy">
+        <h1>Insumos agropecuarios y veterinarios <span class="hero-sep">•</span> Pedidos por WhatsApp</h1>
+        <p class="ornament" aria-hidden="true"><span></span></p>
+        <p class="entrega-resumen">Retiro en el local o envío a coordinar por WhatsApp.</p>
+        <nav class="hero-links" aria-label="Accesos rápidos">
+          <a class="hero-link" href="#destacados">Destacados</a>
+          <a class="hero-link" href="#ofertas"><span>Ofertas</span><small>Selección especial</small></a>
+          <a class="hero-link" href="#rubros">Categorías</a>
+        </nav>
+      </div>
+    </div>
   </header>
   <div class="topbar">
     <nav class="nav" aria-label="Secciones">
@@ -59,17 +166,36 @@
 
   <main id="contenido">
     <noscript class="noscript">Para ver el catálogo y armar el pedido, activá JavaScript. También podés escribirnos por WhatsApp.</noscript>
-    <section class="masthead" id="inicio">
-      <div class="wrap masthead-inner">
-        <h1>Insumos para el campo y la veterinaria.</h1>
-        <p class="ornament" aria-hidden="true"><span></span></p>
-        <p class="entrega-resumen">Retiro en el local o envío a coordinar por WhatsApp.</p>
-        <a class="btn btn-line" href="#catalogo">Ver el catálogo</a>
-      </div>
-    </section>
 
     <div class="layout wrap">
-      <section class="catalog" id="catalogo" aria-labelledby="catalogo-titulo">
+      <div class="store-main">
+        <section class="vitrina" id="destacados" aria-labelledby="destacados-titulo">
+          <div class="vitrina-head">
+            <h2 id="destacados-titulo">Destacados</h2>
+            <p class="vitrina-count" id="destacados-count"></p>
+          </div>
+          <div id="lista-destacados" class="vitrina-grid"></div>
+        </section>
+
+        <section class="vitrina vitrina-oferta" id="ofertas" aria-labelledby="ofertas-titulo">
+          <div class="vitrina-head">
+            <div>
+              <p class="eyebrow">Selección especial</p>
+              <h2 id="ofertas-titulo">Ofertas</h2>
+            </div>
+            <p class="vitrina-count" id="ofertas-count"></p>
+          </div>
+          <div id="lista-ofertas" class="vitrina-grid"></div>
+        </section>
+
+        <section class="rubros-band" id="rubros" aria-labelledby="rubros-titulo">
+          <div class="vitrina-head">
+            <h2 id="rubros-titulo">Categorías</h2>
+          </div>
+          <div id="rubros-grid" class="rubros"></div>
+        </section>
+
+        <section class="catalog" id="catalogo" aria-labelledby="catalogo-titulo">
         <h2 id="catalogo-titulo">Catálogo</h2>
         <p class="note">IVA incluido. Precios sujetos a confirmación.</p>
         <form id="buscador" class="tools" role="search">
@@ -83,7 +209,8 @@
         <p id="estado" class="estado" hidden></p>
         <p id="vacio" class="vacio" hidden>Ningún producto coincide con esa búsqueda.</p>
         <div id="lista" class="grid"></div>
-      </section>
+        </section>
+      </div>
 
       <aside id="pedido" class="cart-panel" aria-labelledby="pedido-titulo">
         <div class="sheet-bar">

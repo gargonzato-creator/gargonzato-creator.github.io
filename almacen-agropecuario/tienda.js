@@ -7,6 +7,53 @@
 
   var RE_REG = /\s+(REG\b(?:\s+\d+)?(?:\s+(?:SENAVE|SENACSA)\s+\d+)?)\s*$/i;
   var MINUSCULAS = { y: 1, e: 1, o: 1, u: 1, de: 1, del: 1, la: 1, las: 1, los: 1, el: 1, al: 1 };
+  var NOMBRE_CAT = {
+    "SANIDAD ANIMAL": "Sanidad Animal",
+    "MANEJO ANIMAL": "Manejo Animal",
+    "AGRICULTURA": "Agricultura",
+    "NUTRICION ANIMAL": "Nutrición Animal",
+    "ARREOS": "Arreos",
+    "VESTIMENTA": "Vestimenta",
+    "CASA Y JARDIN": "Casa y Jardín",
+    "VARIOS": "Varios",
+    "LECHERIA": "Lechería",
+    "LINEA PASTURAS": "Línea Pasturas",
+    "GENETICA": "Genética"
+  };
+  var ORDEN_CAT = [
+    "SANIDAD ANIMAL",
+    "MANEJO ANIMAL",
+    "AGRICULTURA",
+    "NUTRICION ANIMAL",
+    "ARREOS",
+    "VESTIMENTA",
+    "CASA Y JARDIN",
+    "VARIOS",
+    "LECHERIA",
+    "LINEA PASTURAS",
+    "GENETICA"
+  ];
+  var ICONO = {
+    "SANIDAD ANIMAL": "ico-sanidad",
+    "MANEJO ANIMAL": "ico-manejo",
+    "AGRICULTURA": "ico-agricultura",
+    "NUTRICION ANIMAL": "ico-nutricion",
+    "ARREOS": "ico-arreos",
+    "VESTIMENTA": "ico-vestimenta",
+    "CASA Y JARDIN": "ico-casa",
+    "VARIOS": "ico-varios",
+    "LECHERIA": "ico-lecheria",
+    "LINEA PASTURAS": "ico-pasturas",
+    "GENETICA": "ico-genetica"
+  };
+  var FOTO = {
+    "1257": 1, "1976": 1, "1222": 1, "1605": 1, "1324": 1, "1253": 1, "2093": 1,
+    "1591": 1, "1099": 1, "1942": 1, "1104": 1, "2212": 1, "1788": 1, "1787": 1,
+    "1792": 1, "1801": 1, "1800": 1, "720": 1, "1382": 1, "1381": 1, "1780": 1,
+    "1607": 1, "1121": 1, "1135": 1, "814": 1, "1681": 1, "831": 1, "1112": 1,
+    "1129": 1, "812": 1, "1678": 1, "824": 1, "1125": 1, "1027": 1, "2168": 1,
+    "1113": 1, "1597": 1, "1960": 1
+  };
 
   var productos = [];
   var porId = new Map();
@@ -22,6 +69,9 @@
   var elEstado = document.getElementById("estado");
   var elVacio = document.getElementById("vacio");
   var elLista = document.getElementById("lista");
+  var elDestacados = document.getElementById("lista-destacados");
+  var elOfertas = document.getElementById("lista-ofertas");
+  var elRubros = document.getElementById("rubros-grid");
   var elLineas = document.getElementById("cart-lines");
   var elVacioCart = document.getElementById("cart-empty");
   var elTotal = document.getElementById("cart-total");
@@ -59,6 +109,7 @@
   }
 
   function tituloCat(s) {
+    if (NOMBRE_CAT[s]) return NOMBRE_CAT[s];
     var lower = String(s).toLocaleLowerCase("es");
     return lower.replace(/\p{L}+/gu, function (word, i) {
       if (i > 0 && MINUSCULAS[word]) return word;
@@ -206,20 +257,39 @@
       "</div>";
   }
 
-  function htmlCard(p) {
+  function htmlGlyph(cat) {
+    var id = ICONO[cat] || "ico-varios";
+    return '<svg class="ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#' + id + '"></use></svg>';
+  }
+
+  function htmlVisual(p, eager) {
+    if (FOTO[p.id]) {
+      return '<div class="card-visual"><img src="img/productos/' + esc(p.id) + '.jpg" alt="" width="600" height="600" loading="' + (eager ? "eager" : "lazy") + '" decoding="async"></div>';
+    }
+    return '<div class="card-visual card-visual-fallback"><span class="card-glyph">' + htmlGlyph(p.categoria) + '</span><span class="card-kicker">' + esc(tituloCat(p.categoria)) + "</span></div>";
+  }
+
+  function htmlCard(p, opts) {
+    var o = opts || {};
+    var nid = (o.prefix || "nombre-") + p.id;
     var partes = partirNombre(p.nombre);
     var meta = [tituloCat(p.categoria), p.codigo].filter(Boolean).join(" · ");
     var reg = partes.registro ? '<p class="card-reg">' + esc(partes.registro) + "</p>" : "";
     var marca = "";
-    if (p.seccion === "oferta") marca = '<p class="badge-seccion">Selección especial</p>';
-    else if (p.seccion === "destacado") marca = '<p class="badge-seccion">Destacado</p>';
+    if (!o.feature) {
+      if (p.seccion === "oferta") marca = '<p class="badge-seccion">Selección especial</p>';
+      else if (p.seccion === "destacado") marca = '<p class="badge-seccion">Destacado</p>';
+    }
     var badge = p.disponible ? "" : '<p class="badge">Consultar disponibilidad</p>';
-    return '<article class="card' + (p.disponible ? "" : " is-consulta") + '" data-id="' + esc(p.id) + '" aria-labelledby="nombre-' + esc(p.id) + '">' +
-      '<p class="card-name" id="nombre-' + esc(p.id) + '">' + esc(partes.visible) + "</p>" +
+    var clase = "card" + (p.disponible ? "" : " is-consulta") + (o.feature ? " card-feature" : "");
+    return '<article class="' + clase + '" data-id="' + esc(p.id) + '" data-categoria="' + esc(p.categoria) + '" aria-labelledby="' + esc(nid) + '">' +
+      htmlVisual(p, !!o.eager) +
+      '<div class="card-body">' +
+      '<p class="card-name" id="' + esc(nid) + '">' + esc(partes.visible) + "</p>" +
       '<p class="card-meta">' + esc(meta) + "</p>" +
       reg + marca + badge +
       '<div class="card-buy"><p class="price">' + formatoGs(p.precio) + " <span>" + esc(textoPrecio(p.unidad)) + "</span></p>" +
-      '<div class="card-action">' + htmlAccion(p) + "</div></div></article>";
+      '<div class="card-action">' + htmlAccion(p) + "</div></div></div></article>";
   }
 
   function htmlLinea(p) {
@@ -237,15 +307,17 @@
   }
 
   function patchCard(id) {
-    var card = document.querySelector('.card[data-id="' + CSS.escape(id) + '"]');
-    if (!card) return;
     var p = porId.get(id);
-    var slot = card.querySelector(".card-action");
-    if (!slot || !p) return;
-    var q = carrito[id];
-    var stepper = slot.querySelector(".stepper");
-    if (!q || !stepper) slot.innerHTML = htmlAccion(p);
-    else slot.querySelector(".qty").textContent = formatoCantidad(q, p.unidad);
+    if (!p) return;
+    var cards = document.querySelectorAll('.card[data-id="' + CSS.escape(id) + '"]');
+    for (var i = 0; i < cards.length; i++) {
+      var slot = cards[i].querySelector(".card-action");
+      if (!slot) continue;
+      var q = carrito[id];
+      var stepper = slot.querySelector(".stepper");
+      if (!q || !stepper) slot.innerHTML = htmlAccion(p);
+      else slot.querySelector(".qty").textContent = formatoCantidad(q, p.unidad);
+    }
   }
 
   function renderCarrito() {
@@ -405,7 +477,7 @@
   }
 
   function marcarCategoria() {
-    var botones = elCategorias.querySelectorAll("[data-cat]");
+    var botones = document.querySelectorAll("#categorias [data-cat], #rubros-grid [data-cat]");
     for (var i = 0; i < botones.length; i++) {
       var cat = botones[i].getAttribute("data-cat") || "";
       var on = cat === categoriaActiva && !(seccionActiva && cat === "");
@@ -434,10 +506,10 @@
     elSecciones.hidden = false;
     var html = "";
     if (destacados) {
-      html += '<button type="button" class="sec" data-seccion="destacado" aria-pressed="false">Destacados</button>';
+      html += '<button type="button" class="sec" data-seccion="destacado" aria-pressed="false">Destacados <span class="sec-n">' + destacados + "</span></button>";
     }
     if (ofertas) {
-      html += '<button type="button" class="sec" data-seccion="oferta" aria-pressed="false">Ofertas</button>';
+      html += '<button type="button" class="sec" data-seccion="oferta" aria-pressed="false">Ofertas <span class="sec-n">' + ofertas + "</span></button>";
     }
     elSecciones.innerHTML = html;
     marcarSeccion();
@@ -463,7 +535,73 @@
       html += '<button type="button" class="cat" data-cat="' + esc(c) + '" aria-pressed="false">' + esc(tituloCat(c)) + "</button>";
     }
     elCategorias.innerHTML = html;
+    renderRubros();
     marcarCategoria();
+  }
+
+  function etiquetaCuenta(n) {
+    return n === 1 ? "1 producto" : n + " productos";
+  }
+
+  function pintarTira(el, seccion, prefix) {
+    if (!el) return;
+    var con = [];
+    var sin = [];
+    for (var i = 0; i < productos.length; i++) {
+      var p = productos[i];
+      if (p.seccion !== seccion) continue;
+      if (FOTO[p.id]) con.push(p);
+      else sin.push(p);
+    }
+    var lista = con.concat(sin);
+    var html = "";
+    for (var n = 0; n < lista.length; n++) {
+      html += htmlCard(lista[n], {
+        feature: true,
+        prefix: prefix,
+        eager: true
+      });
+    }
+    el.innerHTML = html;
+  }
+
+  function renderVitrina() {
+    pintarTira(elDestacados, "destacado", "nombre-d-");
+    pintarTira(elOfertas, "oferta", "nombre-o-");
+    var nd = document.getElementById("destacados-count");
+    var no = document.getElementById("ofertas-count");
+    if (nd) nd.textContent = etiquetaCuenta(contarSeccion("destacado"));
+    if (no) no.textContent = etiquetaCuenta(contarSeccion("oferta"));
+  }
+
+  function renderRubros() {
+    if (!elRubros) return;
+    var counts = {};
+    for (var i = 0; i < productos.length; i++) {
+      var c = productos[i].categoria;
+      counts[c] = (counts[c] || 0) + 1;
+    }
+    var order = [];
+    var seen = {};
+    for (var k = 0; k < ORDEN_CAT.length; k++) {
+      if (counts[ORDEN_CAT[k]]) {
+        order.push(ORDEN_CAT[k]);
+        seen[ORDEN_CAT[k]] = 1;
+      }
+    }
+    Object.keys(counts).sort().forEach(function (cat) {
+      if (!seen[cat]) order.push(cat);
+    });
+    var html = "";
+    for (var n = 0; n < order.length; n++) {
+      var cat = order[n];
+      var nro = counts[cat];
+      html += '<button type="button" class="rubro" data-cat="' + esc(cat) + '" aria-pressed="false">' +
+        '<span class="rubro-ico" aria-hidden="true">' + htmlGlyph(cat) + "</span>" +
+        '<span class="rubro-name">' + esc(tituloCat(cat)) + "</span>" +
+        '<span class="rubro-count">' + nro + (nro === 1 ? " producto" : " productos") + "</span></button>";
+    }
+    elRubros.innerHTML = html;
   }
 
   function syncDireccion() {
@@ -593,6 +731,7 @@
     restaurar(leerGuardado());
     renderSecciones();
     renderCategorias();
+    renderVitrina();
     renderLista();
     renderCarrito();
     pintarPedido(false);
@@ -622,6 +761,35 @@
     });
   }
   elLista.addEventListener("click", onAccion);
+  if (elDestacados) elDestacados.addEventListener("click", onAccion);
+  if (elOfertas) elOfertas.addEventListener("click", onAccion);
+  if (elRubros) {
+    elRubros.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-cat]");
+      if (!btn) return;
+      categoriaActiva = btn.getAttribute("data-cat") || "";
+      seccionActiva = "";
+      marcarCategoria();
+      marcarSeccion();
+      renderLista();
+      var destino = document.getElementById("catalogo");
+      if (destino) {
+        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        destino.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      }
+    });
+  }
+  document.addEventListener("error", function (e) {
+    var t = e.target;
+    if (!t || t.tagName !== "IMG" || !t.closest) return;
+    var visual = t.closest(".card-visual");
+    if (!visual || visual.getAttribute("data-fallback")) return;
+    var card = visual.closest(".card");
+    var cat = card ? card.getAttribute("data-categoria") || "" : "";
+    visual.setAttribute("data-fallback", "1");
+    visual.className = "card-visual card-visual-fallback";
+    visual.innerHTML = '<span class="card-glyph">' + htmlGlyph(cat) + '</span><span class="card-kicker">' + esc(tituloCat(cat || "Varios")) + "</span>";
+  }, true);
   elLineas.addEventListener("click", onAccion);
   elNombre.addEventListener("input", function () { pintarPedido(false); guardar(); });
   elDireccion.addEventListener("input", function () { pintarPedido(false); guardar(); });
