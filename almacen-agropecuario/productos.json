@@ -1,0 +1,5896 @@
+[
+  {
+    "id": "691",
+    "codigo": "441",
+    "nombre": "ABAMEC 8.4 X 250ML REG 2562 SENAVE 4766",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 130000,
+    "disponible": true
+  },
+  {
+    "id": "1504",
+    "codigo": "1664",
+    "nombre": "ABONO 15-15-15 X 50KG",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 395000,
+    "disponible": true
+  },
+  {
+    "id": "690",
+    "codigo": "442",
+    "nombre": "ACARIFLEN 24 SC X 250ML",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 70000,
+    "disponible": true
+  },
+  {
+    "id": "2179",
+    "codigo": "7909436959364",
+    "nombre": "ACEGOAL XTRA X 500 GR REG SENAVE 5205",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "1728",
+    "codigo": "10027362",
+    "nombre": "AMINO CAB X1 L",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": true
+  },
+  {
+    "id": "1223",
+    "codigo": "1534",
+    "nombre": "ANILLO VEDANTE P/ CONECTOR INICIAL",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 1900,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "692",
+    "codigo": "446",
+    "nombre": "ARACNE 50SC X 250ML",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "1878",
+    "codigo": "10027509",
+    "nombre": "ARES CLEAN X 1L ( 2,4 D )",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "1226",
+    "codigo": "1490",
+    "nombre": "BANDEJA DE MUDA X 128 CELDAS",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 14000,
+    "disponible": true
+  },
+  {
+    "id": "1257",
+    "codigo": "1331",
+    "nombre": "BOLSA DE SILO X 40KG",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 5500,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "850",
+    "codigo": "535",
+    "nombre": "BOROGREEN X 1 L",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 120000,
+    "disponible": true
+  },
+  {
+    "id": "1249",
+    "codigo": "1064",
+    "nombre": "BOTA DE LLUVIA N.º43",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 148000,
+    "disponible": true
+  },
+  {
+    "id": "1518",
+    "codigo": "1650",
+    "nombre": "BOTA DE TRABAJO RED POLL Nª 38",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1311",
+    "codigo": "1690",
+    "nombre": "BOX LECHUGA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": true
+  },
+  {
+    "id": "1656",
+    "codigo": "760",
+    "nombre": "BOX PEPINO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": true
+  },
+  {
+    "id": "1312",
+    "codigo": "962",
+    "nombre": "BOX PIMIENTA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": true
+  },
+  {
+    "id": "1580",
+    "codigo": "684",
+    "nombre": "BOX TOMATE",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": true
+  },
+  {
+    "id": "1282",
+    "codigo": "1039",
+    "nombre": "CAL AGRICOLA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": true
+  },
+  {
+    "id": "1483",
+    "codigo": "1105",
+    "nombre": "CAL CYSY X 25KG",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 105000,
+    "disponible": true
+  },
+  {
+    "id": "2484",
+    "codigo": "7909436959636",
+    "nombre": "CHEROKEE (CLORPIRIFOS) X 1 L REG 2562 SENAVE 3862",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "2246",
+    "codigo": "7909436959429",
+    "nombre": "CHEROKEE (CLORPIRIFOS) X 250 ML REG 2562 SENAVE 3862",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "873",
+    "codigo": "559",
+    "nombre": "CINTA DORADA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 77000,
+    "disponible": true
+  },
+  {
+    "id": "1976",
+    "codigo": "7909436959163",
+    "nombre": "CINTILLO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 500,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1222",
+    "codigo": "1538",
+    "nombre": "CONECTOR INICIAL C/ LLAVE DE PASO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 4200,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1466",
+    "codigo": "961",
+    "nombre": "CONECTOR INICIAL C/ ROSCA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 3000,
+    "disponible": true
+  },
+  {
+    "id": "1465",
+    "codigo": "935",
+    "nombre": "CONECTOR INICIAL SIMPLE NEGRO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 3000,
+    "disponible": true
+  },
+  {
+    "id": "856",
+    "codigo": "566",
+    "nombre": "CONTROL COPPER X 1 L",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 175000,
+    "disponible": true
+  },
+  {
+    "id": "681",
+    "codigo": "471",
+    "nombre": "COSMIC CLETODIM X 1L REG 2562 SENAVE 3899",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "2056",
+    "codigo": "7909436959243",
+    "nombre": "DITEFON X 1 L REG 2562 SENAVE 5563",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 170000,
+    "disponible": true
+  },
+  {
+    "id": "2446",
+    "codigo": "7909436959610",
+    "nombre": "ECTORAZ X 1 L REG 18677",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 215000,
+    "disponible": true
+  },
+  {
+    "id": "2159",
+    "codigo": "7909436959344",
+    "nombre": "EQUIMECTIN X 10 GR REG 5595",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1715",
+    "codigo": "10027349",
+    "nombre": "ESPUMA FENOLICA X 15 UNID",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 248000,
+    "disponible": true
+  },
+  {
+    "id": "1667",
+    "codigo": "771",
+    "nombre": "FERTIFIELD X 1 KG REG SENAVE 20042156",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "1666",
+    "codigo": "770",
+    "nombre": "FERTIFIELD X 5 KG REG SENAVE 20042156",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1629",
+    "codigo": "716",
+    "nombre": "FERTIFOL X 1 LITRO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "1697",
+    "codigo": "1719",
+    "nombre": "FITILLO BLANCO X 1 KG",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 70000,
+    "disponible": true
+  },
+  {
+    "id": "2447",
+    "codigo": "7909436959611",
+    "nombre": "FLUIDO MANCHESTER LATA X 700 CC",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 69000,
+    "disponible": true
+  },
+  {
+    "id": "807",
+    "codigo": "585",
+    "nombre": "FUNGIMIL X 500 GR",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 95000,
+    "disponible": true
+  },
+  {
+    "id": "2016",
+    "codigo": "7909436959203",
+    "nombre": "FUSILATE X 250 ML",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 250000,
+    "disponible": true
+  },
+  {
+    "id": "713",
+    "codigo": "1379",
+    "nombre": "GASTOXIN SOBRE X 3 PASTILLAS",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1668",
+    "codigo": "772",
+    "nombre": "GREENPLANT 10-50-10 X 2 KG REG 2562 SENAVE 20044018",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 125000,
+    "disponible": true
+  },
+  {
+    "id": "845",
+    "codigo": "588",
+    "nombre": "GREENPLANT 13-8-24 X 2 KG REG 2562 SENAVE 20044017",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 105000,
+    "disponible": true
+  },
+  {
+    "id": "843",
+    "codigo": "589",
+    "nombre": "GREENPLANT 20-10-20 X 2 KG",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 88000,
+    "disponible": true
+  },
+  {
+    "id": "1723",
+    "codigo": "10027357",
+    "nombre": "GUANTE INSEMINACION X CAJA 100 UNID",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 175000,
+    "disponible": true
+  },
+  {
+    "id": "852",
+    "codigo": "592",
+    "nombre": "HASCON 12 X 1 L",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 78000,
+    "disponible": true
+  },
+  {
+    "id": "2024",
+    "codigo": "7909436959211",
+    "nombre": "HORMIGUICIDA DINAGRO X 500 GR",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 28000,
+    "disponible": true
+  },
+  {
+    "id": "2102",
+    "codigo": "7909436959289",
+    "nombre": "HORQUILLA STOKER CURVA 4 DIENTES",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 68000,
+    "disponible": true
+  },
+  {
+    "id": "2103",
+    "codigo": "7909436959290",
+    "nombre": "HORQUILLA STOKER RECTA 4 DIENTES",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 70000,
+    "disponible": true
+  },
+  {
+    "id": "1605",
+    "codigo": "707",
+    "nombre": "INOCULANTE SILOMEVE X 100 GR",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 385000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1230",
+    "codigo": "834",
+    "nombre": "JACTO AGUJA DE REGISTRO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 22000,
+    "disponible": true
+  },
+  {
+    "id": "1242",
+    "codigo": "917",
+    "nombre": "JACTO BRAZO DE ACCION",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "1932",
+    "codigo": "7896821540732",
+    "nombre": "JACTO CAMARA COMPLETA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 370000,
+    "disponible": true
+  },
+  {
+    "id": "1236",
+    "codigo": "j23052516210000106314000925917",
+    "nombre": "JACTO CILINDRO COMPLETO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 120000,
+    "disponible": true
+  },
+  {
+    "id": "1229",
+    "codigo": "833",
+    "nombre": "JACTO CINTA COMPLETA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "1928",
+    "codigo": "7909436959124",
+    "nombre": "JACTO EQUIPO DE PROTECCION",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 250000,
+    "disponible": true
+  },
+  {
+    "id": "1239",
+    "codigo": "892",
+    "nombre": "JACTO EXTENSION PICO DOBLE",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "1243",
+    "codigo": "995",
+    "nombre": "JACTO FILTRO SARANDA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1234",
+    "codigo": "7909436928441",
+    "nombre": "JACTO JUEGO DE EMBOLO PLASTICO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1930",
+    "codigo": "j03122413450000101421001230970",
+    "nombre": "JACTO MANGUERA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "1241",
+    "codigo": "910",
+    "nombre": "JACTO MEZCLADOR FLEXIBLE",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1238",
+    "codigo": "862",
+    "nombre": "JACTO PICO COMUN COMPLETO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1232",
+    "codigo": "841",
+    "nombre": "JACTO PICO LEQUE",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1237",
+    "codigo": "858",
+    "nombre": "JACTO PICO REGULABLE",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1929",
+    "codigo": "7896821573570",
+    "nombre": "JACTO PROTECTOR DE HERBICIDA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1170",
+    "codigo": "976",
+    "nombre": "JACTO PULVERIZADOR X 20 L",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 770000,
+    "disponible": true
+  },
+  {
+    "id": "1233",
+    "codigo": "7896660868523",
+    "nombre": "JACTO REGISTRO ORIGINAL",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "1933",
+    "codigo": "7896821501252",
+    "nombre": "JACTO TUBO DE LANZA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "1503",
+    "codigo": "1090",
+    "nombre": "JUMPER (FIPRONIL) X 250ML",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 140000,
+    "disponible": true
+  },
+  {
+    "id": "806",
+    "codigo": "602",
+    "nombre": "K-FOL X 30 GR REG 2562 SENAVE 2145",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "2248",
+    "codigo": "7909436959431",
+    "nombre": "KASUBACTER X 500 ML REG 2562 SENAVE 5543",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "684",
+    "codigo": "484",
+    "nombre": "KASUMIN X 1L REG SENAVE 3928",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 227000,
+    "disponible": true
+  },
+  {
+    "id": "711",
+    "codigo": "486",
+    "nombre": "KY STAR 97 WG 1 KG",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "742",
+    "codigo": "430",
+    "nombre": "LLAVEROS VARIADOS",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1324",
+    "codigo": "1703",
+    "nombre": "MAIZ COLORADO MEJORADO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1254",
+    "codigo": "1010",
+    "nombre": "MALLA MEDIA SOMBRA NEGRO 50% 4,20X100M",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 798000,
+    "disponible": true
+  },
+  {
+    "id": "1173",
+    "codigo": "999",
+    "nombre": "MECHA ESCALONADA 20 MM",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "2445",
+    "codigo": "7909436959609",
+    "nombre": "MULCHING BLANCO AGRINPLEX 1,60M X 500M 20 MIC",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 643000,
+    "disponible": true
+  },
+  {
+    "id": "2244",
+    "codigo": "7909436959427",
+    "nombre": "NOTARO X 250 ML REG 2562 SENAVE 4214",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": true
+  },
+  {
+    "id": "2443",
+    "codigo": "7909436959607",
+    "nombre": "NUTRICARB 85 WP X 1 KG REG 2562 SENAVE 4931",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 172000,
+    "disponible": true
+  },
+  {
+    "id": "848",
+    "codigo": "620",
+    "nombre": "NUTRIGREEN AD X 1 L",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 120000,
+    "disponible": true
+  },
+  {
+    "id": "1775",
+    "codigo": "10027407",
+    "nombre": "OLEOTEC ACEITE VEGETAL X 1 LITRO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": true
+  },
+  {
+    "id": "683",
+    "codigo": "459",
+    "nombre": "PARAQUAT CHEM QUAT X 1 LT REG SENAVE 3590",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "1670",
+    "codigo": "774",
+    "nombre": "PILAROPTIM X 10 GR",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "1502",
+    "codigo": "1701",
+    "nombre": "POLUX 48 GLIFOSATO X 1L REG 2562 SENAVE 3232",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": true
+  },
+  {
+    "id": "1253",
+    "codigo": "1588",
+    "nombre": "ROUND UP X 15KG REG 2562 SENAVE 5450",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "2113",
+    "codigo": "7909436959300",
+    "nombre": "SEMILLA DE ARVEJA X KG",
+    "categoria": "AGRICULTURA",
+    "unidad": "kg",
+    "precio": 24000,
+    "disponible": true
+  },
+  {
+    "id": "2093",
+    "codigo": "7909436959280",
+    "nombre": "SEMILLA DE SANDIA OLIMPIA X 1000",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 728000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1404",
+    "codigo": "1259",
+    "nombre": "SOBRE ACELGA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "2059",
+    "codigo": "7909436959246",
+    "nombre": "SOBRE CEBOLLA BLANCA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "1480",
+    "codigo": "1100",
+    "nombre": "SOBRE CILANTRO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "1406",
+    "codigo": "1688",
+    "nombre": "SOBRE LECHUGA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "1407",
+    "codigo": "1691",
+    "nombre": "SOBRE LOCOTE",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "2169",
+    "codigo": "7909436959354",
+    "nombre": "SOBRE MBURUCUYA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "1405",
+    "codigo": "888",
+    "nombre": "SOBRE PEREJIL",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "1475",
+    "codigo": "1270",
+    "nombre": "SOBRE RABANITO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "1409",
+    "codigo": "1056",
+    "nombre": "SOBRE REMOLACHA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "1408",
+    "codigo": "1280",
+    "nombre": "SOBRE REPOLLO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "1811",
+    "codigo": "10027443",
+    "nombre": "SOBRE RUCULA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "2139",
+    "codigo": "7909436959326",
+    "nombre": "SOBRE ZANAHORIA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "1477",
+    "codigo": "1120",
+    "nombre": "SOBRE ZAPALLITO DE TRONCO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "2192",
+    "codigo": "7909436959375",
+    "nombre": "SORGO HIBRIDO FORRAJERO X 20 KG",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 550000,
+    "disponible": true
+  },
+  {
+    "id": "857",
+    "codigo": "633",
+    "nombre": "STIM SEA X 1 L",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 180000,
+    "disponible": true
+  },
+  {
+    "id": "687",
+    "codigo": "511",
+    "nombre": "SUPERMYL X 250ML",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "2023",
+    "codigo": "7909436959210",
+    "nombre": "SUSTRATO AGRINOBRE",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1275",
+    "codigo": "1697",
+    "nombre": "SUSTRATO CAROLINA X 9KG",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 115000,
+    "disponible": true
+  },
+  {
+    "id": "1276",
+    "codigo": "1480",
+    "nombre": "SUSTRATO KEKKILA X70L",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 168000,
+    "disponible": true
+  },
+  {
+    "id": "846",
+    "codigo": "635",
+    "nombre": "TB HAS HIDRO X 2 KG",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "2442",
+    "codigo": "7909436959606",
+    "nombre": "THIAMEX PLANT X KG REG 2562 SENAVE 4753",
+    "categoria": "AGRICULTURA",
+    "unidad": "kg",
+    "precio": 122000,
+    "disponible": true
+  },
+  {
+    "id": "708",
+    "codigo": "513",
+    "nombre": "TOPSIN-M 70% WP X 500 GR",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 130000,
+    "disponible": true
+  },
+  {
+    "id": "1224",
+    "codigo": "925",
+    "nombre": "UNION INTERMEDIA C/ ROSCA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 4000,
+    "disponible": true
+  },
+  {
+    "id": "1694",
+    "codigo": "798",
+    "nombre": "VIT ORG X 1 LITRO",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "2440",
+    "codigo": "7909436959604",
+    "nombre": "MAGO DMA X LT REG 2562 SENAVE 4784",
+    "categoria": "AGRICULTURA",
+    "unidad": "litro",
+    "precio": 43000,
+    "disponible": false
+  },
+  {
+    "id": "2234",
+    "codigo": "7909436959417",
+    "nombre": "MUCUNA ENANA X KG",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": false
+  },
+  {
+    "id": "2211",
+    "codigo": "7909436959394",
+    "nombre": "SOBRE MELON",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": false
+  },
+  {
+    "id": "1601",
+    "codigo": "703",
+    "nombre": "SOBRE SANDIA",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": false
+  },
+  {
+    "id": "2439",
+    "codigo": "7909436959603",
+    "nombre": "VENOM X 250 ML REG 2562 SENAVE 5209",
+    "categoria": "AGRICULTURA",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": false
+  },
+  {
+    "id": "2438",
+    "codigo": "7909436959602",
+    "nombre": "XTERMINADOR TOP X LT",
+    "categoria": "AGRICULTURA",
+    "unidad": "litro",
+    "precio": 200000,
+    "disponible": false
+  },
+  {
+    "id": "1523",
+    "codigo": "1109",
+    "nombre": "ALFORJA DE CUERO MEDIANO",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 230000,
+    "disponible": true
+  },
+  {
+    "id": "1256",
+    "codigo": "1019",
+    "nombre": "BASTO COMUN",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 420000,
+    "disponible": true
+  },
+  {
+    "id": "1255",
+    "codigo": "1127",
+    "nombre": "BASTO DE SILICONA",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 1100000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1319",
+    "codigo": "1068",
+    "nombre": "BOZAL PECUEZERO DE CUERO",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 225000,
+    "disponible": true
+  },
+  {
+    "id": "1317",
+    "codigo": "1224",
+    "nombre": "CABEZADA DE CUERO SIMPLE",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "1315",
+    "codigo": "926",
+    "nombre": "CARONA CUERO",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 240000,
+    "disponible": true
+  },
+  {
+    "id": "1455",
+    "codigo": "861",
+    "nombre": "COLETO ABIERTO",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 450000,
+    "disponible": true
+  },
+  {
+    "id": "859",
+    "codigo": "577",
+    "nombre": "ELASTICO DE CUERO",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "1297",
+    "codigo": "1132",
+    "nombre": "ENCIMERA GRANDE",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 95000,
+    "disponible": true
+  },
+  {
+    "id": "1636",
+    "codigo": "723",
+    "nombre": "EQUI GRIP EQUI CARE",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "1460",
+    "codigo": "945",
+    "nombre": "ESTRIBERA CON HEBILLA DE CUERO INDIVIDUAL",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 208000,
+    "disponible": true
+  },
+  {
+    "id": "1296",
+    "codigo": "1050",
+    "nombre": "ESTRIBO CUERO",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "1458",
+    "codigo": "912",
+    "nombre": "ESTRIBO INOXIDABLE",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 220000,
+    "disponible": true
+  },
+  {
+    "id": "1835",
+    "codigo": "10027559",
+    "nombre": "FRENO BUCAL SIMPLE",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "1836",
+    "codigo": "10027467",
+    "nombre": "GUALI DE CUERO",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 155000,
+    "disponible": true
+  },
+  {
+    "id": "1456",
+    "codigo": "883",
+    "nombre": "GUARDAMONTE COMBINADO",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 350000,
+    "disponible": true
+  },
+  {
+    "id": "1457",
+    "codigo": "899",
+    "nombre": "GUARDAMONTE CON FLECOS",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 480000,
+    "disponible": true
+  },
+  {
+    "id": "1831",
+    "codigo": "10027463",
+    "nombre": "JERGA GUY",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 70000,
+    "disponible": true
+  },
+  {
+    "id": "1258",
+    "codigo": "1119",
+    "nombre": "JERGA SIMPLE",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 100000,
+    "disponible": true
+  },
+  {
+    "id": "1299",
+    "codigo": "1057",
+    "nombre": "PEGUAL CON GIRATORIO",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": true
+  },
+  {
+    "id": "2397",
+    "codigo": "PEGUAL2397",
+    "nombre": "PEGUAL SIN GIRATORIO",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 86000,
+    "disponible": true
+  },
+  {
+    "id": "1832",
+    "codigo": "10027464",
+    "nombre": "RASQUETA DE METAL",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "861",
+    "codigo": "629",
+    "nombre": "RIENDA DOBLE DE CUERO",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 100000,
+    "disponible": true
+  },
+  {
+    "id": "1830",
+    "codigo": "10027462",
+    "nombre": "SOBRE PUESTO SIMPLE",
+    "categoria": "ARREOS",
+    "unidad": "unidad",
+    "precio": 185000,
+    "disponible": true
+  },
+  {
+    "id": "1171",
+    "codigo": "1003",
+    "nombre": "ACOPLE RAPIDO MANGUERA TRAMONTINA",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "2162",
+    "codigo": "7909436959347",
+    "nombre": "BRUMOLINE LAUCHA X 100GR",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 23000,
+    "disponible": true
+  },
+  {
+    "id": "699",
+    "codigo": "463",
+    "nombre": "CITROMAX GEL PARA CUCARACHAS X 10 GR",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "862",
+    "codigo": "568",
+    "nombre": "CUPIFIN X 100 ML",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "863",
+    "codigo": "569",
+    "nombre": "CUPIFIN X 250 ML",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "1591",
+    "codigo": "693",
+    "nombre": "FLUIDO MANCHESTER X 350 ML",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1172",
+    "codigo": "1002",
+    "nombre": "HIDROPISTOLA TRAMONTINA",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 77000,
+    "disponible": true
+  },
+  {
+    "id": "706",
+    "codigo": "481",
+    "nombre": "HORMIFIELD TALQUERA X 100 GR",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "705",
+    "codigo": "482",
+    "nombre": "HORMIFIELD TALQUERA X 500 GR",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 38000,
+    "disponible": true
+  },
+  {
+    "id": "704",
+    "codigo": "483",
+    "nombre": "HORMIFIELD X 1 KG",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "703",
+    "codigo": "490",
+    "nombre": "MAPEX HORMIGUICIDA X 1KG",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "1227",
+    "codigo": "1083",
+    "nombre": "MATA FORMIGAS GUARANY P/ 1KG",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 190000,
+    "disponible": true
+  },
+  {
+    "id": "1772",
+    "codigo": "10027404",
+    "nombre": "PULVERIZADOR X 1.5L",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "700",
+    "codigo": "503",
+    "nombre": "RADIK GEL PARA CUCARACHA X 10 GR",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "1328",
+    "codigo": "1377",
+    "nombre": "RADIK MATA RATOS X 25 GR",
+    "categoria": "CASA Y JARDIN",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "1303",
+    "codigo": "1052",
+    "nombre": "SEMEN BRAFORD OCTAVIO",
+    "categoria": "GENETICA",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "1305",
+    "codigo": "895",
+    "nombre": "SEMEN BRAHMAN ROQUE",
+    "categoria": "GENETICA",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "1306",
+    "codigo": "890",
+    "nombre": "SEMEN BRANGUS NEGRO BROCHERO",
+    "categoria": "GENETICA",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "1778",
+    "codigo": "10027410",
+    "nombre": "SEMEN BRANGUS ROJO BACO",
+    "categoria": "GENETICA",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "1401",
+    "codigo": "882",
+    "nombre": "SEMEN GIROLANDO LEGADO",
+    "categoria": "GENETICA",
+    "unidad": "unidad",
+    "precio": 150000,
+    "disponible": true
+  },
+  {
+    "id": "1307",
+    "codigo": "1714",
+    "nombre": "SEMEN HOLANDO CONVENCIONAL",
+    "categoria": "GENETICA",
+    "unidad": "unidad",
+    "precio": 120000,
+    "disponible": true
+  },
+  {
+    "id": "1400",
+    "codigo": "884",
+    "nombre": "SEMEN HOLANDO SEXADO",
+    "categoria": "GENETICA",
+    "unidad": "unidad",
+    "precio": 340000,
+    "disponible": true
+  },
+  {
+    "id": "1308",
+    "codigo": "1174",
+    "nombre": "SEMEN JERSEY CONVENCIONAL",
+    "categoria": "GENETICA",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": true
+  },
+  {
+    "id": "1333",
+    "codigo": "1468",
+    "nombre": "SEMEN JERSEY SEXADO",
+    "categoria": "GENETICA",
+    "unidad": "unidad",
+    "precio": 355000,
+    "disponible": true
+  },
+  {
+    "id": "2324",
+    "codigo": "7909436959501",
+    "nombre": "SEMEN SENEPOL ICONE",
+    "categoria": "GENETICA",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "975",
+    "codigo": "1602",
+    "nombre": "ACEITE DE ORDEÑADORA TEXSA X 1 L",
+    "categoria": "LECHERIA",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "973",
+    "codigo": "1171",
+    "nombre": "CEPILLO ORDEÑADORA TARRO",
+    "categoria": "LECHERIA",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "1917",
+    "codigo": "10027546",
+    "nombre": "CEPILLO PARA MANGUERA ORDEÑADORA",
+    "categoria": "LECHERIA",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "1340",
+    "codigo": "1101",
+    "nombre": "COLADOR DE LECHE",
+    "categoria": "LECHERIA",
+    "unidad": "unidad",
+    "precio": 48000,
+    "disponible": true
+  },
+  {
+    "id": "1337",
+    "codigo": "946",
+    "nombre": "GOMA P/ TARRO ORDEÑADORA",
+    "categoria": "LECHERIA",
+    "unidad": "unidad",
+    "precio": 85000,
+    "disponible": true
+  },
+  {
+    "id": "974",
+    "codigo": "1672",
+    "nombre": "MAMADERA PLASTICA X 2 LITROS",
+    "categoria": "LECHERIA",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "2062",
+    "codigo": "7909436959249",
+    "nombre": "NEU TEC DETERGENTE ACIDO X 5 L",
+    "categoria": "LECHERIA",
+    "unidad": "unidad",
+    "precio": 100000,
+    "disponible": true
+  },
+  {
+    "id": "1251",
+    "codigo": "1004",
+    "nombre": "PICO P/MAMADERA TERNERO",
+    "categoria": "LECHERIA",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "1339",
+    "codigo": "975",
+    "nombre": "REPARO COLADOR LECHE",
+    "categoria": "LECHERIA",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "2115",
+    "codigo": "7909436959302",
+    "nombre": "SUSTITUTO DE LECHE IDENTILAC X10KG",
+    "categoria": "LECHERIA",
+    "unidad": "unidad",
+    "precio": 160000,
+    "disponible": true
+  },
+  {
+    "id": "2116",
+    "codigo": "7909436959303",
+    "nombre": "TEC CID DETERGENTE ACIDO X 5L",
+    "categoria": "LECHERIA",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "1336",
+    "codigo": "928",
+    "nombre": "TEC PRO FILM X 5L",
+    "categoria": "LECHERIA",
+    "unidad": "unidad",
+    "precio": 130000,
+    "disponible": true
+  },
+  {
+    "id": "2073",
+    "codigo": "7909436959260",
+    "nombre": "ELECTRIFICADOR SENTINELA 50.000",
+    "categoria": "LINEA PASTURAS",
+    "unidad": "unidad",
+    "precio": 350000,
+    "disponible": true
+  },
+  {
+    "id": "2201",
+    "codigo": "7909436959384",
+    "nombre": "GP MARANDU VC50 DESNUDA X 20 KG",
+    "categoria": "LINEA PASTURAS",
+    "unidad": "unidad",
+    "precio": 980000,
+    "disponible": true
+  },
+  {
+    "id": "2150",
+    "codigo": "7909436959336",
+    "nombre": "HILO ELECTROPLASTICO X 250",
+    "categoria": "LINEA PASTURAS",
+    "unidad": "unidad",
+    "precio": 88000,
+    "disponible": true
+  },
+  {
+    "id": "2152",
+    "codigo": "7909436959337",
+    "nombre": "HILO ELECTROPLASTICO X 500 MTRS",
+    "categoria": "LINEA PASTURAS",
+    "unidad": "unidad",
+    "precio": 275000,
+    "disponible": true
+  },
+  {
+    "id": "682",
+    "codigo": "499",
+    "nombre": "PADRON X 1L",
+    "categoria": "LINEA PASTURAS",
+    "unidad": "unidad",
+    "precio": 215000,
+    "disponible": true
+  },
+  {
+    "id": "1713",
+    "codigo": "10027347",
+    "nombre": "SEMILLA BRIZANTHA MARANDU X KG",
+    "categoria": "LINEA PASTURAS",
+    "unidad": "kg",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "1970",
+    "codigo": "7909436959157",
+    "nombre": "SEMILLLA DE PASTO PIATA X 20 KG",
+    "categoria": "LINEA PASTURAS",
+    "unidad": "unidad",
+    "precio": 770000,
+    "disponible": true
+  },
+  {
+    "id": "1774",
+    "codigo": "10027406",
+    "nombre": "TAURUM EXTRA X 1 LITRO REG 2562 SENAVE 6185",
+    "categoria": "LINEA PASTURAS",
+    "unidad": "unidad",
+    "precio": 165000,
+    "disponible": true
+  },
+  {
+    "id": "1320",
+    "codigo": "1627",
+    "nombre": "TAURUM X 1 L REG 2562 SENAVE 4220",
+    "categoria": "LINEA PASTURAS",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "2202",
+    "codigo": "7909436959385",
+    "nombre": "GP HUMIDICOLA LLANERO X 20 KG",
+    "categoria": "LINEA PASTURAS",
+    "unidad": "unidad",
+    "precio": 1370000,
+    "disponible": false
+  },
+  {
+    "id": "2232",
+    "codigo": "7909436959415",
+    "nombre": "GP XARAES VC X 20KG",
+    "categoria": "LINEA PASTURAS",
+    "unidad": "unidad",
+    "precio": 675000,
+    "disponible": false
+  },
+  {
+    "id": "2031",
+    "codigo": "7909436959218",
+    "nombre": "SEMILLA RUZIZIENSIS X 10 KG",
+    "categoria": "LINEA PASTURAS",
+    "unidad": "unidad",
+    "precio": 287500,
+    "disponible": false
+  },
+  {
+    "id": "1943",
+    "codigo": "7909436959134",
+    "nombre": "ABRAZADERA GALVANIZADA",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1098",
+    "codigo": "1357",
+    "nombre": "AISLADOR CAMPANITA",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 1500,
+    "disponible": true
+  },
+  {
+    "id": "1099",
+    "codigo": "818",
+    "nombre": "AISLADOR ESQUINERO CASTAÑA",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 6000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1716",
+    "codigo": "10027350",
+    "nombre": "AISLADOR GANCHO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 3500,
+    "disponible": true
+  },
+  {
+    "id": "1920",
+    "codigo": "10027549",
+    "nombre": "AISLADOR PARA CIMBRA DOBLE",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "1101",
+    "codigo": "922",
+    "nombre": "AISLADOR REGULABLE ROSCADO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 4500,
+    "disponible": true
+  },
+  {
+    "id": "1942",
+    "codigo": "7909436959133",
+    "nombre": "AISLADOR ROLDANA CON CLAVO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 1500,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1102",
+    "codigo": "865",
+    "nombre": "AISLADOR TUBO 7/16 X 50 M",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 300000,
+    "disponible": true
+  },
+  {
+    "id": "1104",
+    "codigo": "850",
+    "nombre": "AISLADOR W ZEBU",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 2800,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "2212",
+    "codigo": "7909436959395",
+    "nombre": "ALAMBRE 17/15",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 720000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1777",
+    "codigo": "10027409",
+    "nombre": "ALAMBRE ELECTRO Nº 14",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 680000,
+    "disponible": true
+  },
+  {
+    "id": "2118",
+    "codigo": "7909436959305",
+    "nombre": "ANALGESICA CUME X 100 GR",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 48000,
+    "disponible": true
+  },
+  {
+    "id": "721",
+    "codigo": "445",
+    "nombre": "APLICADOR DE CARAVANA ARGENTFLEX",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 230000,
+    "disponible": true
+  },
+  {
+    "id": "1335",
+    "codigo": "920",
+    "nombre": "BOLSA P/ PESAR TERNERO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "2388",
+    "codigo": "7909436959560",
+    "nombre": "BOTON HEMBRA AMARILLO S/N X UNIDAD",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 3000,
+    "disponible": true
+  },
+  {
+    "id": "1109",
+    "codigo": "875",
+    "nombre": "BOYA PARA BEBEDERO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 145000,
+    "disponible": true
+  },
+  {
+    "id": "1286",
+    "codigo": "1426",
+    "nombre": "BOZAL DE PIOLA GRANDE",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1285",
+    "codigo": "1448",
+    "nombre": "BOZAL DE PIOLA MEDIANO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1284",
+    "codigo": "1458",
+    "nombre": "BOZAL DE PIOLA P/TERNERO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1983",
+    "codigo": "7909436959170",
+    "nombre": "CABLE SUBTERRANEO AMARILLO 50 M",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 290000,
+    "disponible": true
+  },
+  {
+    "id": "1845",
+    "codigo": "10027476",
+    "nombre": "CALENTADOR PARA CARIMBOS",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 320000,
+    "disponible": true
+  },
+  {
+    "id": "2151",
+    "codigo": "s/código (id 2151)",
+    "nombre": "CARAV. C/N AMARILLO X UNIDAD",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 3800,
+    "disponible": true
+  },
+  {
+    "id": "1782",
+    "codigo": "10027414",
+    "nombre": "CARAV. CHICA LILA S/N 50U.",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 170000,
+    "disponible": true
+  },
+  {
+    "id": "1784",
+    "codigo": "10027416",
+    "nombre": "CARAV. CHICA VERDE CL S/N 50U.",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 170000,
+    "disponible": true
+  },
+  {
+    "id": "1786",
+    "codigo": "10027418",
+    "nombre": "CARAV. EXTRA MAXI AMARILLO S/N 50U.",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 360000,
+    "disponible": true
+  },
+  {
+    "id": "1788",
+    "codigo": "10027420",
+    "nombre": "CARAV. EXTRA MAXI CELESTE 50U.",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 360000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1787",
+    "codigo": "10027419",
+    "nombre": "CARAV. EXTRA MAXI NARANJA S/N 50U",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 360000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1789",
+    "codigo": "10027421",
+    "nombre": "CARAV. GRANDE LILA S/N 50U.",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 225000,
+    "disponible": true
+  },
+  {
+    "id": "1791",
+    "codigo": "10027423",
+    "nombre": "CARAV. GRANDE MAGENTA S/N 50U.",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 225000,
+    "disponible": true
+  },
+  {
+    "id": "1794",
+    "codigo": "10027426",
+    "nombre": "CARAV. GRANDE ROJO S/N 50U.",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 225000,
+    "disponible": true
+  },
+  {
+    "id": "1792",
+    "codigo": "10027424",
+    "nombre": "CARAV. GRANDE ROSADA S/N 50U.",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 225000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1790",
+    "codigo": "10027422",
+    "nombre": "CARAV. GRANDE VERDE IN S/N 50U.",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 225000,
+    "disponible": true
+  },
+  {
+    "id": "1801",
+    "codigo": "10027433",
+    "nombre": "CARAV. PREMIUM AMARILLO C/N 100U.",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 535000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1796",
+    "codigo": "10027428",
+    "nombre": "CARAV. PREMIUM CELESTE C/N 50U.",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 268000,
+    "disponible": true
+  },
+  {
+    "id": "1798",
+    "codigo": "10027430",
+    "nombre": "CARAV. PREMIUM LILA C/N 50U",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 268000,
+    "disponible": true
+  },
+  {
+    "id": "1799",
+    "codigo": "10027431",
+    "nombre": "CARAV. PREMIUM ROSADAS S/N 50U.",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 268000,
+    "disponible": true
+  },
+  {
+    "id": "1802",
+    "codigo": "10027434",
+    "nombre": "CARAV. PREMIUM VERDE CL S/N 50U",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 268000,
+    "disponible": true
+  },
+  {
+    "id": "1800",
+    "codigo": "10027432",
+    "nombre": "CARAV. PREMIUM VERDE IN S/N 50U.",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 268000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "720",
+    "codigo": "456",
+    "nombre": "CARAVANA MACHO ARGENTFLEX",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 2200,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1105",
+    "codigo": "859",
+    "nombre": "CARRETEL VACIO RAFAELA",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 198000,
+    "disponible": true
+  },
+  {
+    "id": "1353",
+    "codigo": "936",
+    "nombre": "CATRACA CON AISLADOR",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 32000,
+    "disponible": true
+  },
+  {
+    "id": "2325",
+    "codigo": "7909436959502",
+    "nombre": "CIMBRA RESORTE AMARILLO 6 M",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 72000,
+    "disponible": true
+  },
+  {
+    "id": "2226",
+    "codigo": "7909436959409",
+    "nombre": "CIPIOTEC X 60 ML",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 95000,
+    "disponible": true
+  },
+  {
+    "id": "1382",
+    "codigo": "1596",
+    "nombre": "CLAVO RIFLE CABEZA CHICA",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 1100,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1381",
+    "codigo": "1574",
+    "nombre": "CLAVO RIFLE CABEZA GRANDE",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 1100,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1352",
+    "codigo": "923",
+    "nombre": "CLIP DE METAL P/VARILLA",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 3500,
+    "disponible": true
+  },
+  {
+    "id": "1492",
+    "codigo": "1071",
+    "nombre": "CUCHILLO CASQUEADOR",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 120000,
+    "disponible": true
+  },
+  {
+    "id": "2251",
+    "codigo": "7909436959434",
+    "nombre": "CUERDA ELASTICA 7.5MM X 25 MTS",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 385000,
+    "disponible": true
+  },
+  {
+    "id": "2217",
+    "codigo": "7909436959400",
+    "nombre": "CURSOTRIL X 50 ML REG 28847",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 118000,
+    "disponible": true
+  },
+  {
+    "id": "1747",
+    "codigo": "10027557",
+    "nombre": "DESMAMADOR CON TORNILLO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 13000,
+    "disponible": true
+  },
+  {
+    "id": "1108",
+    "codigo": "1385",
+    "nombre": "DESMAMADOR REFORZADO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 3000,
+    "disponible": true
+  },
+  {
+    "id": "2218",
+    "codigo": "7909436959401",
+    "nombre": "DICLOFENACO X 100 ML",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "1676",
+    "codigo": "780",
+    "nombre": "ELECTRIFICADOR 30 K SENTINELA",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 180000,
+    "disponible": true
+  },
+  {
+    "id": "1374",
+    "codigo": "1030",
+    "nombre": "ESCOBA PARA CABALLO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 70000,
+    "disponible": true
+  },
+  {
+    "id": "1684",
+    "codigo": "788",
+    "nombre": "HERRADURA ALUMINIO Nº 4",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 245000,
+    "disponible": true
+  },
+  {
+    "id": "1387",
+    "codigo": "1561",
+    "nombre": "HERRADURA ANCHA Nº0",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "1388",
+    "codigo": "1572",
+    "nombre": "HERRADURA ANCHA Nº1",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 67000,
+    "disponible": true
+  },
+  {
+    "id": "1389",
+    "codigo": "1565",
+    "nombre": "HERRADURA ANCHA Nº2",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 67000,
+    "disponible": true
+  },
+  {
+    "id": "1390",
+    "codigo": "1096",
+    "nombre": "HERRADURA ANCHA Nº3",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 67000,
+    "disponible": true
+  },
+  {
+    "id": "1383",
+    "codigo": "1679",
+    "nombre": "HERRADURA FILETE Nº0",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 58000,
+    "disponible": true
+  },
+  {
+    "id": "1384",
+    "codigo": "900",
+    "nombre": "HERRADURA FILETE Nº1",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 62000,
+    "disponible": true
+  },
+  {
+    "id": "1385",
+    "codigo": "919",
+    "nombre": "HERRADURA FILETE Nº2",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 62000,
+    "disponible": true
+  },
+  {
+    "id": "1386",
+    "codigo": "930",
+    "nombre": "HERRADURA FILETE Nº3",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 62000,
+    "disponible": true
+  },
+  {
+    "id": "1058",
+    "codigo": "934",
+    "nombre": "HILO ELECTROPLASTICO X 300 M",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 175000,
+    "disponible": true
+  },
+  {
+    "id": "1057",
+    "codigo": "1034",
+    "nombre": "HILO ELECTROPLASTICO X 700 M",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 380000,
+    "disponible": true
+  },
+  {
+    "id": "2203",
+    "codigo": "7909436959386",
+    "nombre": "HOPPNER VARILLA INTERIOR",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 58000,
+    "disponible": true
+  },
+  {
+    "id": "1927",
+    "codigo": "10027556",
+    "nombre": "JABALINA GALVANIZADA 2 MTS",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 140000,
+    "disponible": true
+  },
+  {
+    "id": "839",
+    "codigo": "600",
+    "nombre": "JERINGA AUTOMATICA FIX",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 385000,
+    "disponible": true
+  },
+  {
+    "id": "2071",
+    "codigo": "7909436959258",
+    "nombre": "JUEGO DE CARIMBO 06 CM CACULO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 308000,
+    "disponible": true
+  },
+  {
+    "id": "1061",
+    "codigo": "921",
+    "nombre": "KIT PARA RAYO ZEBU",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 150000,
+    "disponible": true
+  },
+  {
+    "id": "1358",
+    "codigo": "1017",
+    "nombre": "KRUUSE CONTADOR DE GANADO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 165000,
+    "disponible": true
+  },
+  {
+    "id": "1089",
+    "codigo": "832",
+    "nombre": "LAPIZ MARCADOR HAUPTNER",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "1905",
+    "codigo": "10027534",
+    "nombre": "LAZO AMERICANO FLEXIBLE X 12 METROS",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 285000,
+    "disponible": true
+  },
+  {
+    "id": "1097",
+    "codigo": "1084",
+    "nombre": "LAZO BICOLOR X 12 M",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 115000,
+    "disponible": true
+  },
+  {
+    "id": "1926",
+    "codigo": "10027555",
+    "nombre": "LLAVE DE CORTE ZEBU",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "1203",
+    "codigo": "830",
+    "nombre": "MANGUERA ORDEÑADORA AIRE DUPLO X M",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "2336",
+    "codigo": "7909436959512",
+    "nombre": "MARCADOR PARA CARAVANAS 2 EN 1 ARGENT FLEX",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 147000,
+    "disponible": true
+  },
+  {
+    "id": "1066",
+    "codigo": "878",
+    "nombre": "MARFIX X 200 ML",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1945",
+    "codigo": "7909436959136",
+    "nombre": "MARTILLETE PARA VARILLA",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 170000,
+    "disponible": true
+  },
+  {
+    "id": "2025",
+    "codigo": "7909436959212",
+    "nombre": "PINZA DE CARAVANA CON REBOTE ARGENT FLEX",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 430000,
+    "disponible": true
+  },
+  {
+    "id": "1368",
+    "codigo": "1129",
+    "nombre": "PINZA ELASTRADORA",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 180000,
+    "disponible": true
+  },
+  {
+    "id": "1908",
+    "codigo": "10027537",
+    "nombre": "PINZA SACABOCADO PREMIUM",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 335000,
+    "disponible": true
+  },
+  {
+    "id": "1919",
+    "codigo": "10027548",
+    "nombre": "PUÑO PARA CIMBRA",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "2083",
+    "codigo": "7909436959270",
+    "nombre": "RESPUESTO PARA SACABOCADO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": true
+  },
+  {
+    "id": "2190",
+    "codigo": "7909436959373",
+    "nombre": "TERMOMETRO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "2119",
+    "codigo": "7909436959306",
+    "nombre": "TONIQUETAS X 50ML",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 85000,
+    "disponible": true
+  },
+  {
+    "id": "1818",
+    "codigo": "10027450",
+    "nombre": "TUBO DE VIDRIO HAUPTNER",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 49000,
+    "disponible": true
+  },
+  {
+    "id": "1780",
+    "codigo": "10027412",
+    "nombre": "VARILLA DE FIBRA DE VIDRIO 120CM",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1169",
+    "codigo": "800",
+    "nombre": "VARILLA DE FIBRA DE VIDRIO 160 CM",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1944",
+    "codigo": "7909436959135",
+    "nombre": "VELA GANADERA",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 310000,
+    "disponible": true
+  },
+  {
+    "id": "2206",
+    "codigo": "7909436959389",
+    "nombre": "VIT ADE X 50 ML",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 38000,
+    "disponible": true
+  },
+  {
+    "id": "1781",
+    "codigo": "10027413",
+    "nombre": "VOLTIMETRO ANALOGICO ZEBU",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1357",
+    "codigo": "1005",
+    "nombre": "WALMUR APLICADOR DE CARAVANA OVINO",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 392000,
+    "disponible": true
+  },
+  {
+    "id": "1906",
+    "codigo": "10027535",
+    "nombre": "ZEBU 2TT3",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 320000,
+    "disponible": true
+  },
+  {
+    "id": "1060",
+    "codigo": "856",
+    "nombre": "ZEBU LB 50",
+    "categoria": "MANEJO ANIMAL",
+    "unidad": "unidad",
+    "precio": 686000,
+    "disponible": true
+  },
+  {
+    "id": "1607",
+    "codigo": "709",
+    "nombre": "AFRECHO DE ARROZ X 30 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1773",
+    "codigo": "10027405",
+    "nombre": "AJO AGROPEC X 500 GR",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "840",
+    "codigo": "528",
+    "nombre": "ALPISTE X 500 GR",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 22000,
+    "disponible": true
+  },
+  {
+    "id": "1327",
+    "codigo": "1659",
+    "nombre": "AVENA MACHACADA X 20KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "2163",
+    "codigo": "7909436959348",
+    "nombre": "COMPLEX-B X 100 ML",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "1996",
+    "codigo": "7909436959183",
+    "nombre": "EVEREST PERRO X 100 GR",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "1252",
+    "codigo": "1535",
+    "nombre": "FARDO ALFALFA X 20KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "841",
+    "codigo": "587",
+    "nombre": "GIRASOL X 500 GR",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 22000,
+    "disponible": true
+  },
+  {
+    "id": "1265",
+    "codigo": "1628",
+    "nombre": "INDESAL X 25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 68000,
+    "disponible": true
+  },
+  {
+    "id": "2429",
+    "codigo": "7909436959595",
+    "nombre": "MAIZ EN GRANO X 40 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 86000,
+    "disponible": true
+  },
+  {
+    "id": "1269",
+    "codigo": "1268",
+    "nombre": "MAIZ EN GRANO X 50 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": true
+  },
+  {
+    "id": "2428",
+    "codigo": "7909436959594",
+    "nombre": "MAIZ MOLIDO X 40 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 87000,
+    "disponible": true
+  },
+  {
+    "id": "1332",
+    "codigo": "1103",
+    "nombre": "MONELLO CANES FILOTES X 1 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 38000,
+    "disponible": true
+  },
+  {
+    "id": "1997",
+    "codigo": "7909436959184",
+    "nombre": "MONELLO GATO ADULTO X 1KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 42000,
+    "disponible": true
+  },
+  {
+    "id": "1331",
+    "codigo": "1091",
+    "nombre": "MONELLO GATOS CASTRADOS X 1 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "1330",
+    "codigo": "1081",
+    "nombre": "MONELLO GATOS FILOTES X 1 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "1493",
+    "codigo": "1098",
+    "nombre": "MONELLO PERROS ADULTOS TRADICIONAL POLLO X 1KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 39000,
+    "disponible": true
+  },
+  {
+    "id": "1494",
+    "codigo": "1104",
+    "nombre": "MONELLO PERROS ADULTOS TRADICIONAL POLLO X 7KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 175000,
+    "disponible": true
+  },
+  {
+    "id": "2494",
+    "codigo": "7909436959632",
+    "nombre": "OLD PRINCE CORDERO Y ARROZ ADULTOS SMALL X 3 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 138000,
+    "disponible": true
+  },
+  {
+    "id": "2266",
+    "codigo": "7909436959448",
+    "nombre": "OVINOMIX 65 ADE X 25 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 322000,
+    "disponible": true
+  },
+  {
+    "id": "976",
+    "codigo": "1275",
+    "nombre": "PROGALO X 5 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "2328",
+    "codigo": "7909436959505",
+    "nombre": "PROMOVIT ADE X 30 ML",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "2129",
+    "codigo": "7909436959316",
+    "nombre": "PROQUIL X 250 ML REG 18788",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 135000,
+    "disponible": true
+  },
+  {
+    "id": "2209",
+    "codigo": "7909436959392",
+    "nombre": "SELECT PERROS ADULTOS MINI X 7 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 290000,
+    "disponible": true
+  },
+  {
+    "id": "1287",
+    "codigo": "1656",
+    "nombre": "SUPER SAL X 25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 185000,
+    "disponible": true
+  },
+  {
+    "id": "1280",
+    "codigo": "1302",
+    "nombre": "SUPERMIX AVES CRECIMIENTO X25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 89000,
+    "disponible": true
+  },
+  {
+    "id": "1279",
+    "codigo": "1590",
+    "nombre": "SUPERMIX AVES POSTURA PONEDORA X25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 89000,
+    "disponible": true
+  },
+  {
+    "id": "1264",
+    "codigo": "1653",
+    "nombre": "SUPERMIX BIOSAL 40 X 30KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 185000,
+    "disponible": true
+  },
+  {
+    "id": "1268",
+    "codigo": "1641",
+    "nombre": "SUPERMIX CERDO CRECIMIENTO X25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 86000,
+    "disponible": true
+  },
+  {
+    "id": "1263",
+    "codigo": "1580",
+    "nombre": "SUPERMIX CERDO REPRODUCTOR LACTACION X25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 92000,
+    "disponible": true
+  },
+  {
+    "id": "1267",
+    "codigo": "1700",
+    "nombre": "SUPERMIX CERDO TERMINADOR X 25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 89000,
+    "disponible": true
+  },
+  {
+    "id": "1260",
+    "codigo": "1615",
+    "nombre": "SUPERMIX DESMAMANTE CAMPO X 25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "1262",
+    "codigo": "1556",
+    "nombre": "SUPERMIX ENGORDE CAMPO X 25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 83000,
+    "disponible": true
+  },
+  {
+    "id": "1259",
+    "codigo": "1529",
+    "nombre": "SUPERMIX EQUINO INTEGRAL X25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 76000,
+    "disponible": true
+  },
+  {
+    "id": "1414",
+    "codigo": "1593",
+    "nombre": "SUPERMIX LECHERA AP x 25 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 79000,
+    "disponible": true
+  },
+  {
+    "id": "1261",
+    "codigo": "1548",
+    "nombre": "SUPERMIX OVINO PLUS 18% X 25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 84000,
+    "disponible": true
+  },
+  {
+    "id": "1278",
+    "codigo": "1665",
+    "nombre": "SUPERMIX PEZ CRECIMIENTO X 25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 153000,
+    "disponible": true
+  },
+  {
+    "id": "1277",
+    "codigo": "1585",
+    "nombre": "SUPERMIX PEZ ENGORDE X25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 135000,
+    "disponible": true
+  },
+  {
+    "id": "1271",
+    "codigo": "1716",
+    "nombre": "SUPERMIX PRONTO DOG X25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 179000,
+    "disponible": true
+  },
+  {
+    "id": "1266",
+    "codigo": "1390",
+    "nombre": "SUPERMIX SAL PROTEICA X 25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 122000,
+    "disponible": true
+  },
+  {
+    "id": "1735",
+    "codigo": "10027369",
+    "nombre": "SUPERMIX TERNERO INICIAL X 25 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": true
+  },
+  {
+    "id": "2329",
+    "codigo": "7909436959506",
+    "nombre": "VITAMINADO PLUS X 100 ML",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 57000,
+    "disponible": true
+  },
+  {
+    "id": "2043",
+    "codigo": "7909436959230",
+    "nombre": "AZUFRE EN POLVO X 500",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 17000,
+    "disponible": false
+  },
+  {
+    "id": "2164",
+    "codigo": "7909436959349",
+    "nombre": "FERRODEX X 20 ML",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 37000,
+    "disponible": false
+  },
+  {
+    "id": "1270",
+    "codigo": "1618",
+    "nombre": "MAIZ MOLIDO X 50 KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": false
+  },
+  {
+    "id": "1468",
+    "codigo": "1327",
+    "nombre": "SUPERMIX AVES UNICO X 25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 87000,
+    "disponible": false
+  },
+  {
+    "id": "1998",
+    "codigo": "7909436959185",
+    "nombre": "SUPERMIX BOVINO REPRODUCTOR X 25KG",
+    "categoria": "NUTRICION ANIMAL",
+    "unidad": "unidad",
+    "precio": 84000,
+    "disponible": false
+  },
+  {
+    "id": "1965",
+    "codigo": "7909436959152",
+    "nombre": "ACEITE TRIANGULO PARA JERINGA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "1095",
+    "codigo": "863",
+    "nombre": "AGUJA DOBLE BISEL",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 5000,
+    "disponible": true
+  },
+  {
+    "id": "1119",
+    "codigo": "1230",
+    "nombre": "AGUJA HOPPNER 12X15",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 3500,
+    "disponible": true
+  },
+  {
+    "id": "1120",
+    "codigo": "1532",
+    "nombre": "AGUJA HOPPNER 12X18",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 3500,
+    "disponible": true
+  },
+  {
+    "id": "1121",
+    "codigo": "886",
+    "nombre": "AGUJA HOPPNER 15X18",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 3500,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1122",
+    "codigo": "1566",
+    "nombre": "AGUJA HOPPNER 25X18",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 3500,
+    "disponible": true
+  },
+  {
+    "id": "1136",
+    "codigo": "1482",
+    "nombre": "AGUJA ROSADA CORTA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 1000,
+    "disponible": true
+  },
+  {
+    "id": "1135",
+    "codigo": "1598",
+    "nombre": "AGUJA ROSADA LARGA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 1000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1924",
+    "codigo": "10027553",
+    "nombre": "ALGODON X 100GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "2340",
+    "codigo": "7909436959516",
+    "nombre": "AMINOACIDOS ALE-BET X 1 LT",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 208000,
+    "disponible": true
+  },
+  {
+    "id": "1904",
+    "codigo": "10027533",
+    "nombre": "ANARTRITICO CHINFIELD X 100ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 170000,
+    "disponible": true
+  },
+  {
+    "id": "1141",
+    "codigo": "940",
+    "nombre": "APLICADOR SELLADOR BÁSICO",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "2274",
+    "codigo": "7909436959455",
+    "nombre": "APLICADOR SELLADOR SIN RETORNO",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 39000,
+    "disponible": true
+  },
+  {
+    "id": "1688",
+    "codigo": "792",
+    "nombre": "ASPARTATO 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "2255",
+    "codigo": "7909436959438",
+    "nombre": "AZUL DE METILENO X 30 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1156",
+    "codigo": "1324",
+    "nombre": "B12 CHINFIELD X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1740",
+    "codigo": "10027374",
+    "nombre": "BACTROVET PASTA X 455 GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 340000,
+    "disponible": true
+  },
+  {
+    "id": "1739",
+    "codigo": "10027373",
+    "nombre": "BACTROVET PLATA AEROSOL X 260 GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "1154",
+    "codigo": "1678",
+    "nombre": "BARRO EQUINO SJ X 1 KG",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 67000,
+    "disponible": true
+  },
+  {
+    "id": "1938",
+    "codigo": "7909436959129",
+    "nombre": "BATACAS X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 125000,
+    "disponible": true
+  },
+  {
+    "id": "1640",
+    "codigo": "727",
+    "nombre": "BENZOATO DE ESTRADIOL VON FRANKEN X 100ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 93000,
+    "disponible": true
+  },
+  {
+    "id": "2398",
+    "codigo": "7909436959570",
+    "nombre": "BERTAC LATA 1L REG 15575",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 193000,
+    "disponible": true
+  },
+  {
+    "id": "1712",
+    "codigo": "10027346",
+    "nombre": "BERTAC X 500ML REG 15575",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 108000,
+    "disponible": true
+  },
+  {
+    "id": "1030",
+    "codigo": "1086",
+    "nombre": "BIFETACEL X 250 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "867",
+    "codigo": "534",
+    "nombre": "BIOMISOL GOTAS X 15 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1177",
+    "codigo": "1668",
+    "nombre": "BONLAM X 1 L",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 360000,
+    "disponible": true
+  },
+  {
+    "id": "1034",
+    "codigo": "960",
+    "nombre": "BOROGLUCONATO DE CALCIO X 500 ML REG 3393",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "2229",
+    "codigo": "7909436959412",
+    "nombre": "BOVECTO POUR-ON X 1 L",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 190000,
+    "disponible": true
+  },
+  {
+    "id": "1292",
+    "codigo": "1049",
+    "nombre": "BOVISAN TOTAL X 100 ML (20 DODSIS)",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 140000,
+    "disponible": true
+  },
+  {
+    "id": "1950",
+    "codigo": "7909436959141",
+    "nombre": "BRAVECTO 10 - 20 KG",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "2055",
+    "codigo": "7909436959242",
+    "nombre": "CACIQUE X 950 GR REG 5606",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 295000,
+    "disponible": true
+  },
+  {
+    "id": "1727",
+    "codigo": "10027361",
+    "nombre": "CARBUSAN X 100 ML (50 DOSIS)",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "1162",
+    "codigo": "1677",
+    "nombre": "CARDIOTONICO CUME X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "2216",
+    "codigo": "7909436959399",
+    "nombre": "CIDENTAL UNGUENTO X 250 GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 90000,
+    "disponible": true
+  },
+  {
+    "id": "990",
+    "codigo": "1584",
+    "nombre": "CIDENTAL X 250 ML REG 16938",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "2249",
+    "codigo": "7909436959432",
+    "nombre": "CLOSTRISAN X 100 ML (25 DOSIS)",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "2499",
+    "codigo": "7909436959637",
+    "nombre": "COMBIO B 2000 REG 11724",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "2339",
+    "codigo": "7909436959515",
+    "nombre": "COMPLEJO B-8 INY. X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 182000,
+    "disponible": true
+  },
+  {
+    "id": "2367",
+    "codigo": "7909436959541",
+    "nombre": "COOPER FARVIG N.F. X 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 138000,
+    "disponible": true
+  },
+  {
+    "id": "1146",
+    "codigo": "1351",
+    "nombre": "CREMA DE ORDEÑE OVER X 500 GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "1935",
+    "codigo": "7909436959126",
+    "nombre": "CREOLINA BE X 1 L",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": true
+  },
+  {
+    "id": "1674",
+    "codigo": "778",
+    "nombre": "CUPRHORMONE 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 120000,
+    "disponible": true
+  },
+  {
+    "id": "2094",
+    "codigo": "7909436959281",
+    "nombre": "CURAPEZUÑAS OVER X 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 78000,
+    "disponible": true
+  },
+  {
+    "id": "1941",
+    "codigo": "7909436959132",
+    "nombre": "DECTOMAX X 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 572000,
+    "disponible": true
+  },
+  {
+    "id": "1451",
+    "codigo": "851",
+    "nombre": "DECTOMAX X 50ML REG 4348",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 126000,
+    "disponible": true
+  },
+  {
+    "id": "836",
+    "codigo": "570",
+    "nombre": "DESALGINA X 100ML REG 3567",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 39000,
+    "disponible": true
+  },
+  {
+    "id": "837",
+    "codigo": "572",
+    "nombre": "DEXAGAL X 100 ML REG 3626",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "1642",
+    "codigo": "729",
+    "nombre": "DEXTROGENOL X 100ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 358000,
+    "disponible": true
+  },
+  {
+    "id": "2014",
+    "codigo": "7909436959201",
+    "nombre": "DEXTROGENOL X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 179000,
+    "disponible": true
+  },
+  {
+    "id": "833",
+    "codigo": "573",
+    "nombre": "DICLOFENACO X 50 ML REG 15238",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 46000,
+    "disponible": true
+  },
+  {
+    "id": "1987",
+    "codigo": "7909436959174",
+    "nombre": "DICLOTRIL 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 120000,
+    "disponible": true
+  },
+  {
+    "id": "2034",
+    "codigo": "7909436959221",
+    "nombre": "DICLOVAN X 1 L REG 3388",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 233000,
+    "disponible": true
+  },
+  {
+    "id": "814",
+    "codigo": "574",
+    "nombre": "DICLOVAN X 100 ML REG 3388",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 27000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "2452",
+    "codigo": "7909436959616",
+    "nombre": "DICLOVAN X 500 ML REG 3388",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 109000,
+    "disponible": true
+  },
+  {
+    "id": "2035",
+    "codigo": "7909436959222",
+    "nombre": "DICLOVET X 50 ML REG 9932",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "1742",
+    "codigo": "10027376",
+    "nombre": "DIMIDOCARBO X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 135000,
+    "disponible": true
+  },
+  {
+    "id": "1045",
+    "codigo": "1035",
+    "nombre": "DIPIRONA OVER X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "1639",
+    "codigo": "726",
+    "nombre": "DISPOCEL MONOUSO X 10U VON FRANKEN",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 257000,
+    "disponible": true
+  },
+  {
+    "id": "2476",
+    "codigo": "7909436959623",
+    "nombre": "DISPOSITIVO PRIMER X 10 UNIDADES REG 20088",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 230000,
+    "disponible": true
+  },
+  {
+    "id": "1645",
+    "codigo": "732",
+    "nombre": "DIUREVET X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "2477",
+    "codigo": "7909436959622",
+    "nombre": "DORAGOLD 1% X 500 ML REG 28846",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 395000,
+    "disponible": true
+  },
+  {
+    "id": "1964",
+    "codigo": "7909436959151",
+    "nombre": "DORAMAX PLUS PASTA X 30 GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "2327",
+    "codigo": "7909436959504",
+    "nombre": "DYNAMIDE X 30 UNID",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 190000,
+    "disponible": true
+  },
+  {
+    "id": "1193",
+    "codigo": "1011",
+    "nombre": "ECOMIX ESCALA GRADUADA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 95000,
+    "disponible": true
+  },
+  {
+    "id": "2400",
+    "codigo": "7909436959572",
+    "nombre": "ECTONIL POUR-ON 1L REG 29545",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 97000,
+    "disponible": true
+  },
+  {
+    "id": "1164",
+    "codigo": "1147",
+    "nombre": "ELETROLITICO VETNIL X 650 GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": true
+  },
+  {
+    "id": "2017",
+    "codigo": "7909436959204",
+    "nombre": "ELEVAL OVINOS X 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 115000,
+    "disponible": true
+  },
+  {
+    "id": "2502",
+    "codigo": "7909436959642",
+    "nombre": "ENDECTOX X 500 ML REG 10934",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 167000,
+    "disponible": true
+  },
+  {
+    "id": "2341",
+    "codigo": "7909436959517",
+    "nombre": "ENERGIZANTE ALE-BET X 250 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 258000,
+    "disponible": true
+  },
+  {
+    "id": "1677",
+    "codigo": "781",
+    "nombre": "ENERGOCIMOL X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 90000,
+    "disponible": true
+  },
+  {
+    "id": "1992",
+    "codigo": "7909436959179",
+    "nombre": "EPMOX 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 398000,
+    "disponible": true
+  },
+  {
+    "id": "1681",
+    "codigo": "785",
+    "nombre": "EQUICISTAN X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 90000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1128",
+    "codigo": "1502",
+    "nombre": "EQUIPO DE INFUSION",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 10000,
+    "disponible": true
+  },
+  {
+    "id": "2239",
+    "codigo": "7909436959422",
+    "nombre": "ESTRON X 60 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 115000,
+    "disponible": true
+  },
+  {
+    "id": "2323",
+    "codigo": "7909436959500",
+    "nombre": "EX POIS X 10 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 120000,
+    "disponible": true
+  },
+  {
+    "id": "1041",
+    "codigo": "1624",
+    "nombre": "EXTRACTO DE HIGADO X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "831",
+    "codigo": "581",
+    "nombre": "EXTRACTO DE HIGADO X 250 ML REG 3394",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 53000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "2365",
+    "codigo": "7909436959542",
+    "nombre": "FARVIGSEL X 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 198000,
+    "disponible": true
+  },
+  {
+    "id": "2444",
+    "codigo": "7909436959608",
+    "nombre": "FEBENLASCA 10% X 1 L REG 10335",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 148000,
+    "disponible": true
+  },
+  {
+    "id": "1026",
+    "codigo": "854",
+    "nombre": "FEMBAC X 200 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "868",
+    "codigo": "582",
+    "nombre": "FINESTROL X 5 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": true
+  },
+  {
+    "id": "992",
+    "codigo": "838",
+    "nombre": "FIPECTO X 1 L REG 8479",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 90000,
+    "disponible": true
+  },
+  {
+    "id": "1746",
+    "codigo": "10027380",
+    "nombre": "FIPECTO X 250 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "1049",
+    "codigo": "1682",
+    "nombre": "FLOGIDEM X 10 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1592",
+    "codigo": "694",
+    "nombre": "FLUAMAX X 1 L",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 280000,
+    "disponible": true
+  },
+  {
+    "id": "1044",
+    "codigo": "1312",
+    "nombre": "FLUMEG X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 145000,
+    "disponible": true
+  },
+  {
+    "id": "2501",
+    "codigo": "7909436959641",
+    "nombre": "FLUNIMIN X 10 ML REG 13376",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 12500,
+    "disponible": true
+  },
+  {
+    "id": "1988",
+    "codigo": "7909436959175",
+    "nombre": "FRIGOBOI X 1 L",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 125000,
+    "disponible": true
+  },
+  {
+    "id": "2451",
+    "codigo": "7909436959615",
+    "nombre": "FUNGIBAC X 1 L REG 15769",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 96000,
+    "disponible": true
+  },
+  {
+    "id": "1046",
+    "codigo": "860",
+    "nombre": "GALERFIN X 20 ML REG 3711",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1043",
+    "codigo": "1576",
+    "nombre": "GALMEVIT B12 X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1157",
+    "codigo": "1215",
+    "nombre": "GASINT X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": true
+  },
+  {
+    "id": "1963",
+    "codigo": "7909436959150",
+    "nombre": "GEMICIN 100 X 100ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 135000,
+    "disponible": true
+  },
+  {
+    "id": "1070",
+    "codigo": "1414",
+    "nombre": "GEMICIN SPRAY X 250 ML REG 20135",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "1068",
+    "codigo": "1571",
+    "nombre": "GENTAVET COLIRIO SPRAY X 150 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "1118",
+    "codigo": "915",
+    "nombre": "GESTAR X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 90000,
+    "disponible": true
+  },
+  {
+    "id": "1913",
+    "codigo": "10027542",
+    "nombre": "GLYPONDIN 4 X 250 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 298000,
+    "disponible": true
+  },
+  {
+    "id": "2238",
+    "codigo": "7909436959421",
+    "nombre": "GORDURANT PLUS X 100 ML REG 4422",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "1575",
+    "codigo": "1554",
+    "nombre": "GORDURANT PLUS X 250ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 83000,
+    "disponible": true
+  },
+  {
+    "id": "1378",
+    "codigo": "1074",
+    "nombre": "GORDURANT X 500ML REG 4054",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": true
+  },
+  {
+    "id": "1377",
+    "codigo": "1213",
+    "nombre": "GUANTE DE EXAMINACION X UND",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 1000,
+    "disponible": true
+  },
+  {
+    "id": "1056",
+    "codigo": "874",
+    "nombre": "GUANTE DE PROCEDIMIENTO GRANDE X CAJA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "1055",
+    "codigo": "1173",
+    "nombre": "GUANTE DE PROCEDIMIENTO MEDIANO X CAJA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "1054",
+    "codigo": "870",
+    "nombre": "GUANTE DE PROCEDIMIENTO PEQUEÑO X CAJA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "2252",
+    "codigo": "7909436959435",
+    "nombre": "GUANTE INSEMINACION CAJA X 150 U.",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 260000,
+    "disponible": true
+  },
+  {
+    "id": "1112",
+    "codigo": "1625",
+    "nombre": "GUANTE INSEMINACION X UNID",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 3000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "2432",
+    "codigo": "7909436959598",
+    "nombre": "HAUPTNER JUEGO DE GOMAS",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 52000,
+    "disponible": true
+  },
+  {
+    "id": "1498",
+    "codigo": "944",
+    "nombre": "HEMATOVER PLUS X 250ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 215000,
+    "disponible": true
+  },
+  {
+    "id": "1147",
+    "codigo": "1633",
+    "nombre": "HEMOTONICO B12 X 1,5 L REG 3544",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 93000,
+    "disponible": true
+  },
+  {
+    "id": "1152",
+    "codigo": "1661",
+    "nombre": "HEMOTONICO B12 X 250 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "1050",
+    "codigo": "1645",
+    "nombre": "HEMOVET X 50 ML REG 9940",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": true
+  },
+  {
+    "id": "1148",
+    "codigo": "1568",
+    "nombre": "HEPATO ORAL SJ X 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 58000,
+    "disponible": true
+  },
+  {
+    "id": "1974",
+    "codigo": "7909436959161",
+    "nombre": "HEPAVIT X 10 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 22000,
+    "disponible": true
+  },
+  {
+    "id": "1155",
+    "codigo": "1577",
+    "nombre": "HEPTOFER B COMPUESTO X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "1196",
+    "codigo": "1012",
+    "nombre": "HOPPNER ADAPTADOR LUER LOCK",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": true
+  },
+  {
+    "id": "1197",
+    "codigo": "1007",
+    "nombre": "HOPPNER APOYA Y AJUSTA EMBOLO",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "1206",
+    "codigo": "844",
+    "nombre": "HOPPNER BOQUILLA 022",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "1207",
+    "codigo": "887",
+    "nombre": "HOPPNER ENCOSTO",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": true
+  },
+  {
+    "id": "1213",
+    "codigo": "905",
+    "nombre": "HOPPNER ESCALA GRADUADORA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "1208",
+    "codigo": "896",
+    "nombre": "HOPPNER GATILLO",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "1212",
+    "codigo": "1080",
+    "nombre": "HOPPNER JUEGO DE GOMAS",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 52000,
+    "disponible": true
+  },
+  {
+    "id": "1209",
+    "codigo": "937",
+    "nombre": "HOPPNER PERNO DOSIS",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "1210",
+    "codigo": "906",
+    "nombre": "HOPPNER PLACA DOSIS",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "1211",
+    "codigo": "979",
+    "nombre": "HOPPNER REGULADOR DE DOSIS",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "2449",
+    "codigo": "7909436959613",
+    "nombre": "IMPACTO OUROFINO X 100 ML REG 21041",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 49000,
+    "disponible": true
+  },
+  {
+    "id": "2448",
+    "codigo": "7909436959612",
+    "nombre": "IMPACTO OUROFINO X 25 ML REG 21041",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": true
+  },
+  {
+    "id": "2416",
+    "codigo": "7909436959582",
+    "nombre": "IODOPOVIDONA 10% X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 26000,
+    "disponible": true
+  },
+  {
+    "id": "811",
+    "codigo": "596",
+    "nombre": "IRONDEL PLUS X 250 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 160000,
+    "disponible": true
+  },
+  {
+    "id": "1078",
+    "codigo": "1683",
+    "nombre": "IRONDEL PLUS X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 52000,
+    "disponible": true
+  },
+  {
+    "id": "2496",
+    "codigo": "7909436959634",
+    "nombre": "IVER LA X 500 ML REG SENACSA 8156",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 148000,
+    "disponible": true
+  },
+  {
+    "id": "2396",
+    "codigo": "7909436959568",
+    "nombre": "IVERM 1% X 200 ML REG 4506",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 48000,
+    "disponible": true
+  },
+  {
+    "id": "2474",
+    "codigo": "7909436959620",
+    "nombre": "IVERM 1% X 50 ML REG 4506",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 19000,
+    "disponible": true
+  },
+  {
+    "id": "2322",
+    "codigo": "7909436959499",
+    "nombre": "IVERM LA 200 CC",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 43000,
+    "disponible": true
+  },
+  {
+    "id": "1816",
+    "codigo": "10027448",
+    "nombre": "IVERM LA X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "984",
+    "codigo": "1686",
+    "nombre": "IVERMIC ADE X 250 ML REG 25319",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 95000,
+    "disponible": true
+  },
+  {
+    "id": "988",
+    "codigo": "1617",
+    "nombre": "IVERMIC ADE X 50 ML REG 25319",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "819",
+    "codigo": "599",
+    "nombre": "IVOMEC X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "2431",
+    "codigo": "7909436959597",
+    "nombre": "JERINGA ECOMIX PISTOLA X 50 CC",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 430000,
+    "disponible": true
+  },
+  {
+    "id": "1134",
+    "codigo": "821",
+    "nombre": "JERINGA FAZFORT X 25 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1130",
+    "codigo": "1599",
+    "nombre": "JERINGA X 10 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 2500,
+    "disponible": true
+  },
+  {
+    "id": "1129",
+    "codigo": "1546",
+    "nombre": "JERINGA X 20ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 3000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1132",
+    "codigo": "1579",
+    "nombre": "JERINGA X 3 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 2000,
+    "disponible": true
+  },
+  {
+    "id": "1131",
+    "codigo": "972",
+    "nombre": "JERINGA X 5 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 2500,
+    "disponible": true
+  },
+  {
+    "id": "1133",
+    "codigo": "1383",
+    "nombre": "JERINGA X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 7000,
+    "disponible": true
+  },
+  {
+    "id": "1758",
+    "codigo": "10027391",
+    "nombre": "JERINGA X 60ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 5000,
+    "disponible": true
+  },
+  {
+    "id": "1707",
+    "codigo": "10027341",
+    "nombre": "JUEGO DE GOMA FIX",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "2013",
+    "codigo": "7909436959200",
+    "nombre": "KILL AG PLATA X 440 ML REG 9853",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 43000,
+    "disponible": true
+  },
+  {
+    "id": "1347",
+    "codigo": "1261",
+    "nombre": "KRUUSE JERINGA PARA PASTILLAS",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "1218",
+    "codigo": "989",
+    "nombre": "KRUUSE JUEGO DE GOMA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "1367",
+    "codigo": "809",
+    "nombre": "KRUUSE PINZA MOSQUITO",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 100000,
+    "disponible": true
+  },
+  {
+    "id": "1217",
+    "codigo": "914",
+    "nombre": "KRUUSE RESORTE MANGO",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "1195",
+    "codigo": "1013",
+    "nombre": "KRUUSE VARILLA INTERNA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "1116",
+    "codigo": "1043",
+    "nombre": "LAMINA DE BISTURI Nº24",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 2000,
+    "disponible": true
+  },
+  {
+    "id": "1167",
+    "codigo": "1087",
+    "nombre": "LARVITEX POMADA X 100 GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "1163",
+    "codigo": "966",
+    "nombre": "LAYOCAL PLUS X 500 ML REG 4883",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 87000,
+    "disponible": true
+  },
+  {
+    "id": "2330",
+    "codigo": "7909436959507",
+    "nombre": "LHIFLOXACINA PLUS T X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 86000,
+    "disponible": true
+  },
+  {
+    "id": "1051",
+    "codigo": "1402",
+    "nombre": "LIDOCAINA OVER X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "1673",
+    "codigo": "777",
+    "nombre": "MAGNECAL PLUS ZING X 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 150000,
+    "disponible": true
+  },
+  {
+    "id": "1153",
+    "codigo": "1680",
+    "nombre": "MASAJE BLANCO SJ X 500 GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "812",
+    "codigo": "610",
+    "nombre": "MATABICHERA ZOETIS X 500 ML REG 11759",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 29000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1085",
+    "codigo": "1715",
+    "nombre": "MERCEPTON X 100 ML REG 12600",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 96000,
+    "disponible": true
+  },
+  {
+    "id": "1168",
+    "codigo": "1559",
+    "nombre": "MICROTEL X 250 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": true
+  },
+  {
+    "id": "1646",
+    "codigo": "733",
+    "nombre": "MULTICALCIO REFORZADO X 1.5 KG",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 175000,
+    "disponible": true
+  },
+  {
+    "id": "2503",
+    "codigo": "7909436959639",
+    "nombre": "NEOMOXI X 1 OVULO REG 14821",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 3500,
+    "disponible": true
+  },
+  {
+    "id": "1678",
+    "codigo": "782",
+    "nombre": "NEURIN FOSFATO X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "870",
+    "codigo": "615",
+    "nombre": "NEXGARD SPECTRA 15.1 A 30 KG",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 95000,
+    "disponible": true
+  },
+  {
+    "id": "824",
+    "codigo": "616",
+    "nombre": "NEXGARD SPECTRA 3.6 A 7.5 KG",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 70000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "871",
+    "codigo": "617",
+    "nombre": "NEXGARD SPECTRA 30 A 60 KG",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 130000,
+    "disponible": true
+  },
+  {
+    "id": "823",
+    "codigo": "618",
+    "nombre": "NEXGARD SPECTRA 7.6 A 15 KG",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "2450",
+    "codigo": "7909436959614",
+    "nombre": "NOKALT X 40 ML REG 27431",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 27000,
+    "disponible": true
+  },
+  {
+    "id": "1293",
+    "codigo": "1048",
+    "nombre": "NOVORMON 5000 U.I. ZOETIS REG 8049",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 330000,
+    "disponible": true
+  },
+  {
+    "id": "2504",
+    "codigo": "7909436959640",
+    "nombre": "OHM X21 COMPRIMIDOS",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 161000,
+    "disponible": true
+  },
+  {
+    "id": "1032",
+    "codigo": "1685",
+    "nombre": "OLI-VIT SE X 250 ML REG 5077",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 76000,
+    "disponible": true
+  },
+  {
+    "id": "828",
+    "codigo": "621",
+    "nombre": "OLI-VIT SE X 500 ML REG 5077",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 125000,
+    "disponible": true
+  },
+  {
+    "id": "2337",
+    "codigo": "7909436959513",
+    "nombre": "OLIVITASAN PLUS X 250 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 198000,
+    "disponible": true
+  },
+  {
+    "id": "2338",
+    "codigo": "7909436959514",
+    "nombre": "OLIVITASAN X 300 CC",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 126000,
+    "disponible": true
+  },
+  {
+    "id": "2114",
+    "codigo": "7909436959301",
+    "nombre": "OLIVITASAN X 500 ML REG 2779",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 195000,
+    "disponible": true
+  },
+  {
+    "id": "1081",
+    "codigo": "1368",
+    "nombre": "OVERBIOTIC X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "2247",
+    "codigo": "7909436959430",
+    "nombre": "OVERMECTINA EQUINOS X 10 GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "1149",
+    "codigo": "1570",
+    "nombre": "OXIGENADOR ORAL X 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 43000,
+    "disponible": true
+  },
+  {
+    "id": "830",
+    "codigo": "622",
+    "nombre": "OXIMED PLUS X 250 ML REG 3399",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 79000,
+    "disponible": true
+  },
+  {
+    "id": "1071",
+    "codigo": "1684",
+    "nombre": "OXIMED PLUS X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1125",
+    "codigo": "1365",
+    "nombre": "OXITETRACICLINA VIT X 100 GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 22000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1052",
+    "codigo": "1156",
+    "nombre": "OXITOCIN X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1779",
+    "codigo": "10027411",
+    "nombre": "OXITOCINA OVER X 100ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "1910",
+    "codigo": "10027539",
+    "nombre": "PALETA PARA TEST DE MASTITIS",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "816",
+    "codigo": "625",
+    "nombre": "PENTAGAL REFORZADO 12.000.000",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 38000,
+    "disponible": true
+  },
+  {
+    "id": "834",
+    "codigo": "626",
+    "nombre": "PENTAGAL REFORZADO 6.000.000",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 24000,
+    "disponible": true
+  },
+  {
+    "id": "2187",
+    "codigo": "7909436959372",
+    "nombre": "PHENODRAL X 15 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "1047",
+    "codigo": "1567",
+    "nombre": "PLACENTINA X 5 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "2356",
+    "codigo": "7909436959531",
+    "nombre": "POUR ON THION C 15% X 1 LT",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 245000,
+    "disponible": true
+  },
+  {
+    "id": "1179",
+    "codigo": "984",
+    "nombre": "PRIMOR ADAPTADOR LUER LOCK",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "1180",
+    "codigo": "1006",
+    "nombre": "PRIMOR APOYA Y AJUSTA EMBOLO",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "1181",
+    "codigo": "990",
+    "nombre": "PRIMOR CAMISA METALICA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "1182",
+    "codigo": "996",
+    "nombre": "PRIMOR CANULA BUCAL CORTA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 72000,
+    "disponible": true
+  },
+  {
+    "id": "1183",
+    "codigo": "1001",
+    "nombre": "PRIMOR CANULA BUCAL LARGA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "1184",
+    "codigo": "992",
+    "nombre": "PRIMOR DOSIFICADOR COMPLETO",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "1185",
+    "codigo": "991",
+    "nombre": "PRIMOR ESCALA GRADUADA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 70000,
+    "disponible": true
+  },
+  {
+    "id": "1186",
+    "codigo": "998",
+    "nombre": "PRIMOR GATILLO COMPLETO",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "1187",
+    "codigo": "1342",
+    "nombre": "PRIMOR JUEGO DE GOMA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "1189",
+    "codigo": "993",
+    "nombre": "PRIMOR RESORTE MANGO",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1190",
+    "codigo": "1125",
+    "nombre": "PRIMOR TUBO ACRILICO",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "1191",
+    "codigo": "1313",
+    "nombre": "PRIMOR TUBO DE PLASTICO CON ROSCA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 49000,
+    "disponible": true
+  },
+  {
+    "id": "1192",
+    "codigo": "974",
+    "nombre": "PRIMOR VARILLA INTERNA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 50000,
+    "disponible": true
+  },
+  {
+    "id": "1991",
+    "codigo": "7909436959178",
+    "nombre": "PROGECIO PROGESTERONA X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 280000,
+    "disponible": true
+  },
+  {
+    "id": "1117",
+    "codigo": "1163",
+    "nombre": "PROSTAL X 20 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 90000,
+    "disponible": true
+  },
+  {
+    "id": "1142",
+    "codigo": "977",
+    "nombre": "PROTECTOR TERMICO CELESTE",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "869",
+    "codigo": "627",
+    "nombre": "PULGAFIN SHAMPOO X 300 ML REG SENACSA 6185",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 22000,
+    "disponible": true
+  },
+  {
+    "id": "1291",
+    "codigo": "1042",
+    "nombre": "RABATVAC X 50 DOSIS REG 8516",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 145000,
+    "disponible": true
+  },
+  {
+    "id": "2067",
+    "codigo": "7909436959254",
+    "nombre": "RADIK GEL MATA HORMIGAS X 10 GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 27000,
+    "disponible": true
+  },
+  {
+    "id": "1027",
+    "codigo": "1669",
+    "nombre": "RAIDER PLUS X 1 L",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 380000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1695",
+    "codigo": "1717",
+    "nombre": "REPARO DE GOMA FIX",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "1714",
+    "codigo": "10027348",
+    "nombre": "SHAMPOO PARA CABALLO X 1 LITRO",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "2399",
+    "codigo": "7909436959571",
+    "nombre": "SILVERBAC 500ML REG 29366",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 57000,
+    "disponible": true
+  },
+  {
+    "id": "1527",
+    "codigo": "1118",
+    "nombre": "SIMCRO CINTURON PARA JERINGA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 120000,
+    "disponible": true
+  },
+  {
+    "id": "1526",
+    "codigo": "957",
+    "nombre": "SIMCRO PROTECTOR TERMICO GRANDE",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "2495",
+    "codigo": "7909436959631",
+    "nombre": "SOFT CARE PROPICALM SHAMPOO X 300 ML REG SENACSA 17947",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 161000,
+    "disponible": true
+  },
+  {
+    "id": "1114",
+    "codigo": "1387",
+    "nombre": "SOLUCION FISIOLOGICA X 1 L",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": true
+  },
+  {
+    "id": "2395",
+    "codigo": "7909436959567",
+    "nombre": "SUERO GALMEVIT X 500 ML REG 6892",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 33000,
+    "disponible": true
+  },
+  {
+    "id": "2000",
+    "codigo": "7909436959187",
+    "nombre": "SUERO GLUCOSADO X 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1158",
+    "codigo": "982",
+    "nombre": "SUIFERRO FUERTE X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 98000,
+    "disponible": true
+  },
+  {
+    "id": "1079",
+    "codigo": "1600",
+    "nombre": "SULFATROP X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 69000,
+    "disponible": true
+  },
+  {
+    "id": "1080",
+    "codigo": "1573",
+    "nombre": "SULFATROP X 20 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 22000,
+    "disponible": true
+  },
+  {
+    "id": "872",
+    "codigo": "634",
+    "nombre": "TALCO PULGAFIN X 100 GR REG SENACSA 2483",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1989",
+    "codigo": "7909436959176",
+    "nombre": "TERRACAM PLUS 50 ML REG 27369",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "1077",
+    "codigo": "1265",
+    "nombre": "TERRAMICINA LA X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 115000,
+    "disponible": true
+  },
+  {
+    "id": "1075",
+    "codigo": "1300",
+    "nombre": "TERRAMICINA X 250 ML REG 2870",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 170000,
+    "disponible": true
+  },
+  {
+    "id": "1076",
+    "codigo": "1594",
+    "nombre": "TERRAMICINA X 50 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 60000,
+    "disponible": true
+  },
+  {
+    "id": "1124",
+    "codigo": "1539",
+    "nombre": "THUYA AVICOLA X 20 ML REG 19453",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 25000,
+    "disponible": true
+  },
+  {
+    "id": "1084",
+    "codigo": "1654",
+    "nombre": "TOXOHEPAT X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "1635",
+    "codigo": "722",
+    "nombre": "TRISTESAN X 100 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "1323",
+    "codigo": "1079",
+    "nombre": "TUBO DE VIDRIO HOPPNER",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "2063",
+    "codigo": "7909436959250",
+    "nombre": "VACUNA CLOSTRIDIAL 10P X 120 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 198000,
+    "disponible": true
+  },
+  {
+    "id": "2019",
+    "codigo": "7909436959206",
+    "nombre": "VACUNA CLOSTRIDIAL 10P X 50 ML REG 1483",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 75000,
+    "disponible": true
+  },
+  {
+    "id": "2355",
+    "codigo": "7909436959569",
+    "nombre": "VACUNA CONTENDOR 5 EQUINOS X 1 DOSIS",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 180000,
+    "disponible": true
+  },
+  {
+    "id": "2275",
+    "codigo": "7909436959456",
+    "nombre": "VACUNA ENTERO PLUS 7 X 250 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 315000,
+    "disponible": true
+  },
+  {
+    "id": "2168",
+    "codigo": "7909436959353",
+    "nombre": "VACUNA RABIA PARA PERROS",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1301",
+    "codigo": "1078",
+    "nombre": "VACUNA SEXTUPLE CANINA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "1113",
+    "codigo": "1592",
+    "nombre": "VAINAS PARA INSEMINACION X UNID",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 2000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1145",
+    "codigo": "1569",
+    "nombre": "VALVERMISOL PLUS X 30 GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "2198",
+    "codigo": "7909436959381",
+    "nombre": "VALVERMISOL X 30 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "2417",
+    "codigo": "7909436959583",
+    "nombre": "VASELINA LIQUIDA X 250 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 23000,
+    "disponible": true
+  },
+  {
+    "id": "829",
+    "codigo": "641",
+    "nombre": "VERRUGAL PLUS X 30 ML REG 11129",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 29000,
+    "disponible": true
+  },
+  {
+    "id": "1123",
+    "codigo": "1306",
+    "nombre": "VITAMINAS Y MINERALES X 100 GR REG 6520",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "1214",
+    "codigo": "986",
+    "nombre": "WALMUR RESORTE DE UÑA P/ JERINGA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 20000,
+    "disponible": true
+  },
+  {
+    "id": "1215",
+    "codigo": "987",
+    "nombre": "WALMUR TORNILLO DE UÑA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 18000,
+    "disponible": true
+  },
+  {
+    "id": "1216",
+    "codigo": "913",
+    "nombre": "WALMUR UÑA IMPULSORA",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "2028",
+    "codigo": "7909436959215",
+    "nombre": "WEIZUR INTRASEC X 8GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 13000,
+    "disponible": true
+  },
+  {
+    "id": "1597",
+    "codigo": "699",
+    "nombre": "WEIZUR MASTIZUR X 8 GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 11000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "2253",
+    "codigo": "7909436959436",
+    "nombre": "WEIZUR ULTRASEAL X 4GR",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 12000,
+    "disponible": true
+  },
+  {
+    "id": "1035",
+    "codigo": "1152",
+    "nombre": "YODACALCIO B12 X 250 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 95000,
+    "disponible": true
+  },
+  {
+    "id": "1033",
+    "codigo": "1702",
+    "nombre": "BIOXAN X 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 48000,
+    "disponible": false
+  },
+  {
+    "id": "1289",
+    "codigo": "1369",
+    "nombre": "CLOSTRISAN 11 X 100 ML (20 DOSIS)",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": false
+  },
+  {
+    "id": "1745",
+    "codigo": "10027379",
+    "nombre": "CLOSTRISAN 11 X 250ML (50 DOSIS)",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 160000,
+    "disponible": false
+  },
+  {
+    "id": "1984",
+    "codigo": "7909436959171",
+    "nombre": "IVERMECTINA 1% X JA X 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": false
+  },
+  {
+    "id": "2200",
+    "codigo": "7909436959383",
+    "nombre": "IVERMIC ADE X 500 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 160000,
+    "disponible": false
+  },
+  {
+    "id": "1072",
+    "codigo": "1419",
+    "nombre": "TRIFECT FORTE X 50 ML REG 5472",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 89000,
+    "disponible": false
+  },
+  {
+    "id": "2225",
+    "codigo": "7909436959408",
+    "nombre": "VACUNA LEPTO 8 X 250 ML",
+    "categoria": "SANIDAD ANIMAL",
+    "unidad": "unidad",
+    "precio": 175000,
+    "disponible": false
+  },
+  {
+    "id": "1376",
+    "codigo": "1029",
+    "nombre": "APLICADOR DE DISPOSITIVO",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 55000,
+    "disponible": true
+  },
+  {
+    "id": "2086",
+    "codigo": "7909436959273",
+    "nombre": "BIO CLIN GRASERAS X 70 GR",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "2087",
+    "codigo": "7909436959274",
+    "nombre": "BIO CLIN POZO NEGROS X 70 GR",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "809",
+    "codigo": "557",
+    "nombre": "CADENA SAN RAFAEL",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 30000,
+    "disponible": true
+  },
+  {
+    "id": "978",
+    "codigo": "1442",
+    "nombre": "COMEDERO PARA PERRO Nº 4",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "1372",
+    "codigo": "1015",
+    "nombre": "COOL CARE PLUS SPRAY X 439GR",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 140000,
+    "disponible": true
+  },
+  {
+    "id": "1356",
+    "codigo": "985",
+    "nombre": "CUCHILLO DAGGER MADERA",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 320000,
+    "disponible": true
+  },
+  {
+    "id": "1370",
+    "codigo": "947",
+    "nombre": "CUCHILO FACON GRANDE",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 450000,
+    "disponible": true
+  },
+  {
+    "id": "2089",
+    "codigo": "7909436959276",
+    "nombre": "FIPROFENO X 60",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 56000,
+    "disponible": true
+  },
+  {
+    "id": "1550",
+    "codigo": "1299",
+    "nombre": "GATILLO FIX",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "1361",
+    "codigo": "1257",
+    "nombre": "GOMA ELASTRADORA HAUPTNER",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 1500,
+    "disponible": true
+  },
+  {
+    "id": "1092",
+    "codigo": "849",
+    "nombre": "GOMA PARA CABELLO EQUINO",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 65000,
+    "disponible": true
+  },
+  {
+    "id": "2117",
+    "codigo": "7909436959304",
+    "nombre": "IVERTON 3.5% LA X 500ML REG 15277",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 278000,
+    "disponible": true
+  },
+  {
+    "id": "1344",
+    "codigo": "814",
+    "nombre": "JOHN DEERE DESENGRASANTE MULTIUSO",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 45000,
+    "disponible": true
+  },
+  {
+    "id": "1343",
+    "codigo": "911",
+    "nombre": "JOHN DEERE FILTRO DE COMBUSTIBLE",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 125000,
+    "disponible": true
+  },
+  {
+    "id": "1342",
+    "codigo": "806",
+    "nombre": "JOHN DEERE MEJORADOR DE COMBUSTIBLE",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 210000,
+    "disponible": true
+  },
+  {
+    "id": "2088",
+    "codigo": "7909436959275",
+    "nombre": "MOSCAXAN X 30 GR",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 15000,
+    "disponible": true
+  },
+  {
+    "id": "1500",
+    "codigo": "1202",
+    "nombre": "NITROGENO LIQUIDO",
+    "categoria": "VARIOS",
+    "unidad": "litro",
+    "precio": 28000,
+    "disponible": true
+  },
+  {
+    "id": "1062",
+    "codigo": "897",
+    "nombre": "PLUVIOMETRO 150 MM",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 40000,
+    "disponible": true
+  },
+  {
+    "id": "1403",
+    "codigo": "1616",
+    "nombre": "RAJA LEÑA",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 2000,
+    "disponible": true,
+    "seccion": "destacado"
+  },
+  {
+    "id": "1848",
+    "codigo": "10027479",
+    "nombre": "REGLA P/ MEDIR NITROGENO",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 35000,
+    "disponible": true
+  },
+  {
+    "id": "1338",
+    "codigo": "959",
+    "nombre": "REJILLA EXCLUIDORA DE REINA",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "2430",
+    "codigo": "7909436959596",
+    "nombre": "TIJERA DE PELUQUEAR",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 158000,
+    "disponible": true
+  },
+  {
+    "id": "1704",
+    "codigo": "10027338",
+    "nombre": "TUBO PARA ANALISIS",
+    "categoria": "VARIOS",
+    "unidad": "unidad",
+    "precio": 8000,
+    "disponible": false
+  },
+  {
+    "id": "1166",
+    "codigo": "963",
+    "nombre": "ALPARGATA CONFORTABLE Nº 37",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 90000,
+    "disponible": true
+  },
+  {
+    "id": "1244",
+    "codigo": "954",
+    "nombre": "BOTA DE LLUVIA N.º38",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 148000,
+    "disponible": true
+  },
+  {
+    "id": "1245",
+    "codigo": "1000",
+    "nombre": "BOTA DE LLUVIA N.º39",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 148000,
+    "disponible": true
+  },
+  {
+    "id": "1246",
+    "codigo": "1018",
+    "nombre": "BOTA DE LLUVIA N.º40",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 148000,
+    "disponible": true
+  },
+  {
+    "id": "1247",
+    "codigo": "1619",
+    "nombre": "BOTA DE LLUVIA N.º41",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 148000,
+    "disponible": true
+  },
+  {
+    "id": "1248",
+    "codigo": "1045",
+    "nombre": "BOTA DE LLUVIA N.º42",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 148000,
+    "disponible": true
+  },
+  {
+    "id": "1725",
+    "codigo": "10027359",
+    "nombre": "BOTA DE LLUVIA Nº44",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 148000,
+    "disponible": true
+  },
+  {
+    "id": "2070",
+    "codigo": "7909436959257",
+    "nombre": "BOTA DE TRABAJO RED POLL N 36",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1517",
+    "codigo": "1128",
+    "nombre": "BOTA DE TRABAJO RED POLL Nª 37",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1351",
+    "codigo": "904",
+    "nombre": "BOTA DE TRABAJO RED POLL Nº 44",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1198",
+    "codigo": "1632",
+    "nombre": "BOTA DE TRABAJO RED POLL N° 39",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1199",
+    "codigo": "801",
+    "nombre": "BOTA DE TRABAJO RED POLL N° 40",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1200",
+    "codigo": "1182",
+    "nombre": "BOTA DE TRABAJO RED POLL N° 41",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1201",
+    "codigo": "827",
+    "nombre": "BOTA DE TRABAJO RED POLL N° 42",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "1202",
+    "codigo": "1195",
+    "nombre": "BOTA DE TRABAJO RED POLL N° 43",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 110000,
+    "disponible": true
+  },
+  {
+    "id": "724",
+    "codigo": "448",
+    "nombre": "BOTA NEW HOLLAND CHOCOLATE N° 32",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 250000,
+    "disponible": true
+  },
+  {
+    "id": "791",
+    "codigo": "547",
+    "nombre": "BOTA RANCHERO KIDS Nº 32",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 140000,
+    "disponible": true
+  },
+  {
+    "id": "792",
+    "codigo": "548",
+    "nombre": "BOTA RANCHERO TRABAJO Nº 36",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 80000,
+    "disponible": true
+  },
+  {
+    "id": "1348",
+    "codigo": "1326",
+    "nombre": "BOTA RED POLL CHOCOLATE Nº 38",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 295000,
+    "disponible": true
+  },
+  {
+    "id": "1349",
+    "codigo": "1144",
+    "nombre": "BOTA RED POLL CHOCOLATE Nº 40",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 295000,
+    "disponible": true
+  },
+  {
+    "id": "1350",
+    "codigo": "1637",
+    "nombre": "BOTA RED POLL CHOCOLATE Nº 41",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 295000,
+    "disponible": true
+  },
+  {
+    "id": "778",
+    "codigo": "549",
+    "nombre": "BOTA RED POLL CHOCOLATE N° 36",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 295000,
+    "disponible": true
+  },
+  {
+    "id": "774",
+    "codigo": "550",
+    "nombre": "BOTA RED POLL CHOCOLATE N° 39",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 295000,
+    "disponible": true
+  },
+  {
+    "id": "775",
+    "codigo": "551",
+    "nombre": "BOTA RED POLL CHOCOLATE N° 42",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 295000,
+    "disponible": true
+  },
+  {
+    "id": "779",
+    "codigo": "552",
+    "nombre": "BOTA RED POLL CHOCOLATE N° 43",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 295000,
+    "disponible": true
+  },
+  {
+    "id": "780",
+    "codigo": "553",
+    "nombre": "BOTA RED POLL CHOCOLATE N° 44",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 295000,
+    "disponible": true
+  },
+  {
+    "id": "794",
+    "codigo": "542",
+    "nombre": "BOTA RED POLL CRAZY HORSE Nº 44",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 710000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1960",
+    "codigo": "7909436959147",
+    "nombre": "BOTA TEXAS STAR Nº 44",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 850000,
+    "disponible": true,
+    "seccion": "oferta"
+  },
+  {
+    "id": "1478",
+    "codigo": "1099",
+    "nombre": "CAPA BOIADEIRA REFORZADO",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 240000,
+    "disponible": true
+  },
+  {
+    "id": "804",
+    "codigo": "563",
+    "nombre": "CINTO DOBLE",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 200000,
+    "disponible": true
+  },
+  {
+    "id": "805",
+    "codigo": "564",
+    "nombre": "CINTO INFANTIL",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 100000,
+    "disponible": true
+  },
+  {
+    "id": "1525",
+    "codigo": "1114",
+    "nombre": "CINTURON PARA 12MM",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 230000,
+    "disponible": true
+  },
+  {
+    "id": "796",
+    "codigo": "603",
+    "nombre": "KEPI JOHN DEERE",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 135000,
+    "disponible": true
+  },
+  {
+    "id": "1519",
+    "codigo": "1219",
+    "nombre": "KEPI NEW HOLLAND",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 145000,
+    "disponible": true
+  },
+  {
+    "id": "2394",
+    "codigo": "7909436959566",
+    "nombre": "SOMBRERO LANA NEGRO REF 400 GG",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 585000,
+    "disponible": true
+  },
+  {
+    "id": "1959",
+    "codigo": "7909436959146",
+    "nombre": "SOMBRERO MUNDIAL REF 895",
+    "categoria": "VESTIMENTA",
+    "unidad": "unidad",
+    "precio": 585000,
+    "disponible": true
+  }
+]
