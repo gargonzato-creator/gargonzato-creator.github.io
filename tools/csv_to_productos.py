@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Convierte un CSV del ERP a productos.json.
 
-Columnas (export del 05/12/2026):
+Columnas:
   id, codigo, nombre, categoria, unidad, precio_venta_con_iva, hay_stock
+  y, si viene, seccion (destacado, oferta, o vacío)
 
 También acepta la columna anterior precio_venta si precio_venta_con_iva
 no está. hay_stock: sí/no (también si, true/false, 1/0).
+seccion vacío no se escribe. Solo se aceptan destacado y oferta.
 
 Unidades:
   unidad -> unidad (se pide de a 1)
@@ -141,6 +143,17 @@ def _aplicar_mover(nombre: str, categoria: str, reglas: list[tuple[str, str, str
     return categoria, False
 
 
+def _seccion(valor: str, fila: int) -> str:
+    v = _fold(_espacios(valor or ""))
+    if v == "":
+        return ""
+    if v in {"destacado", "oferta"}:
+        return v
+    raise SystemExit(
+        f"Fila {fila}: seccion {valor!r} no es destacado, oferta ni vacío."
+    )
+
+
 def _columna_precio(campos: list[str]) -> str:
     if "precio_venta_con_iva" in campos:
         return "precio_venta_con_iva"
@@ -188,17 +201,20 @@ def convertir(texto: str, reglas: list[tuple[str, str, str]] | None = None) -> d
         categoria, movio = _aplicar_mover(nombre, categoria, reglas)
         if movio:
             movidos.append({"id": ident, "nombre": nombre, "categoria": categoria})
-        productos.append(
-            {
-                "id": ident,
-                "codigo": _espacios(row.get("codigo") or ""),
-                "nombre": nombre,
-                "categoria": categoria,
-                "unidad": _unidad(row.get("unidad") or "", nombre, n),
-                "precio": precio,
-                "disponible": _si(row.get("hay_stock") or "", n),
-            }
-        )
+        item = {
+            "id": ident,
+            "codigo": _espacios(row.get("codigo") or ""),
+            "nombre": nombre,
+            "categoria": categoria,
+            "unidad": _unidad(row.get("unidad") or "", nombre, n),
+            "precio": precio,
+            "disponible": _si(row.get("hay_stock") or "", n),
+        }
+        if "seccion" in campos:
+            seccion = _seccion(row.get("seccion") or "", n)
+            if seccion:
+                item["seccion"] = seccion
+        productos.append(item)
 
     productos.sort(
         key=lambda p: (
@@ -232,6 +248,12 @@ def _resumen(resultado: dict, destino: str) -> None:
         file=sys.stderr,
     )
     print(f"  unidades: {unidades}", file=sys.stderr)
+    secciones: dict[str, int] = {}
+    for p in resultado["productos"]:
+        if p.get("seccion"):
+            secciones[p["seccion"]] = secciones.get(p["seccion"], 0) + 1
+    if secciones:
+        print(f"  secciones: {secciones}", file=sys.stderr)
     for m in resultado["movidos"]:
         print(f"  categoría: {m['nombre']} → {m['categoria']}", file=sys.stderr)
     for d in resultado["descartados"]:
@@ -287,6 +309,26 @@ def _self_test() -> None:
     assert a["productos"][0]["nombre"] == "Herbicida REG 1"
     assert a["productos"][0]["unidad"] == "litro"
     assert a["productos"][0]["disponible"] is False
+    sec = (
+        "id,codigo,nombre,categoria,unidad,precio_venta_con_iva,hay_stock,seccion\n"
+        "1,A,Uno de muestra,AGRICULTURA,unidad,1000,sí,destacado\n"
+        "2,B,Dos de muestra,AGRICULTURA,unidad,2000,sí,oferta\n"
+        "3,C,Tres de muestra,AGRICULTURA,unidad,3000,sí,\n"
+    )
+    s = convertir(sec)
+    por = {p["nombre"]: p for p in s["productos"]}
+    assert por["Uno de muestra"]["seccion"] == "destacado"
+    assert por["Dos de muestra"]["seccion"] == "oferta"
+    assert "seccion" not in por["Tres de muestra"]
+    try:
+        convertir(
+            "id,codigo,nombre,categoria,unidad,precio_venta_con_iva,hay_stock,seccion\n"
+            "1,A,Mal,AGRICULTURA,unidad,1000,sí,otra\n"
+        )
+    except SystemExit:
+        pass
+    else:
+        raise AssertionError("una sección desconocida tendría que frenar")
     print("self-test ok", file=sys.stderr)
 
 
