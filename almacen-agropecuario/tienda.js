@@ -12,10 +12,12 @@
   var porId = new Map();
   var carrito = {};
   var categoriaActiva = "";
+  var seccionActiva = "";
   var volverA = null;
 
   var elBusqueda = document.getElementById("busqueda");
   var elCategorias = document.getElementById("categorias");
+  var elSecciones = document.getElementById("secciones");
   var elResultado = document.getElementById("resultado");
   var elEstado = document.getElementById("estado");
   var elVacio = document.getElementById("vacio");
@@ -208,11 +210,14 @@
     var partes = partirNombre(p.nombre);
     var meta = [tituloCat(p.categoria), p.codigo].filter(Boolean).join(" · ");
     var reg = partes.registro ? '<p class="card-reg">' + esc(partes.registro) + "</p>" : "";
+    var marca = "";
+    if (p.seccion === "oferta") marca = '<p class="badge-seccion">Selección especial</p>';
+    else if (p.seccion === "destacado") marca = '<p class="badge-seccion">Destacado</p>';
     var badge = p.disponible ? "" : '<p class="badge">Consultar disponibilidad</p>';
     return '<article class="card' + (p.disponible ? "" : " is-consulta") + '" data-id="' + esc(p.id) + '" aria-labelledby="nombre-' + esc(p.id) + '">' +
       '<p class="card-name" id="nombre-' + esc(p.id) + '">' + esc(partes.visible) + "</p>" +
       '<p class="card-meta">' + esc(meta) + "</p>" +
-      reg + badge +
+      reg + marca + badge +
       '<div class="card-buy"><p class="price">' + formatoGs(p.precio) + " <span>" + esc(textoPrecio(p.unidad)) + "</span></p>" +
       '<div class="card-action">' + htmlAccion(p) + "</div></div></article>";
   }
@@ -359,6 +364,7 @@
     var out = [];
     for (var i = 0; i < productos.length; i++) {
       var p = productos[i];
+      if (seccionActiva && p.seccion !== seccionActiva) continue;
       if (categoriaActiva && p.categoria !== categoriaActiva) continue;
       if (q) {
         var partes = partirNombre(p.nombre);
@@ -401,7 +407,47 @@
   function marcarCategoria() {
     var botones = elCategorias.querySelectorAll("[data-cat]");
     for (var i = 0; i < botones.length; i++) {
-      var on = (botones[i].getAttribute("data-cat") || "") === categoriaActiva;
+      var cat = botones[i].getAttribute("data-cat") || "";
+      var on = cat === categoriaActiva && !(seccionActiva && cat === "");
+      botones[i].classList.toggle("is-on", on);
+      botones[i].setAttribute("aria-pressed", on ? "true" : "false");
+    }
+  }
+
+  function contarSeccion(valor) {
+    var n = 0;
+    for (var i = 0; i < productos.length; i++) {
+      if (productos[i].seccion === valor) n++;
+    }
+    return n;
+  }
+
+  function renderSecciones() {
+    if (!elSecciones) return;
+    var destacados = contarSeccion("destacado");
+    var ofertas = contarSeccion("oferta");
+    if (!destacados && !ofertas) {
+      elSecciones.hidden = true;
+      elSecciones.innerHTML = "";
+      return;
+    }
+    elSecciones.hidden = false;
+    var html = "";
+    if (destacados) {
+      html += '<button type="button" class="sec" data-seccion="destacado" aria-pressed="false">Destacados</button>';
+    }
+    if (ofertas) {
+      html += '<button type="button" class="sec" data-seccion="oferta" aria-pressed="false">Ofertas</button>';
+    }
+    elSecciones.innerHTML = html;
+    marcarSeccion();
+  }
+
+  function marcarSeccion() {
+    if (!elSecciones) return;
+    var botones = elSecciones.querySelectorAll("[data-seccion]");
+    for (var i = 0; i < botones.length; i++) {
+      var on = botones[i].getAttribute("data-seccion") === seccionActiva;
       botones[i].classList.toggle("is-on", on);
       botones[i].setAttribute("aria-pressed", on ? "true" : "false");
     }
@@ -456,7 +502,7 @@
     if (["kg", "unidad", "litro", "gramo"].indexOf(raw.unidad) === -1) return null;
     if (typeof raw.precio !== "number" || !Number.isInteger(raw.precio) || raw.precio <= 0) return null;
     if (raw.id == null || raw.id === "" || !raw.nombre) return null;
-    return {
+    var item = {
       id: String(raw.id),
       codigo: raw.codigo == null ? "" : String(raw.codigo),
       nombre: String(raw.nombre),
@@ -465,6 +511,8 @@
       precio: raw.precio,
       disponible: raw.disponible !== false
     };
+    if (raw.seccion === "destacado" || raw.seccion === "oferta") item.seccion = raw.seccion;
+    return item;
   }
 
   function rangoCat(cat) {
@@ -543,6 +591,7 @@
     for (var n = 0; n < productos.length; n++) porId.set(productos[n].id, productos[n]);
     elEstado.hidden = true;
     restaurar(leerGuardado());
+    renderSecciones();
     renderCategorias();
     renderLista();
     renderCarrito();
@@ -555,9 +604,23 @@
     var btn = e.target.closest("[data-cat]");
     if (!btn) return;
     categoriaActiva = btn.getAttribute("data-cat") || "";
+    seccionActiva = "";
     marcarCategoria();
+    marcarSeccion();
     renderLista();
   });
+  if (elSecciones) {
+    elSecciones.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-seccion]");
+      if (!btn) return;
+      var valor = btn.getAttribute("data-seccion") || "";
+      seccionActiva = seccionActiva === valor ? "" : valor;
+      if (seccionActiva) categoriaActiva = "";
+      marcarCategoria();
+      marcarSeccion();
+      renderLista();
+    });
+  }
   elLista.addEventListener("click", onAccion);
   elLineas.addEventListener("click", onAccion);
   elNombre.addEventListener("input", function () { pintarPedido(false); guardar(); });
